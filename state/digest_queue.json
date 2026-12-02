@@ -1,1 +1,1505 @@
-[]
+[
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-78108"
+],
+"cvss": 7.5,
+"epss": 0.00264,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-78108",
+"last_seen": "2026-12-02",
+"published": "2026-11-25T10:17:15Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Resource Exhaustion in Tika Search provider in Apache JSPWIKI versions 2.11.0.M7 through 3.0.0 on all platforms allows attackers to upload specifically crafted attachments that expiolt a known issue with Tika that leads to resource (system memory) exhaustion, causing denial of service. Users are…",
+"title": "CVE-2026-78108: Resource Exhaustion in Tika Search provider in Apache JSPWIKI versions 2.11.0.M7 through 3.0.0 on all platforms allows attackers to upload…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78108",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-78111"
+],
+"cvss": 8.1,
+"epss": 0.00233,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-78111",
+"last_seen": "2026-12-02",
+"published": "2026-11-25T11:17:13Z",
+"reasons": [
+"CVSS 8.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Token Exposure in AttachmentTab.jsp in Apache JSPWIKI in the effected version on all platforms exposes the Cross Site Request Forgery protected token via the address bar. Users are recommended to upgrade to version 3.0.1 which fixes this issue.",
+"title": "CVE-2026-78111: Token Exposure in AttachmentTab.jsp in Apache JSPWIKI in the effected version on all platforms exposes the Cross Site Request Forgery…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78111",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-133640"
+],
+"cvss": 7.5,
+"epss": 0.00397,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-133640",
+"last_seen": "2026-12-02",
+"published": "2026-11-30T12:18:02Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache Struts (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Asymmetric resource consumption (amplification) vulnerability in Apache Struts. The fix released for CVE-2026-104712 in Struts 6.12.0 and 7.4.0 does not cover all affected values. When a request parameter is bound to an arbitrary-precision decimal (java.math.BigDecimal) property that is then…",
+"title": "CVE-2026-133640: Asymmetric resource consumption (amplification) vulnerability in Apache Struts",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133640",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Struts",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-133641"
+],
+"cvss": 7.5,
+"epss": 0.00626,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-133641",
+"last_seen": "2026-12-02",
+"published": "2026-11-30T12:18:02Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache Struts (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Asymmetric resource consumption (amplification) vulnerability in Apache Struts. When a request parameter is bound to an arbitrary-precision decimal (java.math.BigDecimal) property that is then rendered through the number tag, or passed as an argument into a localized message, including the error…",
+"title": "CVE-2026-133641: Asymmetric resource consumption (amplification) vulnerability in Apache Struts",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133641",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Struts",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134135"
+],
+"cvss": 8.8,
+"epss": 0.00593,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-134135",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T11:18:52Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Deserialization of untrusted data vulnerability in Apache TinkerPop: gremlin-server, creating the potential for authenticated users to escalate privileges and execute arbitrary code. This issue affects Apache TinkerPop: gremlin-server: before 3.7.7, from 3.8.0 before 3.8.2. Users are recommended to…",
+"title": "CVE-2026-134135: Deserialization of untrusted data vulnerability in Apache TinkerPop: gremlin-server, creating the potential for authenticated users to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134135",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-74249"
+],
+"cvss": 7.5,
+"epss": 0.00351,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-74249",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T11:18:57Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Allocation of resources without limits or throttling vulnerability in Apache TinkerPop, which could be utilized in a DoS attack. This issue affects GraphBinary serialization in gremlin-core: through 3.7.6, from 3.8.0 through 3.8.1. Users are recommended to upgrade to version 3.7.7 or 3.8.2, which…",
+"title": "CVE-2026-74249: Allocation of resources without limits or throttling vulnerability in Apache TinkerPop, which could be utilized in a DoS attack. This…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74249",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140880"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-140880",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T12:17:33Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The fix for CVE-2026-91012, released in Apache Karaf 4.4.12, restricts the file a new configuration is written to so that it stays inside ${karaf.etc}. This is not sufficient, because files reserved to the admin role, such as etc/users.properties and the JMX and command ACL files, are also located…",
+"title": "CVE-2026-140880: The fix for CVE-2026-91012, released in Apache Karaf 4.4.12, restricts the file a new configuration is written to so that it stays…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140880",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-104015"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-104015",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T16:18:06Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In jackson-dataformat-avro, decodeBytes() in both the default native decoder (JacksonAvroParserImpl) and the Apache-decoder variant (ApacheAvroParserImpl) allocates a byte[] directly from the attacker-controlled length prefix of an Avro bytes value, without checking it against the remaining input…",
+"title": "CVE-2026-104015: In jackson-dataformat-avro, decodeBytes() in both the default native decoder (JacksonAvroParserImpl) and the Apache-decoder variant…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104015",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120667"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-120667",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T17:17:20Z",
+"reasons": [
+"CVSS 7.5",
+"matches Linux kernel OpenSSL (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Issue summary: An application that parses a maliciously crafted DER CRL, certificate or CSR from a buffer larger than 4 GiB may trigger a heap buffer overflow when OpenSSL re-encodes the item's cached encoding. Impact summary: An attacker who supplies a crafted CRL, certificate or CSR to an…",
+"title": "CVE-2026-120667: Issue summary: An application that parses a maliciously crafted DER CRL, certificate or CSR from a buffer larger than 4 GiB may trigger a…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120667",
+"vendor_matches": [
+{
+"points": 2,
+"term": "OpenSSL",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-123780"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-123780",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T17:17:22Z",
+"reasons": [
+"CVSS 7.5",
+"matches Linux kernel OpenSSL (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Issue summary: A peer that can make an OpenSSL TLS or DTLS server process repeated ClientHellos on the same connection, causes the server to append every message to a per-connection buffer without any limit. This happens even if the server does not use ECH (Encrypted Client Hello) support. Impact…",
+"title": "CVE-2026-123780: Issue summary: A peer that can make an OpenSSL TLS or DTLS server process repeated ClientHellos on the same connection, causes the server…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123780",
+"vendor_matches": [
+{
+"points": 2,
+"term": "OpenSSL",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-135130"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-135130",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T17:17:30Z",
+"reasons": [
+"CVSS 7.1",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Insufficiently protected credentials in the apoc.ml.* procedures in Neo4j APOC Extended before 5.26.5 and 2026.01.0 before 2026.10.0 allows an authenticated user who is permitted to execute these procedures to obtain server-configured API keys and AWS credentials via a caller-supplied endpoint or…",
+"title": "CVE-2026-135130: Insufficiently protected credentials in the apoc.ml.* procedures in Neo4j APOC Extended before 5.26.5 and 2026.01.0 before 2026.10.0 allows…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135130",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-67280"
+],
+"cvss": 6.0,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-67280",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T17:17:42Z",
+"reasons": [
+"matches MikroTik RouterOS (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The RouterOS outbound SSH client in \"/system ssh\" and \"/system ssh-exec\" accepts unrelated cryptographically valid server host keys during key exchange without verifying that the key belongs to the requested endpoint, persisting trust on first use, comparing against a known-host entry, or requiring…",
+"title": "CVE-2026-67280: The RouterOS outbound SSH client in \"/system ssh\" and \"/system ssh-exec\" accepts unrelated cryptographically valid server host keys during…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67280",
+"vendor_matches": [
+{
+"points": 3,
+"term": "RouterOS",
+"tier": 1,
+"vendor": "MikroTik"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137931"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-137931",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T20:18:54Z",
+"reasons": [
+"CVSS 7.8",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incomplete comparison in the MCP server consent check in Language Servers for AWS 1.65.0 before 1.78.0 might allow an actor to execute arbitrary code on a developer's workstation without a new consent prompt via a modified workspace MCP configuration, due to an incomplete fix for CVE-2026-12957. To…",
+"title": "CVE-2026-137931: Incomplete comparison in the MCP server consent check in Language Servers for AWS 1.65.0 before 1.78.0 might allow an actor to execute…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137931",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+},
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137932"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-137932",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T20:18:54Z",
+"reasons": [
+"CVSS 7.8",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Use of an incorrect operator in the MCP server consent check in Language Servers for AWS 1.65.0 before 1.71.0 might allow an actor to execute arbitrary code on a developer's workstation without a new consent prompt via a modified or copied workspace MCP configuration, due to an incomplete fix for…",
+"title": "CVE-2026-137932: Use of an incorrect operator in the MCP server consent check in Language Servers for AWS 1.65.0 before 1.71.0 might allow an actor to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137932",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+},
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137933"
+],
+"cvss": 8.5,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-137933",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T20:18:54Z",
+"reasons": [
+"CVSS 8.5",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper neutralization of special elements used in an OS command in the code review tool in Language Servers for AWS before 1.81.0 might allow context-dependent actors to execute arbitrary commands with the privileges of the local user via crafted content in a workspace opened by a local user…",
+"title": "CVE-2026-137933: Improper neutralization of special elements used in an OS command in the code review tool in Language Servers for AWS before 1.81.0 might…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137933",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137935"
+],
+"cvss": 8.5,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-137935",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T20:18:55Z",
+"reasons": [
+"CVSS 8.5",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper link resolution in the workspace boundary check in Language Servers for AWS 1.69.0 through 1.73.0 might allow context-dependent threat actors to create files outside the workspace trust boundary without the expected approval prompt via a crafted symbolic link, whose target does not yet…",
+"title": "CVE-2026-137935: Improper link resolution in the workspace boundary check in Language Servers for AWS 1.69.0 through 1.73.0 might allow context-dependent…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137935",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-139820"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-139820",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T20:18:59Z",
+"reasons": [
+"CVSS 7.1",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Relative path traversal in the foreign table file name validation in the AWS postgresql-logfdw (log_fdw) extension before version 1.5 allows an authenticated non-superuser user who has been granted log_fdw privileges to read files outside the configured log directory via a crafted foreign table…",
+"title": "CVE-2026-139820: Relative path traversal in the foreign table file name validation in the AWS postgresql-logfdw (log_fdw) extension before version 1.5…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139820",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-59338"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-59338",
+"last_seen": "2026-12-02",
+"published": "2026-12-02T08:17:39Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "TikaDocumentReader in Spring AI uses Apache Tika to extract text from documents. Its default configuration disables Tika's built-in content-size limit, so the extracted text of a parsed document is buffered in memory with no absolute bound. Apache Tika still aborts a parse when the extracted text…",
+"title": "CVE-2026-59338: TikaDocumentReader in Spring AI uses Apache Tika to extract text from documents",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59338",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-59344"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-59344",
+"last_seen": "2026-12-02",
+"published": "2026-12-02T08:17:39Z",
+"reasons": [
+"CVSS 7.5",
+"matches Oracle (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "CoherenceVectorStore is vulnerable to a metadata filter bypass when evaluating filter expressions against an Oracle Coherence backend. CoherenceFilterExpressionConverter builds its underlying Coherence extractor directly from a quoted key in the Spring AI filter DSL, without validating that the key…",
+"title": "CVE-2026-59344: CoherenceVectorStore is vulnerable to a metadata filter bypass when evaluating filter expressions against an Oracle Coherence backend. …",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59344",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Oracle",
+"tier": 2,
+"vendor": "Oracle"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-125615"
+],
+"cvss": 9.8,
+"epss": 0.0213,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-125615",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Six Apart Movable Type. Movable Type contains an OS command injection vulnerability. Arbitrary OS commands may be executed by sending a specially crafted request to mt-wizard.cgi.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-125615: sixapart movable_type Improper Neutralization of Special Elements used in an OS Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2023-47422"
+],
+"cvss": 8.8,
+"epss": 0.00491,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2023-47422",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Tenda tx9_firmware. An access control issue in /usr/sbin/httpd in Tenda TX9 V1 V22.03.02.54, Tenda AX3 V3 V16.03.12.11, Tenda AX9 V1 V22.03.01.46, and Tenda AX12 V1 V22.03.01.46 allows attackers to bypass authentication on any endpoint via a crafted URL.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2023-47422: Tenda tx9_firmware Improper Access Control",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2023-47422"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-136547"
+],
+"cvss": 10.0,
+"epss": 0.01305,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-136547",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 10.0",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Tenda rx3_firmware. A vulnerability was determined in Tenda RX3 16.03.13.11_multi. Impacted is the function R7WebsSecurityHandler of the component httpd. Executing a manipulation can lead to improper authentication. The attack may be launched remotely. The exploit has been publicly disclosed and…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-136547: Tenda rx3_firmware Improper Authentication",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136547"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-32395"
+],
+"epss": 0.0181,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2025-32395",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "vitejs Vite. Vite is a frontend tooling framework for javascript. Prior to 6.2.6, 6.1.5, 6.0.15, 5.4.18, and 4.5.13, the contents of arbitrary files can be returned to the browser if the dev server is running on Node or Bun. HTTP 1.1 spec (RFC 9112) does not allow # in request-target. Although an…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-32395: vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-32395"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-140097"
+],
+"cvss": 9.1,
+"epss": 0.01834,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-140097",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "vitejs Vite. Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external: and…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-140097: vitejs Vite Improper Encoding or Escaping of Output",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138294"
+],
+"epss": 0.01245,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-138294",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-02",
+"published": "2026-12-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "gpac gpac. GPAC before 26.07.0 contains a path traversal vulnerability in the httpout filter that allows unauthenticated remote attackers to read files outside the rdirs root by sending unnormalized request paths. Attackers can send GET or HEAD requests containing ../ or %2e%2e%2f sequences to read…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-138294: gpac gpac Improper Limitation of a Pathname to a Restricted Directory",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138294"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-39729"
+],
+"epss": 0.00336,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-39729",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "WisdmLabs Edwiser Bridge. Insertion of Sensitive Information Into Sent Data vulnerability in WisdmLabs Edwiser Bridge edwiser-bridge allows Retrieve Embedded Sensitive Data.This issue affects Edwiser Bridge: from n/a through 4.3.5.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-39729: wisdmlabs edwiser_bridge Insertion of Sensitive Information Into Sent Data",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39729"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-31486"
+],
+"epss": 0.40461,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2025-31486",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "vitejs Vite. Vite is a frontend tooling framework for javascript. The contents of arbitrary files can be returned to the browser. By adding ?.svg with ?.wasm?init or with sec-fetch-dest: script header, the server.fs.deny restriction was able to bypass. This bypass is only possible if the file is…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-31486: vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-31486"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-133342"
+],
+"epss": 0.00601,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-133342",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-02",
+"published": "2026-12-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "joomdonation.com Events Booking. Joomla Extension - joomdonation.com - Unauthenticated SQL injection in event registration in Events Booking < 5.12.0 - The event_id submitted through the public registration form was not cast to an integer before being added to an SQL query for the registration's…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-133342: Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133342"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134008"
+],
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-134008",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-02",
+"published": "2026-12-01T06:00:00Z",
+"reasons": [
+"remote code execution"
+],
+"route": "digest",
+"score": 3,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of GIMP. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs…",
+"title": "ZDI-26-1163: GIMP XPM File Parsing Vulnerable Third-Party Component Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1163/"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-127280"
+],
+"epss": 0.00306,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "CVE-2026-127280",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-02",
+"published": "2026-12-01T06:00:00Z",
+"reasons": [
+"remote code execution"
+],
+"route": "digest",
+"score": 3,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of AutomationDirect C-More EA9. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of…",
+"title": "ZDI-26-1162: AutomationDirect C-More EA9 EAP9 File Parsing Memory Corruption Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1162/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "c13f7fb6e676ba501736736f1519b95c221267e02302677e463abd292245ce0c",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-02",
+"published": "2026-12-01T14:18:36Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+"title": "Japan's largest power company JERA hacked, operations unaffected",
+"url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "09d2811637e1676f87b0a1bc43bb77ed39f6a7963edfdf111990e773974da8f7",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-02",
+"published": "2026-12-02T08:15:56Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
+"title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+"url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "f23e4ae3c767f125ff17d422333e227656165e4015dc433f80256d2926443505",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-02",
+"published": "2026-12-01T13:37:38Z",
+"reasons": [
+"data breach",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .",
+"title": "easyDNS Data Breach Impacts Customer Information",
+"url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "863bb45ead8255b23416abab80c31bc187b892fab200d1fc7e6a723b7f705dd9",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T17:52:30Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Amazon Ergo: A fast, cost-effective open-weights model",
+"url": "https://www.aboutamazon.com/amazon-ergo",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "5fa8001ea8687ebef5e7281d74055c43c607a82a8c0109c049c23da5cd2ca469",
+"last_seen": "2026-12-02",
+"published": "2026-11-30T11:52:50Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Advent of Code 2026",
+"url": "https://adventofcode.com/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "49a9da18cfa4e7548e93fc8bc23f5c3ddfc0ee1cfe95ddade5c34031d129f1e1",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T16:55:20Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Ty 1.0: Fast Python type checker and language server",
+"url": "https://astral.sh/blog/ty-1.0",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "b5e6356446b962ee8f7270588d79740e93632913c379fa449c0c868567a5df7f",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T19:07:37Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "ATProto's private data protocol is now in beta",
+"url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "d4bbbc730e0e49db187a832c6c68d7c18d126c60b1dce1558bf458e1c112e98a",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T15:37:49Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Cryptopocalypse",
+"url": "https://www.argmin.net/p/cryptopocalypse",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "a5af36e717f27aadebd52b6066fa4f82f11b163c238fb9e8c1714d371e1adad6",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T14:13:59Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Micromorts – visualizing your chances of dying doing everyday activities",
+"url": "https://hugo0.com/micromorts",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "62d841f26d4c0e5150856455faeb6d0447b3a89713f91e0a8313ec60425fae39",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T16:27:59Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+"url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "8cd0c38396496d69e9f04f878de5fcbcd83f198176d138389a474c8e2f4f40ff",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T23:04:12Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Warren Buffett has died",
+"url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "8a7cf0c76e7cf682df43ef7be335ae64ef3434e9415f671de803fe331de73574",
+"last_seen": "2026-12-02",
+"published": "2026-12-02T06:47:42Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] The recent entry of Uganda Airlines on the Entebbe-Kigali route has intensified competition and brought down airfares, offering a glimpse of what greater competition could mean for travellers across East Africa, where the cost of flying remains high.",
+"title": "What Will It Take to Make Flying Cheaper in East Africa?",
+"topic_hits": [
+"Kigali",
+"East Africa",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612020050.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "7951ef03595386ac905b39acb55a4f69a2ec8293c8bb0d725ef822b3d13779ce",
+"last_seen": "2026-12-02",
+"published": "2026-12-02T06:53:27Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda's next milestone in the fight against human immunodeficiency virus (HIV) should go beyond achieving national targets to ensuring that everyone benefits from the progress made.",
+"title": "Rwanda's HIV Progress Must Reach Everyone",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612020060.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "c1d4bc66ab730cc637117a39d01cc2b7510abf1ce55797fbdc3b24c6b666fcac",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T13:42:08Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Kigali is hosting the eighth edition of the Africa's Business Heroes (ABH) Summit and Grand Finale, bringing together entrepreneurs, investors and business leaders to showcase solutions to challenges across the continent.",
+"title": "Ten Entrepreneurs Vie for $1.5m As Kigali Hosts Africa Business Heroes Summit",
+"topic_hits": [
+"Kigali",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612010400.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "5f7a0f45832a0e8edfb4899f3745b56d8e0ac97da9fff0d30c4d9b45d90d72ea",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T13:41:40Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Kenya Ports Authority (KPA) and Malawi's Bravehearts have secured the final two slots which were up for grabs in the 2026 FIBA Women's Basketball League Africa (WBLA) finals after the FIBA Regional Office Africa granted the two clubs wildcard invitations.",
+"title": "Wbla 2026 Line-Up Complete As KPA, Bravehearts Secure Wildcards",
+"topic_hits": [
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612010399.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "3a73a70fbad44bffbc1682c19607cd8f573d71dc52e190d66e31c8d3d7aa7a96",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T13:40:39Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] About 70 per cent of Rwanda's wetlands are available for cultivation, provided farmers follow the relevant guidelines, the Minister of Environment Bernadette Arakwiye has said.",
+"title": "Wetland Conservation - How Much Land Remains Available for Cultivation?",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612010397.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "e9ac6ae135b18485d064806ea5da6a130a69c82df0c38c166c5387d241860b2e",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T12:37:12Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] President Paul Kagame's visit to Qatar on Sunday, November 29, comes against a backdrop of expanding bilateral cooperation that has seen Kigali and Doha establish partnerships in aviation, trade and investment, defence and internal security, among other areas.",
+"title": "The Growing Dividends of Kigali-Doha Diplomacy",
+"topic_hits": [
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612010271.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "15a3221add80430be01e5f34b9985b12c26be012cd916004dc515d9646404acb",
+"last_seen": "2026-12-02",
+"published": "2026-12-02T06:55:04Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] A song with a connection to Rwanda has been ranked among the biggest Afrobeats releases of 2026 in the United States, with The Second Voice's \"Let Me Be\" finishing fourth on Billboard's year-end U.S. Afrobeats Songs chart.",
+"title": "Rwanda-Linked 'Let Me Be' Makes Billboard Afrobeats Year-End Top Five",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612020064.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "8274f8d80bb4223ab02268fffc953e13e9d4c5c868b109d790a0299db8d1756e",
+"last_seen": "2026-12-02",
+"published": "2026-12-02T06:52:13Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Earlier this year, as 2026 began, I argued in The New Times that Imihigo must evolve to drive Rwanda's innovation agenda. As the year draws to a close and newly elected mayors take office to deliver on the Second National Strategy for Transformation (NST2), the question is how local…",
+"title": "New Mayors Must Think Like Entrepreneurs",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612020057.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-02T09:30:27Z",
+"id": "f60e279fd44693ef6b6addfdf0e18caae2b2f8fd4cd116fcfedfa9e65231d5a2",
+"last_seen": "2026-12-02",
+"published": "2026-12-01T13:40:00Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda is expected to experience above-normal rainfall during the first two weeks of December, but rainfall is forecast to return to normal levels during the final 10 days of the month, a period that coincides with Christmas and New Year celebrations.",
+"title": "December Rains - What Forecast Says About the Festive Season",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612010395.html",
+"weight": 1
+}
+]
