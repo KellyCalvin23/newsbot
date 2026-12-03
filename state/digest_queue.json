@@ -1,1 +1,2223 @@
-[]
+[
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-124324"
+],
+"cvss": 9.1,
+"epss": 0.00403,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-124324",
+"last_seen": "2026-12-03",
+"published": "2026-11-24T19:18:04Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A vulnerability in Apache Jena Fuseki allows SERVICE operations to bypass restrictions on administration operations. This issue affects Apache Jena Fuseki: from through 6.2.0. Users are recommended to upgrade to version 6.3.0, which fixes the issue.",
+"title": "CVE-2026-124324: A vulnerability in Apache Jena Fuseki allows SERVICE operations to bypass restrictions on administration operations. This issue affects…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124324",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-86154"
+],
+"cvss": 9.8,
+"epss": 0.00342,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-86154",
+"last_seen": "2026-12-03",
+"published": "2026-11-24T19:18:25Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A vulnerability in Apache Jena allows arbitrary stack usage when parsing RDF Turtle-family languages. This issue affects Apache Jena: through 6.2.0. Users are recommended to upgrade to version 6.3.0, which fixes the issue.",
+"title": "CVE-2026-86154: A vulnerability in Apache Jena allows arbitrary stack usage when parsing RDF Turtle-family languages. This issue affects Apache Jena…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86154",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-78098"
+],
+"cvss": 8.1,
+"epss": 0.00247,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-78098",
+"last_seen": "2026-12-03",
+"published": "2026-11-25T11:17:13Z",
+"reasons": [
+"CVSS 8.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Wiki page level access control list bypass in Apache JSPWIKI versions prior to 3.0.1 on all platforms allows an attacker to bypass page level access controls through a specifically crafted wiki page. Users are recommended to upgrade to version 3.0.1 which fixes this issue.",
+"title": "CVE-2026-78098: Wiki page level access control list bypass in Apache JSPWIKI versions prior to 3.0.1 on all platforms allows an attacker to bypass page…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78098",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-78099"
+],
+"cvss": 8.8,
+"epss": 0.00181,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-78099",
+"last_seen": "2026-12-03",
+"published": "2026-11-25T11:17:13Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Cross Site Request Forgery in multiple components in Apache JSPWIKI on the specified versions on all platforms allows an attacker to bypass CSRF protections under specific conditions and http methods. Users are recommended to upgrade to version 3.0.1, which fixes this issue.",
+"title": "CVE-2026-78099: Cross Site Request Forgery in multiple components in Apache JSPWIKI on the specified versions on all platforms allows an attacker to bypass…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78099",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-82359"
+],
+"cvss": 8.8,
+"epss": 0.00181,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-82359",
+"last_seen": "2026-12-03",
+"published": "2026-11-25T11:17:13Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Cross Site Request Forgery protections are improperly configured in jspwiki.war in Apache JSPWIKI 3.0.0 on all platforms allows attacker to bypass protections for CSRF. A work around exists for existing deployments. Users are recommended to upgrade to version 3.0.1 which fixes this issue.",
+"title": "CVE-2026-82359: Cross Site Request Forgery protections are improperly configured in jspwiki.war in Apache JSPWIKI 3.0.0 on all platforms allows attacker to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82359",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-135282"
+],
+"cvss": 6.7,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-135282",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T13:17:12Z",
+"reasons": [
+"matches JetBrains (Tier 3)",
+"topic: APT\\b"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains Kotlin before 2.5.0 code execution was possible via unsafe deserialization of KAPT classpath snapshots",
+"title": "CVE-2026-135282: In JetBrains Kotlin before 2.5.0 code execution was possible via unsafe deserialization of KAPT classpath snapshots",
+"topic_hits": [
+"APT\\b"
+],
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135282",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-135284"
+],
+"cvss": 8.1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-135284",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T13:17:12Z",
+"reasons": [
+"CVSS 8.1",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains Kotlin before 2.5.0 path traversal was possible via Kotlin Multiplatform dependency metadata",
+"title": "CVE-2026-135284: In JetBrains Kotlin before 2.5.0 path traversal was possible via Kotlin Multiplatform dependency metadata",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135284",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-75519"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-75519",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T16:17:56Z",
+"reasons": [
+"CVSS 8.8",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "anymd is a Model Context Protocol server for reading PDF documents. Prior to version 2.4.1, the read_pdf tool accepted URL sources with no SSRF or scheme validation. The URL branch passed source.url directly to PDF.js, which could fetch internal HTTP endpoints (SSRF), follow redirects to private…",
+"title": "CVE-2026-75519: anymd is a Model Context Protocol server for reading PDF documents",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75519",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-76092"
+],
+"cvss": 9.2,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-76092",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T16:17:57Z",
+"reasons": [
+"CVSS 9.2",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.25.0 to before version 0.43.1, when the gateway runs in container mode, the bearer-token authentication middleware is never installed, so the HTTP MCP endpoints are served with no authentication. This issue has…",
+"title": "CVE-2026-76092: MCP Gateway allows easy and secure running and deployment of MCP servers",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76092",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-76094"
+],
+"cvss": 7.7,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-76094",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T16:17:57Z",
+"reasons": [
+"CVSS 7.7",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.4.1 to before version 0.43.1, MCP server image signature verification is disabled by default, and even when enabled it only applies to images whose reference begins with mcp/ — any other image is pulled and…",
+"title": "CVE-2026-76094: MCP Gateway allows easy and secure running and deployment of MCP servers",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76094",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-76099"
+],
+"cvss": 9.0,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-76099",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T16:17:58Z",
+"reasons": [
+"CVSS 9.0",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.9.3 to before version 0.43.1, the dynamic management tools mcp-add and mcp-config-set are exposed with no authorization gate, and config supplied to them is validated only against the catalog server's JSON…",
+"title": "CVE-2026-76099: MCP Gateway allows easy and secure running and deployment of MCP servers",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76099",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137823"
+],
+"cvss": 6.9,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-137823",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T17:17:25Z",
+"reasons": [
+"matches WatchGuard (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A missing security descriptor on the kernel driver's device objects in WatchGuard Endpoint Security allows a local, unprivileged attacker to open a handle to the driver and send crafted control requests, leaking kernel memory addresses, corrupting kernel memory, and causing a system crash with the…",
+"title": "CVE-2026-137823: A missing security descriptor on the kernel driver's device objects in WatchGuard Endpoint Security allows a local, unprivileged attacker…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137823",
+"vendor_matches": [
+{
+"points": 3,
+"term": "WatchGuard",
+"tier": 1,
+"vendor": "WatchGuard"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138710"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-138710",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T17:17:26Z",
+"reasons": [
+"CVSS 8.8",
+"matches WatchGuard (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An out-of-bounds read vulnerability in WatchGuard Endpoint Security's network stream processing driver allows an attacker able to register a malicious or compromised stream parser to crash the kernel or disclose kernel memory contents by submitting mail stream metadata containing an out-of-range…",
+"title": "CVE-2026-138710: An out-of-bounds read vulnerability in WatchGuard Endpoint Security's network stream processing driver allows an attacker able to register…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138710",
+"vendor_matches": [
+{
+"points": 3,
+"term": "WatchGuard",
+"tier": 1,
+"vendor": "WatchGuard"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138724"
+],
+"cvss": 8.7,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-138724",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T17:17:28Z",
+"reasons": [
+"CVSS 8.7",
+"matches WatchGuard (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A missing authorization vulnerability in the update component of WatchGuard Endpoint Security agent for Windows allows a local, low-privileged user to call privileged upgrade-scheduling functions. The user can register an arbitrary executable or installer package to run during system shutdown…",
+"title": "CVE-2026-138724: A missing authorization vulnerability in the update component of WatchGuard Endpoint Security agent for Windows allows a local…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138724",
+"vendor_matches": [
+{
+"points": 3,
+"term": "WatchGuard",
+"tier": 1,
+"vendor": "WatchGuard"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138726"
+],
+"cvss": 8.2,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-138726",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T17:17:28Z",
+"reasons": [
+"CVSS 8.2",
+"matches WatchGuard (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An XML External Entity (XXE) vulnerability in WatchGuard Endpoint Security's shared XML processing component allows a local attacker to achieve SYSTEM-level disclosure of local files, server-side request forgery, or denial of service by supplying a crafted XML document containing an external entity…",
+"title": "CVE-2026-138726: An XML External Entity (XXE) vulnerability in WatchGuard Endpoint Security's shared XML processing component allows a local attacker to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138726",
+"vendor_matches": [
+{
+"points": 3,
+"term": "WatchGuard",
+"tier": 1,
+"vendor": "WatchGuard"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138727"
+],
+"cvss": 8.2,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-138727",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T17:17:29Z",
+"reasons": [
+"CVSS 8.2",
+"matches WatchGuard (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An uncontrolled resource consumption vulnerability in WatchGuard Endpoint Security's HTTP communications component allows an attacker able to control or impersonate the responses to requests issued by the agent to cause a denial of service of the endpoint protection service. Because the component…",
+"title": "CVE-2026-138727: An uncontrolled resource consumption vulnerability in WatchGuard Endpoint Security's HTTP communications component allows an attacker able…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138727",
+"vendor_matches": [
+{
+"points": 3,
+"term": "WatchGuard",
+"tier": 1,
+"vendor": "WatchGuard"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142192"
+],
+"cvss": 7.7,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-142192",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T17:17:40Z",
+"reasons": [
+"CVSS 7.7",
+"matches Oracle (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Knex through 3.3.0 contains an sql injection vulnerability in the Oracle dialect refreshMaterializedView() that allows attackers to inject PL/SQL by supplying crafted view or schema names. Attackers can include a single quote to close the DBMS_MVIEW.REFRESH literal and append arbitrary PL/SQL…",
+"title": "CVE-2026-142192: Knex through 3.3.0 contains an sql injection vulnerability in the Oracle dialect refreshMaterializedView() that allows attackers to inject…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142192",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Oracle",
+"tier": 2,
+"vendor": "Oracle"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-76811"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-76811",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T18:19:05Z",
+"reasons": [
+"CVSS 7.5",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "CKAN MCP Server is a tool for querying CKAN open data portals. Prior to version 0.4.110, the sparql_query tool does not use the proper request path. querySparqlEndpoint uses the global fetch() and guards it with a single up-front check, assertHostnameResolvesSafe(url.hostname). As a result, a…",
+"title": "CVE-2026-76811: CKAN MCP Server is a tool for querying CKAN open data portals",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76811",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-76813"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-76813",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T18:19:05Z",
+"reasons": [
+"CVSS 7.5",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "CKAN MCP Server is a tool for querying CKAN open data portals. Prior to version 0.4.111, makeCkanRequest fetches upstream responses into memory with no size limit and then decompresses them synchronously with no output-size limit. A server_url/endpoint_url (caller-controlled, or reached via a…",
+"title": "CVE-2026-76813: CKAN MCP Server is a tool for querying CKAN open data portals",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76813",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-107163"
+],
+"cvss": 7.6,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-107163",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T19:17:51Z",
+"reasons": [
+"CVSS 7.6",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Apache NiFi 2.0.0 through 2.12.0 replicate authenticated user requests between cluster nodes and identify the user through the X-ProxiedEntitiesChain header. The framework builds that header from the authenticated user, but it does not remove a differently cased copy supplied by the client. Later…",
+"title": "CVE-2026-107163: Apache NiFi 2.0.0 through 2.12.0 replicate authenticated user requests between cluster nodes and identify the user through the…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107163",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137601"
+],
+"cvss": 8.1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-137601",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T21:18:05Z",
+"reasons": [
+"CVSS 8.1",
+"matches Microsoft Entra ID (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper authentication in the external identity provider (Microsoft Entra ID) sign-in flow in Devolutions Server 2026.3.15.0 and earlier allows an authenticated low-privileged user to access another user's account via a client-controlled user name that is not bound to the provider-validated…",
+"title": "CVE-2026-137601: Improper authentication in the external identity provider (Microsoft Entra ID) sign-in flow in Devolutions Server 2026.3.15.0 and earlier…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137601",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Entra ID",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142134"
+],
+"cvss": 8.4,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-142134",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T21:18:11Z",
+"reasons": [
+"CVSS 8.4",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server (aws-healthomics-mcp-server) before 0.1.10 might allow an actor who supplies a crafted workflow bundle to run arbitrary code. To remediate this issue, users should upgrade to version 0.1.10 or later.",
+"title": "CVE-2026-142134: Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server (aws-healthomics-mcp-server) before 0.1.10…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142134",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+},
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-136858"
+],
+"cvss": 9.1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-136858",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T22:18:30Z",
+"reasons": [
+"CVSS 9.1",
+"matches JetBrains TeamCity (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD",
+"The Hacker News"
+],
+"summary": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+"title": "CVE-2026-136858: In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+"vendor_matches": [
+{
+"points": 2,
+"term": "TeamCity",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142043"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-142043",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T22:18:33Z",
+"reasons": [
+"CVSS 7.5",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains Ktor before 3.6.2, 3.5.3 information disclosure was possible via servlet web resources",
+"title": "CVE-2026-142043: In JetBrains Ktor before 3.6.2, 3.5.3 information disclosure was possible via servlet web resources",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142043",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142044"
+],
+"cvss": 7.4,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-142044",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T22:18:33Z",
+"reasons": [
+"CVSS 7.4",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains Ktor before 3.6.2, 3.5.3, 3.4.4 authentication bypass was possible in LDAP authentication",
+"title": "CVE-2026-142044: In JetBrains Ktor before 3.6.2, 3.5.3, 3.4.4 authentication bypass was possible in LDAP authentication",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142044",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142046"
+],
+"cvss": 8.1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-142046",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T22:18:33Z",
+"reasons": [
+"CVSS 8.1",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains Ktor before 3.6.2 authentication bypass was possible via nested authentication blocks",
+"title": "CVE-2026-142046: In JetBrains Ktor before 3.6.2 authentication bypass was possible via nested authentication blocks",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142046",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-115549"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-115549",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T03:18:39Z",
+"reasons": [
+"CVSS 7.5",
+"matches Langflow (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote attacker to obtain sensitive information due to improper input validation.",
+"title": "CVE-2026-115549: IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote attacker to obtain sensitive information due to improper input validation.",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115549",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Langflow",
+"tier": 3,
+"vendor": "Langflow"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-115550"
+],
+"cvss": 9.9,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-115550",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T03:18:39Z",
+"reasons": [
+"CVSS 9.9",
+"matches Langflow (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to an in-process sandbox escape via AST filter bypass.",
+"title": "CVE-2026-115550: IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Langflow",
+"tier": 3,
+"vendor": "Langflow"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-115555"
+],
+"cvss": 9.9,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-115555",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T03:18:39Z",
+"reasons": [
+"CVSS 9.9",
+"matches Langflow (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation during the import of arbitrary Python modules.",
+"title": "CVE-2026-115555: IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115555",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Langflow",
+"tier": 3,
+"vendor": "Langflow"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120069"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-120069",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T03:18:41Z",
+"reasons": [
+"CVSS 8.8",
+"matches Langflow (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to an AST denylist bypass allowing code-as-data patterns to evade the check.",
+"title": "CVE-2026-120069: IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to an AST denylist bypass…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120069",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Langflow",
+"tier": 3,
+"vendor": "Langflow"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120078"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-120078",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T03:18:41Z",
+"reasons": [
+"CVSS 7.5",
+"matches Langflow (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to an authorization bypass resulting from improper enforcement of administrator-only code execution policies on stored workflow definitions.",
+"title": "CVE-2026-120078: IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to an authorization bypass…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120078",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Langflow",
+"tier": 3,
+"vendor": "Langflow"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120601"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-120601",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T03:18:42Z",
+"reasons": [
+"CVSS 8.8",
+"matches Langflow (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated user to execute arbitrary commands with elevated privileges on the system due to improper validation of user supplied input.",
+"title": "CVE-2026-120601: IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated user to execute arbitrary commands with elevated privileges on the…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120601",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Langflow",
+"tier": 3,
+"vendor": "Langflow"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-122088"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-122088",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T03:18:42Z",
+"reasons": [
+"CVSS 8.8",
+"matches Langflow (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in an expression evaluation.",
+"title": "CVE-2026-122088: IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122088",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Langflow",
+"tier": 3,
+"vendor": "Langflow"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-127065"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-127065",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T03:18:42Z",
+"reasons": [
+"CVSS 8.8",
+"matches Langflow (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code.",
+"title": "CVE-2026-127065: IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127065",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Langflow",
+"tier": 3,
+"vendor": "Langflow"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-127066"
+],
+"cvss": 6.5,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-127066",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-03",
+"published": "2026-12-03T03:18:42Z",
+"reasons": [
+"unauthenticated",
+"matches Langflow (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to trigger and execute another user's established flows via an agent-to-agent discovery endpoint.",
+"title": "CVE-2026-127066: IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to trigger and execute another user's established flows via…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127066",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Langflow",
+"tier": 3,
+"vendor": "Langflow"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-127067"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-127067",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T03:18:43Z",
+"reasons": [
+"CVSS 8.8",
+"matches Langflow (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information, tamper with data, or cause a denial of service due to improper authorization controls leading to a namespace collision between user and flow storage.",
+"title": "CVE-2026-127067: IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information, tamper with data, or…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127067",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Langflow",
+"tier": 3,
+"vendor": "Langflow"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-128867"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-128867",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T03:18:43Z",
+"reasons": [
+"CVSS 8.8",
+"matches Langflow (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow, which executed…",
+"title": "CVE-2026-128867: IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128867",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Langflow",
+"tier": 3,
+"vendor": "Langflow"
+},
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-128876"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-128876",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T03:18:43Z",
+"reasons": [
+"CVSS 8.8",
+"matches Langflow (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows as tools, with custom component code restricted to administrators when that control is enabled. When generating tool schemas during listing, the interface instantiated…",
+"title": "CVE-2026-128876: IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows as tools…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128876",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Langflow",
+"tier": 3,
+"vendor": "Langflow"
+},
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-128877"
+],
+"cvss": 8.5,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-128877",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T03:18:43Z",
+"reasons": [
+"CVSS 8.5",
+"matches Langflow (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "IBM Langflow OSS 1.0.0 through 1.13.0 agentic MCP endpoint uses an internal client to send requests to the server's own API, and this client is intended to contact only the server itself. The destination address was derived from the Host header supplied by the requester, and no list of trusted host…",
+"title": "CVE-2026-128877: IBM Langflow OSS 1.0.0 through 1.13.0 agentic MCP endpoint uses an internal client to send requests to the server's own API, and this…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128877",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Langflow",
+"tier": 3,
+"vendor": "Langflow"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142902"
+],
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-142902",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T04:18:29Z",
+"reasons": [
+"matches F5 (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: HID: asus: document and harden the worker teardown asus_work() executes actions against the device: they send feature reports with hid_hw_raw_request() and, for the Fn+F5 fan key fallback, re-inject the raw report into the HID core…",
+"title": "CVE-2026-142902: In the Linux kernel, the following vulnerability has been resolved: HID: asus: document and harden the worker teardown asus_work()…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142902",
+"vendor_matches": [
+{
+"points": 3,
+"term": "F5",
+"tier": 1,
+"vendor": "F5"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-96905"
+],
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-96905",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-03",
+"published": "2026-12-03T06:18:00Z",
+"reasons": [
+"unauthenticated",
+"matches Oracle (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The Participants Database WordPress plugin through 2.7.8.5 does not restrict the search field of its unauthenticated front-end list-search action to the fields an administrator marked searchable, letting unauthenticated attackers use it as a substring oracle over hidden fields, including the…",
+"title": "CVE-2026-96905: The Participants Database WordPress plugin through 2.7.8.5 does not restrict the search field of its unauthenticated front-end list-search…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96905",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Oracle",
+"tier": 2,
+"vendor": "Oracle"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-47811"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-47811",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T08:17:39Z",
+"reasons": [
+"CVSS 8.8",
+"matches Linux kernel OpenSSH (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names case-insensitively. An eauth user with permission to use client: ssh can bypass the filter and run arbitrary commands on the Salt master during an SSH invocation.",
+"title": "CVE-2026-47811: The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names case-insensitively",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47811",
+"vendor_matches": [
+{
+"points": 2,
+"term": "OpenSSH",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-49757"
+],
+"cvss": 9.2,
+"epss": 0.0075,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-49757",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.2",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "alembic ash_authentication. Authentication Bypass by Spoofing vulnerability in team-alembic AshAuthentication allows account takeover of local users via OAuth2/OIDC sign-in. AshAuthentication's OAuth2 and OIDC family strategies matched the local user by email address (an upsert on the email field…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-49757: alembic ash_authentication Authentication Bypass by Spoofing",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49757"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-95602"
+],
+"cvss": 6.5,
+"epss": 0.00268,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-95602",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "YITH YITH WooCommerce Request A Quote. Authorization Bypass Through User-Controlled Key vulnerability in YITH YITH WooCommerce Request A Quote allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects YITH WooCommerce Request A Quote: from n/a before 4.46.1.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-95602: yithemes yith_woocommerce_request_a_quote Authorization Bypass Through User-Controlled Key",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95602"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-44343"
+],
+"cvss": 9.8,
+"epss": 0.01824,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-44343",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "wgdashboard wgdashboard. WGDashboard is a dashboard for WireGuard VPN. Prior to 4.3.2, there are critical vulnerabilities affecting WGDashboard that, if exploited, could allow unauthorized parties to access the host file system without authentication. This vulnerability is fixed in 4.3.2.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-44343: wgdashboard wgdashboard Improper Input Validation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44343"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-0832"
+],
+"epss": 0.00351,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-0832",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-03",
+"published": "2026-12-02T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "saadiqbal New User Approve. The New User Approve plugin for WordPress is vulnerable to unauthorized access of data and modification of data due to a missing capability check on multiple REST API endpoints in all versions up to, and including, 3.2.2. This makes it possible for unauthenticated…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-0832: WPExperts new_user_approve Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0832"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-21484"
+],
+"epss": 0.00761,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2026-21484",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "mintplexlabs anythingllm. AnythingLLM is an application that turns pieces of content into context that any LLM can use as references during chatting. Prior to commit e287fab56089cf8fcea9ba579a3ecdeca0daa313, the password recovery endpoint returns different error messages depending on whether a…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-21484: mintplexlabs anythingllm Observable Discrepancy",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21484"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2019-19822"
+],
+"epss": 0.08669,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "CVE-2019-19822",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "TOTOLINK a3002ru. A certain router administration interface (that includes Realtek APMIB 0.11f for Boa 0.94.14rc21) allows remote attackers to retrieve the configuration, including sensitive data (usernames and passwords). This affects TOTOLINK A3002RU through 2.0.0, A702R through 2.1.3, N301RT…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2019-19822: TOTOLINK a3002ru Missing Authentication for Critical Functionality",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2019-19822"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "5ba68dbc14b93e99ec5228f651ca97b32d7121171d951e2e506d5679b801a342",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-03",
+"published": "2026-12-03T11:33:14Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+"title": "UK announces ransomware payment ban for public sector orgs",
+"url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "991bb0d895f93383d4b868b20ab52e5243ade7695b53dad56cb925f05b1b7c4b",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-03",
+"published": "2026-12-03T09:08:34Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+"title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+"url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "64ac7a270c1f4ca6ff54a2b3fc07b9e4fdc56a638369d52f4ca955fd38471f39",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-03",
+"published": "2026-12-02T22:32:39Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+"title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+"url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "be3ca95d5c65248a2ca6d47470dd03c86a2c6bd0babb35b85c9a83837738f0c2",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T05:44:47Z",
+"reasons": [
+"matches Palo Alto Networks (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit…",
+"title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+"url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Palo Alto Networks",
+"tier": 1,
+"vendor": "Palo Alto Networks"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "bebe2aa3363a76d2b8a8cefbeb29e19770a7c8762c03988ac93044d8a0a66144",
+"keyword_hits": [
+"RCE"
+],
+"last_seen": "2026-12-03",
+"published": "2026-12-02T15:30:43Z",
+"reasons": [
+"RCE",
+"matches Google Android (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is…",
+"title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+"url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Android",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "b35fbead25228d4a0dbc96c3209b6faebc797aa90697bd01731af5f74a8776b0",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-03",
+"published": "2026-12-03T10:54:19Z",
+"reasons": [
+"unauthenticated"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek .",
+"title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+"url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "25d21da761c680f10dc58029a6a770083f625d465131d7df5befd5c8fba84ae3",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-03",
+"published": "2026-12-02T15:17:48Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "Krebs on Security",
+"source_type": "rss",
+"sources": [
+"Krebs on Security"
+],
+"summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada…",
+"title": "Lawmakers Probe Data Security at ID Verification Firms",
+"url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "dfc60a338acf34b3fd648a9718f955c2d69ca152e0bd8f88907d9e8a2cfdadfa",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-03",
+"published": "2026-12-02T18:30:00Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "The Record",
+"source_type": "rss",
+"sources": [
+"The Record"
+],
+"summary": "The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.",
+"title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+"url": "https://therecord.media/accenture-foxconn-ransomware-cyber"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "d3d69239d818b7f9f4489428e15ee90b0171920ea178f2b73ced3f44b895c6f2",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T15:52:27Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "NSA advises immediate transition to post-quantum cryptography",
+"url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "f0faba37c0d88737b780c00f19543998176971d6896fbac4aaaf9acb69a1b286",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T21:26:00Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+"url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "280a6c9742b0c3dab7390e886354876d2289562858e9fa5ad87cd6d98fd7b7c9",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T19:24:41Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "What to Make of the NSA Advisory",
+"url": "https://words.filippo.io/nsa-advisory/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "2f04fb3b456800de91728280b3a87717b8159dbaabb8566ff079cfe0f20433e5",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T18:00:41Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "The end of freelance web development",
+"url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "7815b4b27647fed266fb4516af9fa62720a6bdd6cc1b80afe69f6911cbb372a1",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T15:41:51Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Nvidia partners with SpaceX to launch datacenters into space",
+"url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "a732a8278355064561afb5f445b75b850f3771b1584760b92ed1e985386d1025",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T03:58:00Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Joint statement on transition to post-quantum cryptography",
+"url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "d0e149a48fec97afb523b51c95c4e0476d9c1bbf72568488fd7820a8c2ca0a74",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T20:28:54Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Anthropic and OpenAI should release their secret internal models",
+"url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "32825330fc32f040cbf1d88be9e3f0f5ed6cc16bfc2475444d06cc047cb3d3c1",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T07:16:28Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+"title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "c92ac60f48b8c987834269b1c30f1c4385479ba257c7e42025bda6b31f95b703",
+"last_seen": "2026-12-03",
+"published": "2026-12-02T14:53:53Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+"title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "368f69f800e5f19c37e2a216b0aead28ff5bd6cc963b8ed7df3e4823c27465c9",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T09:09:18Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda could reduce its vulnerability to electricity supply disruptions, diversify its sources of power and attract more investment in energy generation as Eastern African countries move towards an integrated regional electricity market expected to become fully operational in 2028.",
+"title": "How Regional Power Trade Could Boost Rwanda's Energy Security",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612030074.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "0ea8f1379a00199e73185e0b7344b6b6d0e5f6ac4ce3db3b99d613b0274d9f9f",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T06:57:25Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[The Conversation Africa] In Kigali, Rwanda's capital, buses and motorcycle taxis called motos carry people to work, school and markets. But traffic delays journeys, while petrol and diesel engines pollute the air and release greenhouse gases that cause climate change.",
+"title": "Kigali's Taxi Passengers Are Ready for Electric Bikes. What's Holding Drivers Back in Rwanda's Capital",
+"topic_hits": [
+"Rwanda",
+"Kigali",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612030031.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "b3f5271598c5c6bc056b53da37a1e53114103292cc61eeb01c0381902cf9aad0",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T09:46:43Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda is exploring opportunities to deepen cooperation with Chinese technology giant Alibaba Group in fintech, cloud computing and artificial intelligence (AI), following a meeting between Minister of ICT and Innovation Paula Musoni and senior company officials.",
+"title": "Rwanda, Chinese Tech Giant Explore Deeper Cooperation",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612030160.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "c5817db74c9debb1347447cbdfe1f2608424790d60ba43fa3c07104d76d550b8",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T09:09:42Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Mount Kigali University (MKUR) will on Friday, December 4, 2026, celebrate its inaugural graduation ceremony under the theme \"From Knowledge to Impact: Empowering Generations Through Quality Education.\" The occasion marks more than the achievement of the Class of 2026; it celebrates an…",
+"title": "From a Modest Cross-Border Campus to an Ultra-Modern Mount Kigali University",
+"topic_hits": [
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612030075.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "d8d865d93d591b741ae0939809d69c7d1234867cd3be2128585f928a138fcaff",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T09:47:06Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda is exploring the possibility of establishing a media action plan aimed at implementing the Universal Periodic Review (UPR) recommendations on press freedom and media development.",
+"title": "Media Freedom - How Rwanda Plans to Implement Upr Recommendations",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612030161.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-03T11:58:28Z",
+"id": "f2cc2df8032256b98188aae617ae794ef2b90ab761c57b90a5bc4e1b9bbf5467",
+"last_seen": "2026-12-03",
+"published": "2026-12-03T09:33:27Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] He may be leading the Rwanda Volleyball League scoring charts, but East African University Rwanda (EAUR) star Iga Mohammed insists individual brilliance alone will not be enough to help the club achieve its ambitions this season.",
+"title": "Volleyball - in-Form Mohammed Warns Eaur Can't Rely On One Man",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612030128.html",
+"weight": 1
+}
+]
