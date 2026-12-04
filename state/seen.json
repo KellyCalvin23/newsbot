@@ -1633,6 +1633,7 @@
 "CVE-2026-1340",
 "CVE-2026-134624",
 "CVE-2026-136716",
+"CVE-2026-139934",
 "CVE-2026-15409",
 "CVE-2026-15410",
 "CVE-2026-1603",
@@ -1773,6 +1774,8 @@
 "CVE-2026-76466",
 "CVE-2026-76504",
 "CVE-2026-76519",
+"CVE-2026-80325",
+"CVE-2026-80326",
 "CVE-2026-8037",
 "CVE-2026-81578",
 "CVE-2026-81963",
@@ -1813,7 +1816,7 @@
 "CVE-2026-97229"
 ],
 "meta": {
-"nvd_cursor": "2026-12-04T16:26:31Z"
+"nvd_cursor": "2026-12-04T23:28:33Z"
 },
 "seeded_sources": [
 "Al Jazeera",
@@ -3014,6 +3017,27 @@
 "hn"
 ],
 "weight": 3
+},
+"03efb12908a231f8cfd31ccf78a4af4042772f429e2d8715e4a916ce8a4ebed2": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "03efb12908a231f8cfd31ccf78a4af4042772f429e2d8715e4a916ce8a4ebed2",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:14:42Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+"url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
+"weight": 1
 },
 "03f6d2d29ad52431dcedc189fe8906ad4cf2a5048736d5903ca99133034128a8": {
 "category": "world",
@@ -4629,6 +4653,22 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"098b1395b8157015c47f96ba1193aca3fb6091f004af110d85b2466d238b564f": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "098b1395b8157015c47f96ba1193aca3fb6091f004af110d85b2466d238b564f",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T16:47:00Z",
+"route": "drop",
+"source": "The Record",
+"source_type": "rss",
+"sources": [
+"The Record"
+],
+"title": "DoorDash says AI tools used to steal user data",
+"url": "https://therecord.media/doordash-data-breach-used-ai-tools"
 },
 "098b580a0d34d75808fecbafd8cab24d0735a760bb3cbdbc42bd92a1ce4cb8dc": {
 "category": "tech",
@@ -6833,6 +6873,22 @@
 ],
 "weight": 1
 },
+"0f9da91c8be67b7c8ce684b70fff190316bd17ef35104f07a30eacbdab152432": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "0f9da91c8be67b7c8ce684b70fff190316bd17ef35104f07a30eacbdab152432",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T19:39:23Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+"url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/"
+},
 "0fb59225e8aa7c083b207cab31477e6fd5227539bbc97c2163aaede89628cd59": {
 "category": "world",
 "coverage_count": 1,
@@ -7497,6 +7553,48 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"12039b79be1e0d3283ddf451d9d548521cfa09f5489dd07a581e4ee6097f92c2": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "12039b79be1e0d3283ddf451d9d548521cfa09f5489dd07a581e4ee6097f92c2",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:00:04Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Marbles, bells and metal drums: How The Gambia votes",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/marbles-bells-and-metal-drums-how-the-gambia-votes?traffic_source=rss",
+"weight": 1
+},
+"1204e3de601996fcb995bf79154519ee8bdadae829c3d190519ef5f529a9d5a4": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "1204e3de601996fcb995bf79154519ee8bdadae829c3d190519ef5f529a9d5a4",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:21:51Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+"url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
 "weight": 1
 },
 "1214a9033f6a223e9a6024b89841dfa2c35938a254ac5f43897ff9be38509396": {
@@ -9967,6 +10065,22 @@
 ],
 "weight": 1
 },
+"1965f15688219fc911a0d76e57c62238d75fcb239ceced39178594b665ae0bb8": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "1965f15688219fc911a0d76e57c62238d75fcb239ceced39178594b665ae0bb8",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T22:14:15Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+"url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
+},
 "196fbfd5cbe04a299e05c24207727e7de723dc0c07dc9697d1d6101ea20dd780": {
 "category": "world",
 "coverage_count": 1,
@@ -10536,6 +10650,27 @@
 ],
 "weight": 1
 },
+"1afda54c38573622d0170590cbe3db5f101758f99e194e07784f19109158ad6c": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "1afda54c38573622d0170590cbe3db5f101758f99e194e07784f19109158ad6c",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T14:05:34Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Second US judge blocks Trump's plan to build giant arch",
+"url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do",
+"weight": 1
+},
 "1affe646c32792cd55b3ee51ef5d16fded9f59fd959fdbbc147b3d1b48c8c162": {
 "category": "world",
 "coverage_count": 1,
@@ -11017,6 +11152,30 @@
 "sources": [
 "The Record"
 ]
+},
+"1c0ffb6486b8807b791dd8f43e1f53e485a2390305ff990c7e9d6b83b561fdb8": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "1c0ffb6486b8807b791dd8f43e1f53e485a2390305ff990c7e9d6b83b561fdb8",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T16:00:11Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+"url": "https://an.dywa.ng/ecc.html",
+"weight": 3
 },
 "1c17ef3b79d9206d691b4056e84b92471c2a13b19e9cf1e951d67c5cb18f4ca8": {
 "category": "world",
@@ -12045,6 +12204,27 @@
 ],
 "weight": 1
 },
+"1f1b7004467626b513f1dcbac4419cb9bcfbb118e4c8b81478157e86df3a4419": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "1f1b7004467626b513f1dcbac4419cb9bcfbb118e4c8b81478157e86df3a4419",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:33:25Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+"url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+"weight": 1
+},
 "1f23e28506b3a2d81fd85087a22d769ba8461d3de2a36b359389316dbf53d46e": {
 "category": "world",
 "coverage_count": 1,
@@ -12809,6 +12989,22 @@
 "allAfrica Rwanda"
 ],
 "weight": 1
+},
+"213d28e2309572a8ec733c8c91e06e200b030f13865c4f2c8970e078d2d41ae5": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "213d28e2309572a8ec733c8c91e06e200b030f13865c4f2c8970e078d2d41ae5",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T19:48:39Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "Ars Live: How to make sure AI benefits society",
+"url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
 },
 "2142a21d5a598a13b33a84d1717bde0a0e5dc9c17b97be88987fd7a432cf0ff5": {
 "category": "tech",
@@ -14674,6 +14870,27 @@
 "sources": [
 "The Record"
 ]
+},
+"2760315c319f404c190a3940abbf338a627a0b7cac846ceffab5bc870fdf7230": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "2760315c319f404c190a3940abbf338a627a0b7cac846ceffab5bc870fdf7230",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:29:29Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+"url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+"weight": 1
 },
 "27688d80140aeb6114632d3cb084d6c739efe9a1d2ca699c36815462192f09c4": {
 "category": "world",
@@ -17149,6 +17366,34 @@
 ],
 "weight": 1
 },
+"2f328a32a2fc650b07b02b3e9b164ad8d3a783e9ba4dc2443e601cfc573bc991": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "2f328a32a2fc650b07b02b3e9b164ad8d3a783e9ba4dc2443e601cfc573bc991",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T22:57:28Z",
+"reasons": [
+"matches Apple (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+"url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apple",
+"tier": 2,
+"vendor": "Apple"
+}
+]
+},
 "2f3577c7a3fb334413bdb358d70c17d151adde84bc43b6ebbb5fa7df70842976": {
 "category": "security",
 "coverage_count": 1,
@@ -18031,6 +18276,27 @@
 "sources": [
 "The Record"
 ]
+},
+"31ed0b042c13ecb768dadcc4edfa7355fdfbdb1c50e723494031337d120a8f6e": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "31ed0b042c13ecb768dadcc4edfa7355fdfbdb1c50e723494031337d120a8f6e",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:03:12Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+"url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo",
+"weight": 1
 },
 "31f4a46702ad2c39f4062f3b11f37322b8256db210159d19e41534101f0f3051": {
 "category": "tech",
@@ -19807,6 +20073,34 @@
 "allAfrica Rwanda"
 ],
 "weight": 1
+},
+"366462f6322479d552f5c2f7b49983bb12491777765cf643c4ebc0c3315bfea8": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "366462f6322479d552f5c2f7b49983bb12491777765cf643c4ebc0c3315bfea8",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T18:09:49Z",
+"reasons": [
+"matches Google Chrome (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+"url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
 },
 "366527a69ddbc7ca49e112fec652fe571faee5fa645561485752cfd48aa8ab2b": {
 "category": "tech",
@@ -22404,6 +22698,27 @@
 ],
 "weight": 1
 },
+"3d73d854405b4b509c4b17887340b3dada73850ca542855f715c880082578a1a": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "3d73d854405b4b509c4b17887340b3dada73850ca542855f715c880082578a1a",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:30:18Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+"weight": 1
+},
 "3d7cc1abdab99ce17b43967523d7ab01b2d95946d247928c5c5e4769fb0af4eb": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -22574,6 +22889,27 @@
 "sources": [
 "BBC World"
 ],
+"weight": 1
+},
+"3e47b7eecd8d1fac363c963d5e9a1bdaf17ba98a52010e0d5a4a2b28f0f951c5": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "3e47b7eecd8d1fac363c963d5e9a1bdaf17ba98a52010e0d5a4a2b28f0f951c5",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T18:31:20Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
+"url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
 "weight": 1
 },
 "3e4f14908f6fe92119fe3e6f8995f91f72af4ae79dfc2495098f345286ce10fd": {
@@ -22947,6 +23283,22 @@
 "vendor": "Apache"
 }
 ]
+},
+"3f5ec7f1e31df87e7422520bb71e187cedf5b953a50a480a9f54ebdf215580c7": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "3f5ec7f1e31df87e7422520bb71e187cedf5b953a50a480a9f54ebdf215580c7",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:00:00Z",
+"route": "drop",
+"source": "The Record",
+"source_type": "rss",
+"sources": [
+"The Record"
+],
+"title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+"url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
 },
 "3f6c5a71fba81038c4fe0fd8c082937ae895ec0043e20012b70a3b1325a1916b": {
 "category": "world",
@@ -25552,6 +25904,27 @@
 ],
 "weight": 1
 },
+"45ef435597c3fab059df59b6b6e2be1a2eceb1fa211a3877b0c33f03d8bb59c0": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "45ef435597c3fab059df59b6b6e2be1a2eceb1fa211a3877b0c33f03d8bb59c0",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T19:02:19Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+"url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go",
+"weight": 1
+},
 "45f228316dd0d78b22ee15d80efe74175b06c0ca09c39e17400165d9fb04f918": {
 "category": "world",
 "coverage_count": 1,
@@ -26027,6 +26400,22 @@
 ],
 "url": "https://allafrica.com/stories/202612040177.html",
 "weight": 1
+},
+"474cb4f57223a4f22b0fe3341f92228dc5dbdbf0add80bcab742964f27bd1fbe": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "474cb4f57223a4f22b0fe3341f92228dc5dbdbf0add80bcab742964f27bd1fbe",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:39:25Z",
+"route": "drop",
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+"url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs"
 },
 "4761c1bba41d5212e479101674ed68a109063a2950526070a653a2d724ba1128": {
 "category": "tech",
@@ -26810,6 +27199,27 @@
 ],
 "weight": 1
 },
+"495a49da2cf480ab1fbfca8342f0a4e6974c9eca0486e4be8295dcdcde9b35ae": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "495a49da2cf480ab1fbfca8342f0a4e6974c9eca0486e4be8295dcdcde9b35ae",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:05:19Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+"url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+"weight": 1
+},
 "49635e5a6bb3c452adb9205edd7ff3d64e803a0764b9e987195cdca32898be3e": {
 "category": "tech",
 "coverage_count": 1,
@@ -27520,6 +27930,27 @@
 ],
 "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
 "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale"
+},
+"4b00f70a11b8a8e4a7ea63a00936da68121ffbc85ff843a4fbb0721e012fb7d4": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "4b00f70a11b8a8e4a7ea63a00936da68121ffbc85ff843a4fbb0721e012fb7d4",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:12:19Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Colombia arrests three linked to bombing attacks on media outlets",
+"url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
+"weight": 1
 },
 "4b022e0cd5de2a5a8a861f78b177577c33935c8beb4bcaef49c22fe6dabf37ff": {
 "category": "tech",
@@ -30923,6 +31354,22 @@
 ],
 "weight": 1
 },
+"55eff638365bb4472732bc4ad4f997f4cffd4a7dd92c2115251905e13175e3de": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "55eff638365bb4472732bc4ad4f997f4cffd4a7dd92c2115251905e13175e3de",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T18:45:03Z",
+"route": "drop",
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "Trump is flip-flopping on Jensen Huang — or is he?",
+"url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+},
 "55f4969568768b3b6ef329a0dbe6bee6e79d0135ab836dd235a5ffe2232ac569": {
 "category": "world",
 "coverage_count": 1,
@@ -34007,6 +34454,22 @@
 "Dark Reading"
 ]
 },
+"5f0d355fe020454b6e7c7116ca04e9d4e55c5fbd27fc5035fc22912f0351aa94": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "5f0d355fe020454b6e7c7116ca04e9d4e55c5fbd27fc5035fc22912f0351aa94",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T17:10:18Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "Research roundup: 6 cool science stories we almost missed",
+"url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/"
+},
 "5f0d9d5989ba38a6cb576b2fa9637421013d4dd35ae5667864abf626397b4dfa": {
 "category": "world",
 "coverage_count": 1,
@@ -35502,6 +35965,22 @@
 ],
 "weight": 3
 },
+"6385ab67bf82f58dfb25f69ed7de3714413efb0a2eb30f205293cb2a67ef5ef3": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "6385ab67bf82f58dfb25f69ed7de3714413efb0a2eb30f205293cb2a67ef5ef3",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T22:52:03Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+"url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+},
 "6391b7efc46af657b0a01fb45901183416e8469af7056cb0e4ccc845edf67f50": {
 "category": "world",
 "coverage_count": 1,
@@ -35751,6 +36230,34 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"647590b0215a03c479435386e081af3996e427cd6a4383e46c8c0f51da579866": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "647590b0215a03c479435386e081af3996e427cd6a4383e46c8c0f51da579866",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T16:25:19Z",
+"reasons": [
+"matches Microsoft (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"title": "November's Outages Are a Resilience Wake-up Call",
+"url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
 },
 "6497d57a09793fa555d237b1eae33dc1af93425122c2343b93908d849b4269e7": {
 "category": "tech",
@@ -36733,6 +37240,22 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"6756b306d0a216c1f77280590c402e09bd7c03ff149c02f2b8fd073a617f0d6c": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "6756b306d0a216c1f77280590c402e09bd7c03ff149c02f2b8fd073a617f0d6c",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T16:16:11Z",
+"route": "drop",
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+"url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
 },
 "676b4560f0d1c1cd7169e2c97df18a1ab700518b7f64be59d19ce3cf22bc1b18": {
 "category": "world",
@@ -38954,6 +39477,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"6dc47bd1baccfdf27a9106208e757c6b1605e514a443f1f4fef3f654150d6fe4": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "6dc47bd1baccfdf27a9106208e757c6b1605e514a443f1f4fef3f654150d6fe4",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T19:34:49Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Pakistani female squash star: ‘Turn your deafness into a strength’",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss",
 "weight": 1
 },
 "6dc4a06d24db639844a397a15e42948bb43835b45d7a170078063d1dc3b66908": {
@@ -41531,6 +42075,27 @@
 ],
 "weight": 1
 },
+"74ee97687edbc0ec25dd43c19aac15b68660d1f3ee4101130bb9190c7060b60d": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "74ee97687edbc0ec25dd43c19aac15b68660d1f3ee4101130bb9190c7060b60d",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:50:58Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
+"weight": 1
+},
 "750aa084d52f4fcc7c37794bdc345df423df147f3599d1a63f294bf8cc04816b": {
 "category": "tech",
 "coverage_count": 1,
@@ -41867,6 +42432,27 @@
 "vendor": "Google"
 }
 ]
+},
+"75c22b2ea0cce1bc18764e12598e33e58b50e82f7ca018ef6ffd33551cbffa9d": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "75c22b2ea0cce1bc18764e12598e33e58b50e82f7ca018ef6ffd33551cbffa9d",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T22:26:29Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+"url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
+"weight": 1
 },
 "75c5406bd92983dc991be6baa9751c19a91881bd4dfb3150fe80a814017acb43": {
 "category": "vulnerabilities",
@@ -43518,6 +44104,27 @@
 ],
 "weight": 1
 },
+"7a5fa4dfd0d2a334dcdcce856d663b5d96965f94837c685f6f1f046920bb7dc1": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "7a5fa4dfd0d2a334dcdcce856d663b5d96965f94837c685f6f1f046920bb7dc1",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T18:34:47Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+"url": "https://www.bbc.co.uk/news/articles/ck987p066nllo",
+"weight": 1
+},
 "7a6da4c820f41c48b8e00e413ff81454e18b30270887ef22bbc90fc4a0e1cce9": {
 "category": "tech",
 "coverage_count": 1,
@@ -44211,6 +44818,27 @@
 "sources": [
 "allAfrica Rwanda"
 ],
+"weight": 1
+},
+"7c6cab3fb9c646a5b2fe56a4cbd1c5f6fbb7d6514308b83d69a4a295b4771965": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "7c6cab3fb9c646a5b2fe56a4cbd1c5f6fbb7d6514308b83d69a4a295b4771965",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:33:05Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Daughter of Uzbekistan’s president elected governing party leader",
+"url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
 "weight": 1
 },
 "7c92192a20c22fb8cdb740627770a8a4fe5cc832a01decf8746f73645a2be7c0": {
@@ -50045,7 +50673,7 @@
 "coverage_count": 1,
 "first_seen": "2026-11-06T16:11:32Z",
 "id": "8da59c42f3b4baa2ab35d627a5c34e08bb3e43c4b9c856cb9309781ca84bd7c7",
-"last_seen": "2026-11-24",
+"last_seen": "2026-12-04",
 "route": "drop",
 "source": "The Verge",
 "source_type": "rss",
@@ -50613,6 +51241,27 @@
 "hn"
 ],
 "weight": 3
+},
+"8f09c89daf2ed998677914d8d23da67415ddd1e6072d0211cfd65713ae34e364": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "8f09c89daf2ed998677914d8d23da67415ddd1e6072d0211cfd65713ae34e364",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T18:00:30Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
+"url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
+"weight": 1
 },
 "8f1bfca9a454b56c74a4198ac758730554dadc2fe73a4f4b574f1c0d769f4db9": {
 "category": "world",
@@ -51403,6 +52052,22 @@
 ],
 "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
 "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/"
+},
+"9142f6ea06a2b0946a9abfdb67f883629915580700719d5277ae231a43cf609e": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "9142f6ea06a2b0946a9abfdb67f883629915580700719d5277ae231a43cf609e",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T17:30:00Z",
+"route": "drop",
+"source": "The Record",
+"source_type": "rss",
+"sources": [
+"The Record"
+],
+"title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+"url": "https://therecord.media/artificial-intelligence-doj-regulation"
 },
 "915bcdf63deeeb43a5c183142e9d61db27f825a530eefc563434a2afece7d20b": {
 "category": "world",
@@ -52221,6 +52886,27 @@
 "topic_hits": [
 "Africa"
 ],
+"weight": 1
+},
+"933e8d24e9503d04dfd39f70fb0baa1ffeae74ef00a15dd488446a589175f29f": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "933e8d24e9503d04dfd39f70fb0baa1ffeae74ef00a15dd488446a589175f29f",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:19:52Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+"url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
 "weight": 1
 },
 "93617150b78a4e3d044666d901a6a6dbd8387a00c5fb0924b367cbf2cfefb8b0": {
@@ -54943,6 +55629,31 @@
 ],
 "weight": 1
 },
+"9b532dd15d4dd0adbec97f3f26a56d63c9a4b9d43ed148dfe7b7ae6092b6abda": {
+"big_story_hits": [
+"nuclear"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "9b532dd15d4dd0adbec97f3f26a56d63c9a4b9d43ed148dfe7b7ae6092b6abda",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T18:47:22Z",
+"reasons": [
+"big story: nuclear",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+"url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
+"weight": 1
+},
 "9b7caf67fef41442059c01782d3000fcccf1ba17ebc178b959a6e6eb33c59c65": {
 "category": "world",
 "coverage_count": 1,
@@ -55205,6 +55916,22 @@
 ],
 "title": "Professor says West Point fired him for challenging climate science censorship",
 "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/"
+},
+"9c604b767c1feaaaa18c8693f7a444487a59fd59543086fe2dfcaf0adde1b18e": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "9c604b767c1feaaaa18c8693f7a444487a59fd59543086fe2dfcaf0adde1b18e",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T18:27:06Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "The European Space Agency is seeking its own human spaceflight program",
+"url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/"
 },
 "9c61d06de4147df92cc17c14dd1b2ec79a7ae66e67bf4b139e26be330f456bbf": {
 "category": "tech",
@@ -58830,6 +59557,36 @@
 "vulncheck_kev"
 ]
 },
+"CVE-2022-1993": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2022-1993"
+],
+"cvss": 8.1,
+"epss": 0.36725,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2022-1993",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2022-1993: Gogs Gogs Improper Limitation of a Pathname to a Restricted Directory",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-1993"
+},
 "CVE-2022-24637": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -61488,6 +62245,38 @@
 "vulncheck_kev"
 ]
 },
+"CVE-2025-34073": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-34073"
+],
+"epss": 0.05539,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2025-34073",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-04",
+"published": "2026-12-04T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-34073: Improper Neutralization of Special Elements used in an OS Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-34073"
+},
 "CVE-2025-39483": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -63501,6 +64290,38 @@
 ],
 "tags": [
 "vulncheck_kev"
+]
+},
+"CVE-2026-10040": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-10040"
+],
+"cvss": 6.8,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-10040",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:19:09Z",
+"reasons": [
+"matches Arista (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-10040: A user with local eos-admin privileges on affected Arista EOS (Extensible Operating System) platforms where secure boot is enabled can…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10040",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Arista",
+"tier": 1,
+"vendor": "Arista"
+}
 ]
 },
 "CVE-2026-100968": {
@@ -69292,9 +70113,11 @@
 "cve_ids": [
 "CVE-2026-107933"
 ],
+"cvss": 6.5,
+"epss": 0.00274,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-107933",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-04",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -75314,14 +76137,16 @@
 "cve_ids": [
 "CVE-2026-112162"
 ],
+"cvss": 9.8,
+"epss": 0.00474,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-112162",
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-04",
 "route": "alert",
-"score": 7,
+"score": 10,
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
@@ -88339,9 +89164,11 @@
 "cve_ids": [
 "CVE-2026-115625"
 ],
+"cvss": 6.5,
+"epss": 0.0031,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-115625",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-04",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -88592,6 +89419,39 @@
 ],
 "tags": [
 "vulncheck_kev"
+]
+},
+"CVE-2026-115984": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-115984"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-115984",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:19:13Z",
+"reasons": [
+"CVSS 7.1",
+"matches Apache Struts (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-115984: Missing or incorrect authorization checks in several legacy Struts actions in dotCMS allow an authenticated back-end user who holds a…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115984",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Struts",
+"tier": 2,
+"vendor": "Apache"
+}
 ]
 },
 "CVE-2026-116001": {
@@ -90197,6 +91057,72 @@
 "term": "Microsoft",
 "tier": 2,
 "vendor": "Microsoft"
+}
+]
+},
+"CVE-2026-11704": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-11704"
+],
+"cvss": 6.4,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-11704",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:19:14Z",
+"reasons": [
+"matches Arista (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-11704: On affected platforms running Arista EOS with Streaming Telemetry Agent (TerminAttr) configured to stream to CloudVision, unexpected data…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11704",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Arista",
+"tier": 1,
+"vendor": "Arista"
+}
+]
+},
+"CVE-2026-11705": {
+"alerted": true,
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-11705"
+],
+"cvss": 9.0,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-11705",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:19:14Z",
+"reasons": [
+"CVSS 9.0",
+"matches Arista (Tier 1)"
+],
+"route": "alert",
+"score": 7,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-11705: On affected platforms running Arista EOS with Streaming Telemetry Agent (TerminAttr) configured to run as TerminAttrRW, system data may be…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11705",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Arista",
+"tier": 1,
+"vendor": "Arista"
 }
 ]
 },
@@ -115707,6 +116633,38 @@
 }
 ]
 },
+"CVE-2026-12546": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-12546"
+],
+"cvss": 6.0,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-12546",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:19:17Z",
+"reasons": [
+"matches Arista (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-12546: On affected platforms running Arista EOS (Extensible Operating System) configured with next-hop redirection features—such as Policy-Based…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12546",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Arista",
+"tier": 1,
+"vendor": "Arista"
+}
+]
+},
 "CVE-2026-125615": {
 "category": "vulnerabilities",
 "coverage_count": 2,
@@ -130350,6 +131308,33 @@
 "Zero Day Initiative"
 ]
 },
+"CVE-2026-131841": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-131841"
+],
+"epss": 0.0076,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-131841",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-131841: meril blog_floating_button Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131841"
+},
 "CVE-2026-131914": {
 "alerted": true,
 "alerted_tags": [
@@ -133885,6 +134870,40 @@
 }
 ]
 },
+"CVE-2026-133638": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-133638"
+],
+"cvss": 8.8,
+"epss": 0.00256,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-133638",
+"last_seen": "2026-12-04",
+"published": "2026-11-30T12:18:02Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache Struts (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-133638: Cross-site request forgery (CSRF) vulnerability in Apache Struts",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133638",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Struts",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
 "CVE-2026-133640": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -133944,6 +134963,108 @@
 ],
 "title": "CVE-2026-133641: Asymmetric resource consumption (amplification) vulnerability in Apache Struts",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133641",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Struts",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-133642": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-133642"
+],
+"cvss": 9.1,
+"epss": 0.00383,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-133642",
+"last_seen": "2026-12-04",
+"published": "2026-11-30T12:18:02Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache Struts (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-133642: Interpretation conflict vulnerability in Apache Struts",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133642",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Struts",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-133644": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-133644"
+],
+"cvss": 9.8,
+"epss": 0.00378,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-133644",
+"last_seen": "2026-12-04",
+"published": "2026-11-30T12:18:02Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache Struts (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-133644: Incorrect authorization vulnerability in Apache Struts",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133644",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Struts",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-133649": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-133649"
+],
+"cvss": 9.8,
+"epss": 0.00392,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-133649",
+"last_seen": "2026-12-04",
+"published": "2026-11-30T11:17:43Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache Struts (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-133649: Incorrect authorization vulnerability in Apache Struts",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133649",
 "vendor_matches": [
 {
 "points": 2,
@@ -134732,7 +135853,7 @@
 },
 "CVE-2026-134250": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-134250"
 ],
@@ -134746,6 +135867,7 @@
 "source": "VulnCheck KEV",
 "source_type": "vulncheck_kev",
 "sources": [
+"NVD",
 "VulnCheck KEV"
 ],
 "tags": [
@@ -134868,7 +135990,7 @@
 "cvss": 8.2,
 "first_seen": "2026-11-21T21:03:21Z",
 "id": "CVE-2026-134459",
-"last_seen": "2026-11-23",
+"last_seen": "2026-12-04",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -134950,16 +136072,19 @@
 ]
 },
 "CVE-2026-134747": {
+"alerted": true,
 "category": "vulnerabilities",
 "coverage_count": 1,
 "cve_ids": [
 "CVE-2026-134747"
 ],
+"cvss": 9.1,
+"epss": 0.00279,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-134747",
-"last_seen": "2026-11-30",
-"route": "digest",
-"score": 4,
+"last_seen": "2026-12-04",
+"route": "alert",
+"score": 8,
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
@@ -135139,11 +136264,13 @@
 "cve_ids": [
 "CVE-2026-135119"
 ],
+"cvss": 7.5,
+"epss": 0.00274,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-135119",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-04",
 "route": "digest",
-"score": 4,
+"score": 6,
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
@@ -135207,7 +136334,7 @@
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-11-23",
+"last_seen": "2026-12-04",
 "route": "alert",
 "score": 9,
 "source": "NVD",
@@ -136339,7 +137466,7 @@
 "vulncheck_kev"
 ],
 "category": "vulnerabilities",
-"coverage_count": 4,
+"coverage_count": 5,
 "cve_ids": [
 "CVE-2026-136858"
 ],
@@ -136353,13 +137480,14 @@
 "new VulnCheck KEV",
 "CVSS 9.1",
 "matches JetBrains TeamCity (Tier 3)",
-"4 sources"
+"5 sources"
 ],
 "route": "alert",
 "score": 10,
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
+"BleepingComputer",
 "NVD",
 "SecurityWeek",
 "The Hacker News",
@@ -136626,7 +137754,7 @@
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-04",
 "route": "alert",
 "score": 7,
 "source": "NVD",
@@ -136652,7 +137780,7 @@
 "cvss": 8.1,
 "first_seen": "2026-11-26T21:58:08Z",
 "id": "CVE-2026-137503",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-04",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -136794,7 +137922,7 @@
 "cvss": 8.8,
 "first_seen": "2026-11-26T21:58:08Z",
 "id": "CVE-2026-137566",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-04",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -137867,6 +138995,36 @@
 }
 ]
 },
+"CVE-2026-138004": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138004"
+],
+"cvss": 10.0,
+"epss": 0.02142,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-138004",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 10.0",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-138004: trendnet tew-733gr Improper Neutralization of Special Elements used in a Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138004"
+},
 "CVE-2026-138026": {
 "alerted": true,
 "category": "vulnerabilities",
@@ -137880,7 +139038,7 @@
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-04",
 "route": "alert",
 "score": 7,
 "source": "NVD",
@@ -142070,7 +143228,7 @@
 "cvss": 3.1,
 "first_seen": "2026-11-30T22:56:15Z",
 "id": "CVE-2026-139902",
-"last_seen": "2026-12-02",
+"last_seen": "2026-12-04",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -142091,36 +143249,51 @@
 ]
 },
 "CVE-2026-139934": {
+"alerted": true,
+"alerted_tags": [
+"cisa_kev"
+],
 "category": "vulnerabilities",
-"coverage_count": 2,
+"coverage_count": 3,
 "cve_ids": [
 "CVE-2026-139934"
 ],
 "cvss": 9.8,
+"epss": 0.01499,
 "first_seen": "2026-12-04T07:44:56Z",
 "id": "CVE-2026-139934",
+"keyword_hits": [
+"unauthenticated"
+],
 "last_seen": "2026-12-04",
 "published": "2026-12-04T00:19:11Z",
 "reasons": [
+"new CISA KEV",
 "CVSS 9.8",
-"matches Azure (Tier 3)"
+"unauthenticated",
+"matches Microsoft (Tier 2)",
+"3 sources"
 ],
-"route": "digest",
-"score": 6,
+"route": "alert",
+"score": 10,
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
+"CISA KEV",
 "Microsoft MSRC",
 "NVD"
+],
+"tags": [
+"cisa_kev"
 ],
 "title": "CVE-2026-139934: Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
 "vendor_matches": [
 {
 "points": 2,
-"term": "Azure",
-"tier": 3,
-"vendor": "Azure"
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
 }
 ]
 },
@@ -142775,7 +143948,7 @@
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-12-03",
+"last_seen": "2026-12-04",
 "published": "2026-12-02T18:19:00Z",
 "reasons": [
 "CVSS 9.8",
@@ -142799,6 +143972,36 @@
 "vendor": "MCP server"
 }
 ]
+},
+"CVE-2026-142596": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142596"
+],
+"cvss": 7.5,
+"epss": 0.00685,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-142596",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.5",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-142596: Exposure of Sensitive Information to an Unauthorized Actor",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142596"
 },
 "CVE-2026-142801": {
 "category": "vulnerabilities",
@@ -146428,6 +147631,39 @@
 }
 ]
 },
+"CVE-2026-145073": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-145073"
+],
+"cvss": 8.2,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-145073",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T17:19:39Z",
+"reasons": [
+"CVSS 8.2",
+"matches Ollama (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-145073: LaraDashboard through 1.5.2 contains a server-side request forgery vulnerability in OllamaUrlValidator that allows Superadmins to bypass…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Ollama",
+"tier": 3,
+"vendor": "Ollama"
+}
+]
+},
 "CVE-2026-14676": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -149593,6 +150829,135 @@
 "term": "MCP server",
 "tier": 3,
 "vendor": "MCP server"
+}
+]
+},
+"CVE-2026-52895": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-52895"
+],
+"cvss": 6.3,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-52895",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:19:41Z",
+"reasons": [
+"matches Arista (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-52895: On affected platforms running Arista EOS with Streaming Telemetry Agent (TerminAttr), user credentials can be seen and altered by users…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52895",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Arista",
+"tier": 1,
+"vendor": "Arista"
+}
+]
+},
+"CVE-2026-52896": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-52896"
+],
+"cvss": 8.2,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-52896",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:19:41Z",
+"reasons": [
+"CVSS 8.2",
+"matches Arista (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-52896: On affected platforms running Arista EOS with Streaming Telemetry Agent (TerminAttr) configured with gRPC tunnel, TerminAttr may improperly…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52896",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Arista",
+"tier": 1,
+"vendor": "Arista"
+}
+]
+},
+"CVE-2026-52897": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-52897"
+],
+"cvss": 6.3,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-52897",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:19:41Z",
+"reasons": [
+"matches Arista (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-52897: On affected platforms running Arista EOS with Streaming Telemetry Agent (TerminAttr) configured to stream to CloudVision, the privilege…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52897",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Arista",
+"tier": 1,
+"vendor": "Arista"
+}
+]
+},
+"CVE-2026-52898": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-52898"
+],
+"cvss": 4.3,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-52898",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:19:41Z",
+"reasons": [
+"matches Arista (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-52898: On affected platforms running Arista EOS with Streaming Telemetry Agent (TerminAttr) configured to stream to CloudVision with the…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52898",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Arista",
+"tier": 1,
+"vendor": "Arista"
 }
 ]
 },
@@ -160578,9 +161943,11 @@
 "cve_ids": [
 "CVE-2026-79096"
 ],
+"cvss": 6.1,
+"epss": 0.0033,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-79096",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-04",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -164222,9 +165589,11 @@
 "cve_ids": [
 "CVE-2026-80232"
 ],
+"cvss": 6.5,
+"epss": 0.00392,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-80232",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-04",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -164245,16 +165614,19 @@
 ]
 },
 "CVE-2026-80257": {
+"alerted": true,
 "category": "vulnerabilities",
 "coverage_count": 1,
 "cve_ids": [
 "CVE-2026-80257"
 ],
+"cvss": 9.8,
+"epss": 0.00358,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-80257",
-"last_seen": "2026-11-30",
-"route": "digest",
-"score": 4,
+"last_seen": "2026-12-04",
+"route": "alert",
+"score": 8,
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
@@ -164272,17 +165644,88 @@
 }
 ]
 },
+"CVE-2026-80325": {
+"alerted": true,
+"alerted_tags": [
+"cisa_kev"
+],
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-80325"
+],
+"cvss": 9.9,
+"epss": 0.00697,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-80325",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T00:00:00Z",
+"reasons": [
+"new CISA KEV",
+"CVSS 9.9"
+],
+"route": "alert",
+"score": 10,
+"source": "CISA KEV",
+"source_type": "cisa_kev",
+"sources": [
+"CISA KEV",
+"NVD"
+],
+"tags": [
+"cisa_kev"
+],
+"title": "CVE-2026-80325: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+},
+"CVE-2026-80326": {
+"alerted": true,
+"alerted_tags": [
+"cisa_kev"
+],
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-80326"
+],
+"cvss": 9.3,
+"epss": 0.00605,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-80326",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T00:00:00Z",
+"reasons": [
+"new CISA KEV",
+"CVSS 9.3"
+],
+"route": "alert",
+"score": 10,
+"source": "CISA KEV",
+"source_type": "cisa_kev",
+"sources": [
+"CISA KEV",
+"NVD"
+],
+"tags": [
+"cisa_kev"
+],
+"title": "CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+},
 "CVE-2026-80334": {
+"alerted": true,
 "category": "vulnerabilities",
 "coverage_count": 1,
 "cve_ids": [
 "CVE-2026-80334"
 ],
+"cvss": 9.1,
+"epss": 0.00298,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-80334",
-"last_seen": "2026-11-30",
-"route": "digest",
-"score": 4,
+"last_seen": "2026-12-04",
+"route": "alert",
+"score": 8,
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
@@ -164325,16 +165768,19 @@
 ]
 },
 "CVE-2026-81037": {
+"alerted": true,
 "category": "vulnerabilities",
 "coverage_count": 1,
 "cve_ids": [
 "CVE-2026-81037"
 ],
+"cvss": 9.1,
+"epss": 0.00274,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-81037",
-"last_seen": "2026-11-30",
-"route": "digest",
-"score": 4,
+"last_seen": "2026-12-04",
+"route": "alert",
+"score": 8,
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
@@ -167969,9 +169415,11 @@
 "cve_ids": [
 "CVE-2026-86459"
 ],
+"cvss": 6.5,
+"epss": 0.0035,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-86459",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-04",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -168028,11 +169476,13 @@
 "cve_ids": [
 "CVE-2026-86549"
 ],
+"cvss": 8.8,
+"epss": 0.00198,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-86549",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-04",
 "route": "digest",
-"score": 4,
+"score": 6,
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
@@ -168255,6 +169705,40 @@
 "term": "Windows",
 "tier": 2,
 "vendor": "Microsoft"
+}
+]
+},
+"CVE-2026-87728": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-87728"
+],
+"cvss": 9.1,
+"epss": 0.00279,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "CVE-2026-87728",
+"last_seen": "2026-12-04",
+"published": "2026-11-30T08:18:00Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-87728: Authorization bypass through User-Controlled key vulnerability in Apache OpenMeetings. This issue affects Apache OpenMeetings: from…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87728",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
 }
 ]
 },
@@ -169648,9 +171132,11 @@
 "cve_ids": [
 "CVE-2026-88468"
 ],
+"cvss": 6.5,
+"epss": 0.00299,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-88468",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-04",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -170029,16 +171515,19 @@
 ]
 },
 "CVE-2026-89194": {
+"alerted": true,
 "category": "vulnerabilities",
 "coverage_count": 1,
 "cve_ids": [
 "CVE-2026-89194"
 ],
+"cvss": 9.8,
+"epss": 0.0034,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-89194",
-"last_seen": "2026-11-30",
-"route": "digest",
-"score": 4,
+"last_seen": "2026-12-04",
+"route": "alert",
+"score": 8,
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
@@ -170203,23 +171692,38 @@
 },
 "CVE-2026-90625": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-90625"
 ],
+"cvss": 9.8,
 "epss": 0.00329,
 "first_seen": "2026-12-04T07:44:56Z",
 "id": "CVE-2026-90625",
 "last_seen": "2026-12-04",
 "published": "2026-12-03T06:00:00Z",
-"route": "drop",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
 "source": "Zero Day Initiative",
 "source_type": "rss",
 "sources": [
+"NVD",
 "Zero Day Initiative"
 ],
 "title": "ZDI-26-1175: OpenOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1175/"
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1175/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
 },
 "CVE-2026-90626": {
 "category": "vulnerabilities",
@@ -172041,9 +173545,11 @@
 "cve_ids": [
 "CVE-2026-92089"
 ],
+"cvss": 6.5,
+"epss": 0.00289,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-92089",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-04",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -172469,11 +173975,13 @@
 "cve_ids": [
 "CVE-2026-92840"
 ],
+"cvss": 7.5,
+"epss": 0.00291,
 "first_seen": "2026-11-30T09:44:18Z",
 "id": "CVE-2026-92840",
-"last_seen": "2026-11-30",
+"last_seen": "2026-12-04",
 "route": "digest",
-"score": 4,
+"score": 6,
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
@@ -187026,6 +188534,22 @@
 ],
 "weight": 1
 },
+"a47bd907c692d2fc3bc5eb5596990bf4a0b3a511804bb27888b1d6b131f0f1a8": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "a47bd907c692d2fc3bc5eb5596990bf4a0b3a511804bb27888b1d6b131f0f1a8",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:37:49Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+"url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
+},
 "a47c6fbec8dd73f3cb8eec65b29bf90e59009087ee7c83252cf70bd3be001f80": {
 "category": "world",
 "coverage_count": 1,
@@ -188228,6 +189752,27 @@
 ],
 "title": "Silicon Valley, is this your king?",
 "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+},
+"a769de5d736438e0095ce633e3e16a365811d375e78164151ad18e1b6aa55bf1": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "a769de5d736438e0095ce633e3e16a365811d375e78164151ad18e1b6aa55bf1",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:55:57Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Trump posthumously pardons jazz legend Billie Holiday",
+"url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo",
+"weight": 1
 },
 "a77346b809c50123af135e80816f8bc7f949bc007e6e76a75cbb8fbab526c66e": {
 "category": "tech",
@@ -191335,6 +192880,30 @@
 ],
 "weight": 1
 },
+"aee5fa58f20d673e7ff3e2ea4d2e700739c34a3e22f516ed60cdce5d26702108": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "aee5fa58f20d673e7ff3e2ea4d2e700739c34a3e22f516ed60cdce5d26702108",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T12:37:52Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+"url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+"weight": 3
+},
 "aeecc1a3dc50d949785c710ebd492b229b4cbf2056bc809e3ebefeb2349f190a": {
 "category": "world",
 "coverage_count": 1,
@@ -192457,6 +194026,30 @@
 "The Record"
 ]
 },
+"b2a1f7e9a7764420e716e52e60068f3e0391b6ddc944fa4214c64d08163443ff": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "b2a1f7e9a7764420e716e52e60068f3e0391b6ddc944fa4214c64d08163443ff",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T09:15:31Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "How I almost found the eMudhra d=4 Private Key",
+"url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+"weight": 3
+},
 "b2a32b63d5da229fa21358c95158e1c9b5e24d974d03d1ddb2c55243bf815504": {
 "category": "world",
 "coverage_count": 1,
@@ -192890,6 +194483,27 @@
 "sources": [
 "The Record"
 ]
+},
+"b3d9f7f25df9451148c65404b98e9a00d6d33d3505f4d253408514dcec0f2323": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "b3d9f7f25df9451148c65404b98e9a00d6d33d3505f4d253408514dcec0f2323",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:31:42Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
+"url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
+"weight": 1
 },
 "b3ead800daec9fe774f451f286677c36ad6d5b48021b47c3866f9f2566dd58b5": {
 "category": "world",
@@ -194596,6 +196210,27 @@
 "Ars Technica"
 ]
 },
+"b88966f9f64365f88a8a22a64d5168c2f734fe40cba66f1f4ff2f57d1666b15f": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "b88966f9f64365f88a8a22a64d5168c2f734fe40cba66f1f4ff2f57d1666b15f",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:54:46Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+"url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o",
+"weight": 1
+},
 "b88ad541f9ffcd425c77a917362e523b39001464cdd21382a8db57dbed9e8405": {
 "category": "security",
 "coverage_count": 1,
@@ -196140,6 +197775,27 @@
 "sources": [
 "The Hacker News"
 ]
+},
+"bc93850518dd6ab1234125ded1cc0afd8b41398e882be8c443aa8b11667da6b6": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "bc93850518dd6ab1234125ded1cc0afd8b41398e882be8c443aa8b11667da6b6",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:02:42Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+"url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
+"weight": 1
 },
 "bc9c1927c7e1fb0feb4d0631fe705f14fe530a6971e498442c9bfe58a194d979": {
 "category": "world",
@@ -200562,6 +202218,34 @@
 "url": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss",
 "weight": 1
 },
+"c907820a476e4081d19bd59a732a7169ff0ed99218572f07704eb76983f49b70": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "c907820a476e4081d19bd59a732a7169ff0ed99218572f07704eb76983f49b70",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T20:09:20Z",
+"reasons": [
+"matches Google Chrome (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "Chrome will stop trusting popular HTTPS certificates in March",
+"url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
 "c9163299951129ff3063c411122070d170ba93fd6449a4d258e44cd1eabbe232": {
 "category": "tech",
 "coverage_count": 1,
@@ -201148,6 +202832,27 @@
 "sources": [
 "The Verge"
 ]
+},
+"caf5eadcc1f114e8ff55170e44e1034ae01d3448af7fbe915da90fea32cda8f7": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "caf5eadcc1f114e8ff55170e44e1034ae01d3448af7fbe915da90fea32cda8f7",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T19:28:06Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+"url": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
+"weight": 1
 },
 "cb1615c3cded508a6c021538de76722a1185b485fe98eae7d1eb1677d1a09cae": {
 "category": "world",
@@ -201953,6 +203658,27 @@
 ],
 "weight": 1
 },
+"cd31ac592d424c92bf9306635d40d6704cc1cd72f88aed75f21e44d0e545e6ef": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "cd31ac592d424c92bf9306635d40d6704cc1cd72f88aed75f21e44d0e545e6ef",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:27:47Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Nearly 30 million Americans are without health insurance in 2026: CDC",
+"url": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc?traffic_source=rss",
+"weight": 1
+},
 "cd3eb2a301724c7b2a94b2238eed3f711a235eb78563c32687b4529866501932": {
 "category": "world",
 "coverage_count": 1,
@@ -201966,6 +203692,27 @@
 "sources": [
 "BBC World"
 ],
+"weight": 1
+},
+"cd487ea4a57550b1153dad455befda130283f33d4938f09327735b33c52ddda8": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "cd487ea4a57550b1153dad455befda130283f33d4938f09327735b33c52ddda8",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T18:53:21Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "US judge says Kennedy Center can close in bump for Trump",
+"url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
 "weight": 1
 },
 "cd4f0186b6ebd1edb65b24ee188717d14cb0c27c73afede2b8ece46899a19a3c": {
@@ -203714,6 +205461,27 @@
 ],
 "weight": 1
 },
+"d1cadb432224388e07593bd2789041520192465f175129d7d2e1a5f9df7986bf": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "d1cadb432224388e07593bd2789041520192465f175129d7d2e1a5f9df7986bf",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:05:05Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban?traffic_source=rss",
+"weight": 1
+},
 "d1cbade68dd4918cd5501c1a1468a37959b0c97ff3cb18f452303a1cd73380f7": {
 "category": "world",
 "coverage_count": 1,
@@ -204331,6 +206099,27 @@
 "hn"
 ],
 "weight": 3
+},
+"d3a722532496f265fca99a7dd09b81b511cef38c91d4fa6ad56b7768e15bf436": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "d3a722532496f265fca99a7dd09b81b511cef38c91d4fa6ad56b7768e15bf436",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:00:52Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "US Supreme Court will not stop Fort Hood attacker's execution",
+"url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
+"weight": 1
 },
 "d3b2ac07dc8afe187b151ceb58dcf6de8101660daf928d02cef7723b49bb3f92": {
 "category": "world",
@@ -205384,6 +207173,22 @@
 }
 ]
 },
+"d670add1da4e10db239590c204daa9500ff3c8a8d6a7d2a67f15dcff97d15d0c": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "d670add1da4e10db239590c204daa9500ff3c8a8d6a7d2a67f15dcff97d15d0c",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T22:57:14Z",
+"route": "drop",
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "Drugs aren’t good for everyone",
+"url": "https://www.theverge.com/tldr/1050779/dare-for-adults"
+},
 "d67f24400add68352a36d4afb825c9aa35e070ac7713637c284bf32d8f64518d": {
 "category": "world",
 "coverage_count": 1,
@@ -206011,6 +207816,22 @@
 "The Hacker News"
 ]
 },
+"d8a2ab0dcc551651088a12b4a2942a452b9e23ab655c488f5ce653577de489b9": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "d8a2ab0dcc551651088a12b4a2942a452b9e23ab655c488f5ce653577de489b9",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T17:37:42Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "Robot dogs and drones win DARPA's disaster triage challenge",
+"url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/"
+},
 "d8b49f688cb847063ff2929f4830d77c29af5c2ab02a5a19fcadec1bd223b881": {
 "category": "world",
 "coverage_count": 1,
@@ -206150,6 +207971,34 @@
 ],
 "weight": 3
 },
+"d8f7046d15e0ca2d8d43ce73159c2c8c81e0370f349c1b99ca52b30c6edb85c2": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "d8f7046d15e0ca2d8d43ce73159c2c8c81e0370f349c1b99ca52b30c6edb85c2",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T17:53:03Z",
+"reasons": [
+"matches Apple (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+"url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apple",
+"tier": 2,
+"vendor": "Apple"
+}
+]
+},
 "d8fc5d934c1580ca0fbb7910f2a8d6b1eb2e871c5f2200841126230ea54f716a": {
 "category": "world",
 "coverage_count": 1,
@@ -206233,6 +208082,39 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"d92121bfac8ef2615206c95e2d1d08626ab69b4773d75f4eb0329ab69d462bfb": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "d92121bfac8ef2615206c95e2d1d08626ab69b4773d75f4eb0329ab69d462bfb",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T15:44:29Z",
+"reasons": [
+"matches Google Android (Tier 2)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+"url": "https://cleanyour.tv",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Android",
+"tier": 2,
+"vendor": "Google"
+}
+],
+"weight": 3
 },
 "d9282e7c8987d98c64213c2f52f5ed2ff21ab2114cd5867617a574c9ff850d00": {
 "category": "world",
@@ -207393,6 +209275,22 @@
 ],
 "weight": 1
 },
+"dcf966c7e83f7ba6d7af9e0fac533f985c0377fb9f0468ef05fae6045d8c560d": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "dcf966c7e83f7ba6d7af9e0fac533f985c0377fb9f0468ef05fae6045d8c560d",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:12:07Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+"url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+},
 "dcfa7307721d7dabbacc2a642e64ccc414fecd7d92bccd48161de9792321a7aa": {
 "category": "tech",
 "coverage_count": 1,
@@ -207860,6 +209758,27 @@
 "sources": [
 "The Verge"
 ]
+},
+"de13448344e8f08602e7af53ff70f40fb914b391af980e6cd33a0282d9f3d0b9": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "de13448344e8f08602e7af53ff70f40fb914b391af980e6cd33a0282d9f3d0b9",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:35:44Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+"weight": 1
 },
 "de36c6aa567d949452c18b4ac33f59733e72a066894f23f808357c4dc974040c": {
 "category": "tech",
@@ -208736,6 +210655,22 @@
 "sources": [
 "The Verge"
 ]
+},
+"e0af49accd3a5526ba0293b72f78e4a4115dcb573fbb5803e2e56a2021d381c8": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "e0af49accd3a5526ba0293b72f78e4a4115dcb573fbb5803e2e56a2021d381c8",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:42:36Z",
+"route": "drop",
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+"url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook"
 },
 "e0becc3bd5072d17a2cac332b61e15b17b07be34d3a18a571d4a69538245fd33": {
 "category": "security",
@@ -210259,6 +212194,27 @@
 "sources": [
 "The Verge"
 ]
+},
+"e4fd825ac7f5496dc13a9463293b85cb4943c56d620b238d45462b27a027f974": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "e4fd825ac7f5496dc13a9463293b85cb4943c56d620b238d45462b27a027f974",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:00:56Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "As the number of billionaires rises, how are they spending their wealth?",
+"url": "https://www.aljazeera.com/news/2026/12/4/as-the-number-of-billionaires-rises-how-are-they-spending-their-wealth?traffic_source=rss",
+"weight": 1
 },
 "e4ff4ef2812c56c1143dde1cbe64ed2cfb7d4016fc4654fb947b465deda771db": {
 "category": "world",
@@ -212448,6 +214404,34 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"eaaf166026775a45f4f9319907fcb42a7eb80e1a7d3c687a18bebfe5bd25362c": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "eaaf166026775a45f4f9319907fcb42a7eb80e1a7d3c687a18bebfe5bd25362c",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:56:42Z",
+"reasons": [
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"title": "G.SKILL website hacked to distribute malware in software downloads",
+"url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
 },
 "eab3f82d177a8798d8bf352ccb8fd055ab615d8365eceea607837aa9aa51c304": {
 "category": "tech",
@@ -215365,6 +217349,27 @@
 ],
 "weight": 1
 },
+"f2db5c3cbf6c2b4ba493b4e10dd6380f00a3a04ea21b864c1ba82b5318be5f3c": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "f2db5c3cbf6c2b4ba493b4e10dd6380f00a3a04ea21b864c1ba82b5318be5f3c",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T21:04:24Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+"url": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss",
+"weight": 1
+},
 "f2dd7d9feb52378ce635e0fecdf2aa83fb05a3e0a24b78b87490d88c5511ca4f": {
 "category": "tech",
 "coverage_count": 1,
@@ -216610,6 +218615,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"f5b6b7ebed074b32d7410e985885c874648cbcbf4235eee559d54aa6abf0b7da": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "f5b6b7ebed074b32d7410e985885c874648cbcbf4235eee559d54aa6abf0b7da",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T18:46:21Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Democrats secure 260 seats in US House – the most in more than 30 years",
+"url": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss",
 "weight": 1
 },
 "f5bd227ad7cd94f7c089134294d762b65de053a9e27fe4ef848006d679fcef5a": {
@@ -219639,6 +221665,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"fedbcc51f363c3045358f627a4347ea167c00e984770c0e259d5b3692f80e2d2": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T23:28:33Z",
+"id": "fedbcc51f363c3045358f627a4347ea167c00e984770c0e259d5b3692f80e2d2",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T18:12:02Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Jerusalem Daily: Newborn dies of cold in Gaza",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
 "weight": 1
 },
 "fedd9bfffa61457289ee3e132ee5cd86755f4633bf9704846a486ebbdc98b043": {
