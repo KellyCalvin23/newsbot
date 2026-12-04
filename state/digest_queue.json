@@ -5124,6 +5124,8 @@
 "cve_ids": [
 "CVE-2026-137855"
 ],
+"cvss": 4.3,
+"epss": 0.00547,
 "first_seen": "2026-12-04T07:44:56Z",
 "id": "CVE-2026-137855",
 "keyword_hits": [
@@ -7305,6 +7307,490 @@
 "Rwanda"
 ],
 "url": "https://allafrica.com/stories/202612040018.html",
+"weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-136988"
+],
+"cvss": 8.1,
+"epss": 0.00641,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "CVE-2026-136988",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "ThemeComplete Extra Product Options & Add-Ons for WooCommerce. The Extra Product Options & Add-Ons for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 7.6.2 via the `upload_file()` function called through the…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-136988: themecomplete woocommerce_tm_extra_product_options Unrestricted Upload of File with Dangerous Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136988"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-3105"
+],
+"cvss": 8.8,
+"epss": 0.00395,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "CVE-2025-3105",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "TangibleWP Vehica Core. The Vehica Core plugin for WordPress, used by the Vehica - Car Dealer & Listing WordPress Theme, is vulnerable to privilege escalation in all versions up to, and including, 1.0.97. This is due to the plugin not properly validating user meta fields prior to updating them in…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-3105: tangiblewp vehica_core Improper Privilege Management",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-3105"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "b12ddc0ff27ddc675108fbe35a2ae5f98bb0b8876581cb65c89096882b8f7670",
+"keyword_hits": [
+"actively exploited"
+],
+"last_seen": "2026-12-04",
+"published": "2026-12-04T10:50:25Z",
+"reasons": [
+"actively exploited",
+"matches Veeam (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+"title": "Hackers now exploiting critical Veeam flaws patched in August",
+"url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Veeam",
+"tier": 3,
+"vendor": "Veeam"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "a3406e371ea26b8ba21badc146609fcf61524df0e1e7d698aaa390727df9c1dc",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-04",
+"published": "2026-12-04T08:38:40Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+"title": "Woolworths discloses data breach affecting up to 14 million Australians",
+"url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "44c607c9d3ea1a52b39283cb8f5fc9d027513bc582a18f356ac586ffb8913315",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-04",
+"published": "2026-12-04T11:34:01Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .",
+"title": "Acquia Data Breach Puts Customer Credentials at Risk",
+"url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "ce374ac016f3fc0600b1f34988224a3d3705e7c30c821f531b0e71fd2b689139",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-04",
+"published": "2026-12-04T10:42:06Z",
+"reasons": [
+"ransomware",
+"topic: critical infrastructure"
+],
+"route": "digest",
+"score": 5,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
+"title": "UK Advances Targeted Ransomware Payment Ban",
+"topic_hits": [
+"critical infrastructure"
+],
+"url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "3f7a19d7761299a02f5817eb1f149bca5dacca3f890bde9bb89687348e8eea1c",
+"keyword_hits": [
+"zero-day"
+],
+"last_seen": "2026-12-04",
+"published": "2026-12-04T08:02:45Z",
+"reasons": [
+"zero-day"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
+"title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+"url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "e35d28485395a586bedbd04e88fcb629b7bce109c4ed97b0cfec639455171d98",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T13:35:38Z",
+"reasons": [
+"matches Google (Tier 2)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+"url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+],
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "218e6eca2f2269540b3d032c75a5dca9af5325a5ee6bb95d6cd67b8b9f1908a8",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T05:16:56Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Keeping HTTPS Connections Safe in Chrome",
+"url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "8cd108b080e57074a67a89f170c26c80d923627149380855d6338352988b7cfc",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T07:29:18Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Avoiding embarrassment is getting expensive",
+"url": "https://tornikeo.com/avoiding-embarrassment/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "91ba37b490ed1c4fc1f72547efbdfcd4590bf13f4c9590ad8e45b2c0a1f61b40",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T07:24:44Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Intellectual Debt After Generative AI",
+"url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "d06910ac19cee00ba0cf466dadd7fe67bb40e2b0ba0224f09d284e6f5dfdca30",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-04",
+"published": "2026-12-04T13:57:34Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have…",
+"title": "DoorDash systems were hacked using ‘automated AI tools’",
+"url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+},
+{
+"big_story_hits": [
+"nuclear"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "21ef42ac42ee4ba3779ec1eb6762937c63a66901699b60963f43b1de60dd8cf6",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T15:41:38Z",
+"reasons": [
+"big story: nuclear",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+"title": "Five killed in explosion at Russian nuclear centre, officials say",
+"url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+"weight": 1
+},
+{
+"big_story_hits": [
+"nuclear"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "b465c00ae894078671ba10c9f3588d9ed84bac04ab279be17289ed8f628cebf0",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T14:19:25Z",
+"reasons": [
+"big story: nuclear",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+"title": "What we know about deadly accident at Russian nuclear centre",
+"url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "cb1b6c4c2cfe8bacb024b3688d14fab91a70e7fc66d453ae9b47667afdb12f36",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T09:50:46Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda is set to train 150 professionals in sports medicine, nutrition and physical conditioning as part of efforts to improve athletes' welfare, prevent injuries and extend sporting careers.",
+"title": "Rwanda Moves to Address Shortage of Sports Medicine Professionals",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612040212.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "8ecf7a902477a70d4db3910d64ce067dfdeca43c46c71bc2c1c5f387765e4dd9",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T09:49:54Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Years after nurturing an interest in biology in classrooms in Kigali, Dr Claudine Nkeragutabara Ndimurukundo is earning recognition in South Africa for her research, which seeks to address gaps in scientific knowledge about African populations.",
+"title": "From Kigali Classrooms to Scientific Recognition in South Africa",
+"topic_hits": [
+"Kigali",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612040210.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "49ebe7bcf77d547e887095da8b35b49dae7b3dd81d55c05e722f58e2a7bcea2d",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T09:55:41Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Regional ministers, international investors, development finance institutions and companies operating across the mineral value chain are expected in Kigali for Rwanda Mining Week 2026, a gathering aimed at strengthening cooperation and attracting investment into Africa's mining industry.",
+"title": "Regional Ministers, Global Investors Expected At Rwanda Mining Week",
+"topic_hits": [
+"Rwanda",
+"Kigali",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612040219.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-04T16:26:31Z",
+"id": "474b769af60f9aa250631a89c6d33e946d5a01bb708950fb170fc5b0be61dbee",
+"last_seen": "2026-12-04",
+"published": "2026-12-04T09:31:29Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] As Rwanda's 2026 motorsport season draws to a close, attention is shifting towards the drivers and co-drivers who could shape the sport's next chapter.",
+"title": "Five Names Emerging in Rwanda's Motorsport Scene",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612040177.html",
 "weight": 1
 }
 ]
