@@ -1816,7 +1816,7 @@
 "CVE-2026-97229"
 ],
 "meta": {
-"nvd_cursor": "2026-12-05T13:50:33Z"
+"nvd_cursor": "2026-12-05T21:35:47Z"
 },
 "seeded_sources": [
 "Al Jazeera",
@@ -5754,6 +5754,27 @@
 "Ars Technica"
 ]
 },
+"0ce056f2b5041c3833d57ba6f8640cce234f39eba59b81f34469a9eaffb0e0b7": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "0ce056f2b5041c3833d57ba6f8640cce234f39eba59b81f34469a9eaffb0e0b7",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T19:56:43Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+"url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+"weight": 1
+},
 "0d002c6479e32875496ff3f590eaa6bf5e5e06bb13fad27336669fb3124a3bff": {
 "category": "world",
 "coverage_count": 1,
@@ -7708,6 +7729,34 @@
 ],
 "weight": 1
 },
+"12b924b58b2d976ddcf6534f2d3ed0e84a06ab7c51f2e62a1246dbb3a9a091c6": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "12b924b58b2d976ddcf6534f2d3ed0e84a06ab7c51f2e62a1246dbb3a9a091c6",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T14:10:19Z",
+"reasons": [
+"matches Google (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"title": "CTM360: Fake Google Play and App Store pages push casino scams",
+"url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
 "12d24f8183de1bf28ee30f188df752491778b1a72c738bb55246ed53c53d70ec": {
 "category": "security",
 "coverage_count": 1,
@@ -7739,6 +7788,22 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"12e342c1f9ce95960223e43cb5ff0e165f385c11a2d5fbdfd795e8b075395ae3": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "12e342c1f9ce95960223e43cb5ff0e165f385c11a2d5fbdfd795e8b075395ae3",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T20:24:32Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "US official: China tested a new kind of space weapon nobody else has",
+"url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
 },
 "12e81a6077a2b5373e15916b8b35bb93176785304bf2c43e73b99471c80ce8d1": {
 "category": "tech",
@@ -7902,6 +7967,39 @@
 "sources": [
 "The Verge"
 ]
+},
+"1378bec8decef190b701429a4e4570d960442edbf533ea0eb9abae6e26e90fcf": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "1378bec8decef190b701429a4e4570d960442edbf533ea0eb9abae6e26e90fcf",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T12:51:07Z",
+"reasons": [
+"matches Linux kernel OpenSSH (Tier 2)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+"url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+"vendor_matches": [
+{
+"points": 2,
+"term": "OpenSSH",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+],
+"weight": 3
 },
 "139b04ef92ca141b84525392a63993b1cf3577f7bb937745bfafc637694e74c6": {
 "category": "vulnerabilities",
@@ -8555,6 +8653,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"156c0d66d919ebd8f8d0239fead0347dd983036dcef4cbea713ef7f0f67bc912": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "156c0d66d919ebd8f8d0239fead0347dd983036dcef4cbea713ef7f0f67bc912",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T15:20:01Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+"url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
 "weight": 1
 },
 "1585f95e4167496485caf0f2db113d34ef26c33c6e08984384da7fab1f2b0597": {
@@ -10933,6 +11052,22 @@
 ],
 "weight": 1
 },
+"1c3eb2556e79829fabe8c3c8874ef01d896979189cae364bba6ef7ab63cd9296": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "1c3eb2556e79829fabe8c3c8874ef01d896979189cae364bba6ef7ab63cd9296",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T19:29:11Z",
+"route": "drop",
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+"url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+},
 "1c4fa3c53543b829bf0cfe04495db28a849faade252c505d932ce37979abea2a": {
 "category": "world",
 "coverage_count": 1,
@@ -13053,6 +13188,27 @@
 "Ars Technica"
 ]
 },
+"224587ff742c8b6f60b14a7ac8859b5131fa765952b81cdf2b98cb724736fa30": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "224587ff742c8b6f60b14a7ac8859b5131fa765952b81cdf2b98cb724736fa30",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T20:16:36Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Greece tax site temporarily taken offline over cyber-attack",
+"url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+"weight": 1
+},
 "224ef7bd1ead1ebbed9a9b9ab1ee69b0169ae3c53e5ef2ee298e8d0323d4f4bb": {
 "category": "tech",
 "coverage_count": 1,
@@ -13694,6 +13850,22 @@
 }
 ]
 },
+"24a7980a295e012bc2e862faca602f3bbd14abc6af975e9586213d62dc234664": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "24a7980a295e012bc2e862faca602f3bbd14abc6af975e9586213d62dc234664",
+"last_seen": "2026-12-05",
+"published": "2026-12-04T18:59:17Z",
+"route": "drop",
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+"url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity"
+},
 "24ae9b098efdd493e7d70a865637186bfdef50eed4aa27c621a8f7d1987d7d82": {
 "category": "security",
 "coverage_count": 1,
@@ -13911,6 +14083,27 @@
 ],
 "title": "Lawmakers Probe Data Security at ID Verification Firms",
 "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+},
+"25e4beba30b194efa4d319996636270123c093804701468134f048052cb9e482": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "25e4beba30b194efa4d319996636270123c093804701468134f048052cb9e482",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T19:42:57Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+"url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
+"weight": 1
 },
 "25f31550d87b4fd0c623aa2abcfbb855f3d50b3a50f3c59afa1add72346a2ebb": {
 "category": "security",
@@ -16245,6 +16438,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"2d5462868140cfce260f6109ac6a7219f7b33c295bfd5c741f578b89be760d89": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "2d5462868140cfce260f6109ac6a7219f7b33c295bfd5c741f578b89be760d89",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T19:34:10Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Doha Forum 2026: Can global trust be rebuilt?",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
 "weight": 1
 },
 "2d61ea3eaaffbbf0a6b9d758ab8e90542fd03222d8d2cb07247db1bc491c859d": {
@@ -18646,6 +18860,27 @@
 "The Verge"
 ]
 },
+"3434d75d4a9eb3f33e35624e23e1333233e405df0c5577cb0b780322af5d827e": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "3434d75d4a9eb3f33e35624e23e1333233e405df0c5577cb0b780322af5d827e",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T21:02:42Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "US military executes Fort Hood attacker by firing squad",
+"url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+"weight": 1
+},
 "3440ad3ac167eda7847437f58c97fd771b2ba7fdcfeaacd494b34c5615e40a82": {
 "category": "security",
 "coverage_count": 1,
@@ -20438,6 +20673,27 @@
 "Dark Reading"
 ]
 },
+"3916933cf9b32b72cacaea1a36d4155ea5dcf72953c384d0ad06af9735d149fd": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "3916933cf9b32b72cacaea1a36d4155ea5dcf72953c384d0ad06af9735d149fd",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T20:31:14Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Hezbollah supporters block roads in protest over disarmament",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+"weight": 1
+},
 "391f6b818ab5369ba5de0b6490326d35c50bf0a55e486c3695e738e2fc5d3d40": {
 "category": "security",
 "coverage_count": 1,
@@ -22053,6 +22309,23 @@
 ],
 "weight": 1
 },
+"3d6833436cbd2f969f17c2b0d41ebf57ebc8093d6c95c6e6259f57b33412612a": {
+"category": "security",
+"coverage_count": 2,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "3d6833436cbd2f969f17c2b0d41ebf57ebc8093d6c95c6e6259f57b33412612a",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T18:12:30Z",
+"route": "drop",
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News",
+"The Verge"
+],
+"title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+"url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+},
 "3d73d854405b4b509c4b17887340b3dada73850ca542855f715c880082578a1a": {
 "category": "world",
 "coverage_count": 1,
@@ -22547,6 +22820,30 @@
 ],
 "title": "Amazon just broke its own record for the largest launch contract in history",
 "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/"
+},
+"3eee92f64451742d9772d8c85358d920a8d3a57a30400c16b73165b19b6ea5d2": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "3eee92f64451742d9772d8c85358d920a8d3a57a30400c16b73165b19b6ea5d2",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T05:29:40Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "FreeHand",
+"url": "https://microsoft.github.io/FreeHand/",
+"weight": 3
 },
 "3f0582b469733ac3b5bc8768549830dde80c7525bf776313a6dbaa866ad2bb84": {
 "category": "tech",
@@ -23595,6 +23892,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"4200d9e17c6fa2388675f9bcc4d8f30169d48bc8d2ea89e0cee5e143b83350bf": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "4200d9e17c6fa2388675f9bcc4d8f30169d48bc8d2ea89e0cee5e143b83350bf",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T15:19:25Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
+"url": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss",
 "weight": 1
 },
 "420e7bba8fe2936d137c6703a9afc035537e1ab493d5a0480aa3dbcf9f0a2c17": {
@@ -26876,6 +27194,22 @@
 }
 ]
 },
+"4a9b9ff6b2d04514295b6c7f0a7adabebe7bba634fbdfba561cd0b860bc5627b": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "4a9b9ff6b2d04514295b6c7f0a7adabebe7bba634fbdfba561cd0b860bc5627b",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T20:55:57Z",
+"route": "drop",
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "Yo, one of the most pointless apps ever, is back",
+"url": "https://www.theverge.com/tech/1050940/yo-social-app-back"
+},
 "4ab2c4077fd798b1c66d9ef291406a2530002631678e1df79d107d7b3ebe87bb": {
 "category": "tech",
 "coverage_count": 1,
@@ -29122,6 +29456,27 @@
 ],
 "weight": 3
 },
+"529381925fed715bbef164de2bf72e0a17dba8ff2acb0a469e823a62b916bc5d": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "529381925fed715bbef164de2bf72e0a17dba8ff2acb0a469e823a62b916bc5d",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T17:00:39Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
+"url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
+"weight": 1
+},
 "52ba22f4efafa22894ad62b20b61447d057ee96e9e1102907b454c2f6abcbd0e": {
 "category": "world",
 "coverage_count": 1,
@@ -30286,6 +30641,29 @@
 "allAfrica Rwanda"
 ],
 "weight": 1
+},
+"55b6cdeac6b9aa9c2972f5a0a7ac0652fb5fd36b3fc2a0b605e6f827f47e69d9": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "55b6cdeac6b9aa9c2972f5a0a7ac0652fb5fd36b3fc2a0b605e6f827f47e69d9",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T17:28:53Z",
+"reasons": [
+"topic: critical infrastructure"
+],
+"route": "drop",
+"score": 2,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+"topic_hits": [
+"critical infrastructure"
+],
+"url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
 },
 "55c2a15526daf11308ff179cc530ee88ef351c8da88f57154e82d482b857ac88": {
 "category": "tech",
@@ -31982,6 +32360,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"5ac578927529d543971e303aadf99fc2e2f82863d2354efcb2479bdd1dc1c69f": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "5ac578927529d543971e303aadf99fc2e2f82863d2354efcb2479bdd1dc1c69f",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T16:22:01Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "ICE officers shoot and critically injure Texas man",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
 "weight": 1
 },
 "5ad852f94b0d19ff0b9ab7cf1afa32c5a8f927634e31553a0fa0abcbece099d7": {
@@ -34864,6 +35263,34 @@
 "SecurityWeek"
 ]
 },
+"63d4cb5df45cff45f867d06d8a75088c9b67df4decb95089a1989205bf73166e": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "63d4cb5df45cff45f867d06d8a75088c9b67df4decb95089a1989205bf73166e",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T16:00:00Z",
+"reasons": [
+"matches Google (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+"url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
 "63ded65a68f03d4275c4f94ae40c93d20b8fff33453ea8693bcea773be1b8162": {
 "category": "world",
 "coverage_count": 1,
@@ -35108,6 +35535,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"64ae08d9d8b47f595f18eb6b8eda7695ed9049cde023a41d038dc03ac365dc12": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "64ae08d9d8b47f595f18eb6b8eda7695ed9049cde023a41d038dc03ac365dc12",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T20:46:13Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+"url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
 "weight": 1
 },
 "64b109f6ab9c000781732cba0d47d91b25df57c94ca432aa2bfbfee207064628": {
@@ -39104,6 +39552,30 @@
 ],
 "weight": 1
 },
+"6ff997ed06b741cdff6dc01cfcb54064acb2629e552a0095067e265bc45eeea3": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "6ff997ed06b741cdff6dc01cfcb54064acb2629e552a0095067e265bc45eeea3",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T17:22:31Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+"url": "https://www.anthropic.com/news/joint-statement-cryptography",
+"weight": 3
+},
 "6ffb088d4bbe81217352a30280b9492bca65c7eb4833984bce4239fcccbdd220": {
 "category": "world",
 "coverage_count": 1,
@@ -40042,6 +40514,27 @@
 "sources": [
 "BBC World"
 ],
+"weight": 1
+},
+"72fc6646652d7af9cc2755233ea01625c8b7c3cd91d4c57a3c553dd1d13fa5c5": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "72fc6646652d7af9cc2755233ea01625c8b7c3cd91d4c57a3c553dd1d13fa5c5",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T21:11:39Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Iran’s national identity in the face of the US-Israeli War",
+"url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
 "weight": 1
 },
 "72fdab8d2035dd56584ed393b409f7abe1326d58017dbed6d146ee953ccc0a90": {
@@ -45516,6 +46009,27 @@
 ],
 "weight": 1
 },
+"8425ac36d752da826658280918190187752340db9a9d94438edee2eae0b69a0a": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "8425ac36d752da826658280918190187752340db9a9d94438edee2eae0b69a0a",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T16:51:11Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Armed men kill at least 30 in village attacks in central Nigeria",
+"url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+"weight": 1
+},
 "842774050a91c196dc2e609fe1bdee648ca5600d6ba899aaeff8f6f9b2b3dd5d": {
 "category": "world",
 "coverage_count": 1,
@@ -47932,6 +48446,27 @@
 ],
 "weight": 1
 },
+"8affdf200370a410f6d1ce3be5383c662c8e51499d12418ba964274aa0eeed46": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "8affdf200370a410f6d1ce3be5383c662c8e51499d12418ba964274aa0eeed46",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T19:17:39Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Nine killed in Baloch separatist attack on Pakistan mine",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+"weight": 1
+},
 "8b22b170fe90fbd6e72c8e5d130cb4c97830be927959db4d97db1cf0db826645": {
 "category": "tech",
 "coverage_count": 1,
@@ -49174,6 +49709,27 @@
 }
 ]
 },
+"8e4d9107500452d0aec51e73a4197298db92c0efd94ce0947822e0e8ae8739e6": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "8e4d9107500452d0aec51e73a4197298db92c0efd94ce0947822e0e8ae8739e6",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T15:33:49Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+"weight": 1
+},
 "8e4eebd6c1c8317a56573d43352b9d979c12ade6f1a1e80939708911e6353b7f": {
 "category": "world",
 "coverage_count": 1,
@@ -50068,6 +50624,27 @@
 ],
 "weight": 1
 },
+"9068f9a267f0cc0b0bd42770bfe31d447f875a0b532ecf4dda63c853ed0edfda": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "9068f9a267f0cc0b0bd42770bfe31d447f875a0b532ecf4dda63c853ed0edfda",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T16:35:31Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Rare white lion cubs delight visitors at Pakistan zoo",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
+"weight": 1
+},
 "90701f62ae9a0389ae04a5f9b97ad2ba3ff9b7d3c3b60960745282d5d29d4d63": {
 "category": "tech",
 "coverage_count": 1,
@@ -50085,6 +50662,27 @@
 "hn"
 ],
 "weight": 3
+},
+"907bb04f290866be6160355960e4820b173251c5fa9163a69011a878558eafde": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "907bb04f290866be6160355960e4820b173251c5fa9163a69011a878558eafde",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T19:35:28Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
+"url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
+"weight": 1
 },
 "907e86d3426c0a1317776dca41cdea73b259117ea10ce8d8f6b3269a8a6b054a": {
 "category": "world",
@@ -50193,6 +50791,27 @@
 "sources": [
 "BBC World"
 ],
+"weight": 1
+},
+"90ae94276be97e1e1503acbbd0889f141f2d1762fb255417db4edf01f92f5d4b": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "90ae94276be97e1e1503acbbd0889f141f2d1762fb255417db4edf01f92f5d4b",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T17:15:37Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+"url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
 "weight": 1
 },
 "90c1d6fb4c4c5b315fc8e3cacd6af2a7c51b49328184b4d13778e1c77b555821": {
@@ -53392,6 +54011,27 @@
 ],
 "weight": 3
 },
+"99770890a441d1932517404607effe7b5fc39af2892471d78022e2341bd187f1": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "99770890a441d1932517404607effe7b5fc39af2892471d78022e2341bd187f1",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T18:55:01Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Hezbollah says it is launching political movement to defend its existence",
+"url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
+"weight": 1
+},
 "997b1b692f1bf4c131e508ac0ed651c8bf89da53df33185497fabf5b3c3096ec": {
 "category": "world",
 "coverage_count": 1,
@@ -55424,6 +56064,34 @@
 "term": "Chromium",
 "tier": 2,
 "vendor": "Google"
+}
+]
+},
+"9fb9f42d5ac737ce4bf82dd02d6097a2472169998a8e8246f0f97178bfe763b9": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "9fb9f42d5ac737ce4bf82dd02d6097a2472169998a8e8246f0f97178bfe763b9",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T15:00:00Z",
+"reasons": [
+"matches AWS (Tier 3)"
+],
+"route": "drop",
+"score": 2,
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+"url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
 }
 ]
 },
@@ -67196,7 +67864,7 @@
 "cvss": 7.1,
 "first_seen": "2026-12-04T07:44:56Z",
 "id": "CVE-2026-106477",
-"last_seen": "2026-12-04",
+"last_seen": "2026-12-05",
 "published": "2026-12-03T17:17:31Z",
 "reasons": [
 "CVSS 7.1",
@@ -95431,7 +96099,7 @@
 "cvss": 8.1,
 "first_seen": "2026-12-04T07:44:56Z",
 "id": "CVE-2026-119026",
-"last_seen": "2026-12-04",
+"last_seen": "2026-12-05",
 "published": "2026-12-03T13:17:01Z",
 "reasons": [
 "CVSS 8.1",
@@ -133157,6 +133825,36 @@
 }
 ]
 },
+"CVE-2026-136113": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-136113"
+],
+"cvss": 9.3,
+"epss": 0.0051,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "CVE-2026-136113",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.3",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-136113: hellocleverpty hello_clever_gateway_for_woocommerce Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136113"
+},
 "CVE-2026-136165": {
 "alerted": true,
 "category": "vulnerabilities",
@@ -135753,6 +136451,36 @@
 "tags": [
 "vulncheck_kev"
 ]
+},
+"CVE-2026-138452": {
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-138452"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "CVE-2026-138452",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-138452: wpclever wpc_ajax_add_to_cart_for_woocommerce Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138452"
 },
 "CVE-2026-138591": {
 "category": "vulnerabilities",
@@ -140650,26 +141378,35 @@
 },
 "CVE-2026-142640": {
 "alerted": true,
+"alerted_tags": [
+"vulncheck_kev"
+],
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-142640"
 ],
 "cvss": 9.8,
 "first_seen": "2026-12-05T13:50:33Z",
 "id": "CVE-2026-142640",
+"is_update": true,
 "last_seen": "2026-12-05",
 "published": "2026-12-05T10:17:34Z",
 "reasons": [
+"new VulnCheck KEV",
 "CVSS 9.8",
 "matches WatchGuard Firebox (Tier 1)"
 ],
 "route": "alert",
-"score": 7,
+"score": 10,
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
-"NVD"
+"NVD",
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
 ],
 "title": "CVE-2026-142640: The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege…",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640",
@@ -183563,6 +184300,27 @@
 "The Verge"
 ]
 },
+"a1ec3ba41041217e1219a611d9ba34c1b07f55b54f01e3a45acbc2129156f215": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "a1ec3ba41041217e1219a611d9ba34c1b07f55b54f01e3a45acbc2129156f215",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T20:52:02Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Man United fans block team bus, delaying Coventry match",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
+"weight": 1
+},
 "a1f18f4382765f3ab11da67ec4655fa2a21ea11223763ea92ff9581b8e4bc768": {
 "category": "world",
 "coverage_count": 1,
@@ -184155,6 +184913,22 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"a3ec7f5d1ee5db91fb0e6223b408bde93be38cb04794367b4366e1f1e3eeee1d": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "a3ec7f5d1ee5db91fb0e6223b408bde93be38cb04794367b4366e1f1e3eeee1d",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T15:58:00Z",
+"route": "drop",
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+"url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale"
 },
 "a3f111c7604cb9a77ecc358b4f8335dea64be92c1e5df9bb73f18f5e2f8c06c5": {
 "category": "tech",
@@ -189662,6 +190436,27 @@
 ],
 "weight": 3
 },
+"b2adf82d21d105e97ee96609ce35e58672397e61e7fb84f3740867d839f8d17f": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "b2adf82d21d105e97ee96609ce35e58672397e61e7fb84f3740867d839f8d17f",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T20:34:40Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+"weight": 1
+},
 "b2b14f4f60096dfdc92a3caa08ab0dea34bea64a6da5f9ec1dc5acb897ca2daf": {
 "category": "security",
 "coverage_count": 1,
@@ -190544,6 +191339,22 @@
 "vendor": "Linux kernel"
 }
 ]
+},
+"b4f377cf98986c611c65ddb1780777a0f90e001b847ada1c637af6c148fc4b7f": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "b4f377cf98986c611c65ddb1780777a0f90e001b847ada1c637af6c148fc4b7f",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T20:33:04Z",
+"route": "drop",
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "Fortnite launches its ‘next era’ with a new way to play",
+"url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"
 },
 "b4f458a5ec1258d913353a3d9e29bcd8ee90d9e4ffe743cc2fb93768b6430243": {
 "category": "world",
@@ -192599,6 +193410,22 @@
 ],
 "weight": 1
 },
+"baf2eadcf357504ae36cbe7a8d5836948ecc99aa31f6754ca52fad76d6ce2a00": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "baf2eadcf357504ae36cbe7a8d5836948ecc99aa31f6754ca52fad76d6ce2a00",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T15:05:15Z",
+"route": "drop",
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"title": "GL.iNet admits using reverse shells on routers during breach response",
+"url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+},
 "bb075be74ae55e7d7490b3cf17c2aa1d688d9b5315fb426b653f63836fed9261": {
 "category": "world",
 "coverage_count": 1,
@@ -193512,6 +194339,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"bdd3788c3a963ad4790f913994ec9a5e9738c465d4370067cebaa3d817f7c1d1": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "bdd3788c3a963ad4790f913994ec9a5e9738c465d4370067cebaa3d817f7c1d1",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T20:34:22Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
 "weight": 1
 },
 "bdd379720bc9769213c8c4f8552debaee8777e82f5a27a2f0a7c1ae658eaee01": {
@@ -195875,6 +196723,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"c482687a16ffdb4e5ba0c44fa99819b9a5238b50b9d0cf022376ab9765bebc6e": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "c482687a16ffdb4e5ba0c44fa99819b9a5238b50b9d0cf022376ab9765bebc6e",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T19:06:12Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Massive fire engulfs two warehouses in St Louis",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
 "weight": 1
 },
 "c492f314433835fe2c6265f972f7404536cf624dc102ea7624913826445c9325": {
@@ -200470,6 +201339,22 @@
 ],
 "weight": 1
 },
+"d0d5c0e85e73fd88419e12361f2dc50b91651ffa0565da1e99ae6d086a9c2550": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "d0d5c0e85e73fd88419e12361f2dc50b91651ffa0565da1e99ae6d086a9c2550",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T20:33:30Z",
+"route": "drop",
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"title": "Mixpanel discloses new security breach impacting customers",
+"url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+},
 "d0d6d5df5355110352d67228a17eb46047763020ed97de319f167ed9b1e472c8": {
 "category": "world",
 "coverage_count": 1,
@@ -201543,6 +202428,22 @@
 ],
 "weight": 1
 },
+"d41a2eb00dd7763341a35b9b6c566ebaab89259171d109afcdd7a15039f87593": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "d41a2eb00dd7763341a35b9b6c566ebaab89259171d109afcdd7a15039f87593",
+"last_seen": "2026-12-05",
+"published": "2026-12-04T18:15:04Z",
+"route": "drop",
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"title": "A Security Skeptic's Guide to Frontier Model Speculation",
+"url": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation"
+},
 "d41c1b3fa67c2da5bda238b2eb1178b26afe52a2ba45131534892edcfae851c5": {
 "category": "security",
 "coverage_count": 1,
@@ -202344,6 +203245,27 @@
 "vendor": "Google"
 }
 ]
+},
+"d65ae9346d016cace522eee346b57f133049f7f27ed2c58dcd0be39ed3fba7f8": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "d65ae9346d016cace522eee346b57f133049f7f27ed2c58dcd0be39ed3fba7f8",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T19:40:40Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban-2?traffic_source=rss",
+"weight": 1
 },
 "d65deea797619ea5f97138fd59ebe747b123e6590aa5acfbfe9c40e47e8f419d": {
 "category": "security",
@@ -203441,6 +204363,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"da14176f8f422493c728cc81f6fba2ce12eabaafc4f7ea9cd76dbb6213dd3598": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "da14176f8f422493c728cc81f6fba2ce12eabaafc4f7ea9cd76dbb6213dd3598",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T14:54:31Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence",
+"url": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss",
 "weight": 1
 },
 "da2cdd4979cd0355ee9506a60f7b1a69b1de1f7c9b0291ff2b4a4d2e14b8c4cc": {
@@ -204918,6 +205861,27 @@
 ],
 "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
 "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+"weight": 1
+},
+"de32207b56d091be1a8402e7ca711cb98e589a98a56a4d1559af59c0eb78723b": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "de32207b56d091be1a8402e7ca711cb98e589a98a56a4d1559af59c0eb78723b",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T20:06:41Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Is Iran’s influence weakening in Iraq?",
+"url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
 "weight": 1
 },
 "de3cf6b7bfb8c4592c244f99782802ca0d0337d800d96ba2aab629a8214c8375": {
@@ -209742,6 +210706,27 @@
 ],
 "weight": 1
 },
+"ebe05bf64805d3503a8621a9a9f5eff4d22d6a4044b6691b6c9e4c2682e5ec25": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "ebe05bf64805d3503a8621a9a9f5eff4d22d6a4044b6691b6c9e4c2682e5ec25",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T17:04:52Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Polls close in The Gambia as Adama Barrow seeks third term",
+"url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+"weight": 1
+},
 "ebf21e2d817dfd57375768b16ccff6455315ce3a5f44730380e79d17aef54637": {
 "category": "security",
 "coverage_count": 1,
@@ -210417,6 +211402,27 @@
 ],
 "weight": 1
 },
+"ed6d5b35b41874f27df48b0e33926fc2441cfce81de67c672416d5a45d3161b6": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "ed6d5b35b41874f27df48b0e33926fc2441cfce81de67c672416d5a45d3161b6",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T16:59:38Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Trump renames California forest after film star John Wayne",
+"url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo",
+"weight": 1
+},
 "ed7248fd0fb951522322153512646fd99802d66aa8320af304cc1975c4c9636f": {
 "category": "tech",
 "coverage_count": 1,
@@ -210956,6 +211962,22 @@
 "allAfrica Rwanda"
 ],
 "weight": 1
+},
+"eec49008887e13a56f52f44b617fdd034cd884f34c894a4b8bc79a03f494cca4": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "eec49008887e13a56f52f44b617fdd034cd884f34c894a4b8bc79a03f494cca4",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T18:48:22Z",
+"route": "drop",
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+"url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
 },
 "eedfb620fde4e233c5e64b7f5b8184b6ff5c8b067fbe771a11f3e38dea961722": {
 "category": "security",
@@ -213715,6 +214737,27 @@
 ],
 "weight": 1
 },
+"f6bdef9550a0daa2687ba8920752a5ca48c7dd2a7d382b586d4488e0de263c5a": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "f6bdef9550a0daa2687ba8920752a5ca48c7dd2a7d382b586d4488e0de263c5a",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T19:24:53Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+"url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+"weight": 1
+},
 "f6c889b1730c3068f0ae902f7d3ccf43bf272773bbe20c7b486ca0d1dabb292d": {
 "category": "security",
 "coverage_count": 1,
@@ -214274,6 +215317,30 @@
 "sources": [
 "Dark Reading"
 ]
+},
+"f8a2f0cb28bc9fd6a1125b1229a89032bdd3007d2f6aa46bdd9d554a9d6c29e5": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "f8a2f0cb28bc9fd6a1125b1229a89032bdd3007d2f6aa46bdd9d554a9d6c29e5",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T08:00:58Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "California to require businesses to provide customers with human support",
+"url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+"weight": 3
 },
 "f8a73828e06926193447a74d89b171305bb5ef304f3a85aae8a73903b2ca87ac": {
 "category": "world",
@@ -215270,6 +216337,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"fbf90a388bd0818a9d14011e01bd52ef874c3f55b0593703163060b7242f8116": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-05T21:35:47Z",
+"id": "fbf90a388bd0818a9d14011e01bd52ef874c3f55b0593703163060b7242f8116",
+"last_seen": "2026-12-05",
+"published": "2026-12-05T15:01:59Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+"url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
 "weight": 1
 },
 "fbfffeb17b80dcc64c9f33469b88ff2d22fe99b379ea5c19539e526f86917b17": {
