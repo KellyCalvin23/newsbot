@@ -1,1 +1,430 @@
-[]
+[
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2023-5142"
+],
+"cvss": 5.3,
+"epss": 0.0272,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "CVE-2023-5142",
+"last_seen": "2026-12-06",
+"published": "2026-12-06T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "H3C gr-1100-p_firmware. A vulnerability classified as problematic was found in H3C GR-1100-P, GR-1108-P, GR-1200W, GR-1800AX, GR-2200, GR-3200, GR-5200, GR-8300, ER2100n, ER2200G2, ER3200G2, ER3260G2, ER5100G2, ER5200G2 and ER6300G2 up to 20230908. This vulnerability affects unknown code of the…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2023-5142: H3C gr-1100-p_firmware Improper Limitation of a Pathname to a Restricted Directory",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2023-5142"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-28039"
+],
+"cvss": 9.8,
+"epss": 0.01225,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "CVE-2025-28039",
+"last_seen": "2026-12-06",
+"published": "2026-12-06T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "TOTOLINK ex1200t_firmware. TOTOLINK EX1200T V4.1.2cu.5232_B20210713 was found to contain a pre-auth remote command execution vulnerability in the setUpgradeFW function through the FileName parameter.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-28039: TOTOLINK ex1200t_firmware Improper Neutralization of Special Elements used in an OS Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-28039"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-9580"
+],
+"cvss": 8.8,
+"epss": 0.04734,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "CVE-2025-9580",
+"last_seen": "2026-12-06",
+"published": "2026-12-06T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "lb-link bl-x26_firmware. A security vulnerability has been detected in LB-LINK BL-X26 1.2.8. This affects an unknown function of the file /goform/set_blacklist of the component HTTP Handler. Such manipulation of the argument mac leads to os command injection. The attack can be launched remotely…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-9580: lb-link bl-x26_firmware Improper Neutralization of Special Elements used in a Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-9580"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-116000"
+],
+"epss": 0.01017,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "CVE-2026-116000",
+"last_seen": "2026-12-06",
+"published": "2026-12-05T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "zylon privategpt. A security flaw has been discovered in Zylon PrivateGPT 1.0.0/1.0.1. This vulnerability affects the function load_file_from_uri of the file private_gpt/server/ingest/uri_loader.py of the component URI Artifact Loader. Performing a manipulation of the argument Value results in…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-116000: zylon privategpt Server-Side Request Forgery",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116000"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-77610"
+],
+"epss": 0.00385,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "CVE-2026-77610",
+"last_seen": "2026-12-06",
+"published": "2026-12-05T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "semantic-mediawiki semantic_mediawiki. Semantic MediaWiki is a free, open-source extension to MediaWiki that lets users store and query data within the wiki's pages. Prior to version 7.2.0, query debug output (`format=debug`, or the `debug` request parameter on `Special:Ask`) is assembled by…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-77610: semantic-mediawiki semantic_mediawiki Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77610"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2024-25309"
+],
+"epss": 0.00706,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "CVE-2024-25309",
+"last_seen": "2026-12-06",
+"published": "2026-12-05T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "code-projects simple_school_management_system. Code-projects Simple School Managment System 1.0 allows SQL Injection via the 'pass' parameter at School/teacher_login.php.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2024-25309: code-projects simple_school_management_system Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25309"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "821c0473de2eae1bc0dca610f26d3ac855e4ba5a01f60a281f02e132ea231c50",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-06",
+"published": "2026-12-06T15:13:25Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+"title": "Monash IVF data breach exposes fertility, patient data",
+"url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "359631b14523d007e89da6fa6d4008f2a8a4a6a21c8c1a1e1f40f18ce82fbefd",
+"last_seen": "2026-12-06",
+"published": "2026-12-06T16:04:41Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+"url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "551fccfd73444bf04a119a75164e97646f33ee895193c99ddb4e1f0fc652030b",
+"last_seen": "2026-12-06",
+"published": "2026-12-06T13:36:11Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "LLM UI Smells and How to Avoid Them",
+"url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "02e0815b6fd209bda2733773ad7fa4fcfc8f929cf47a0f4b59af454ec44d5ee9",
+"last_seen": "2026-12-06",
+"published": "2026-12-06T05:37:18Z",
+"reasons": [
+"matches Linux kernel OpenSSH (Tier 2)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+"url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+"vendor_matches": [
+{
+"points": 2,
+"term": "OpenSSH",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+],
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "ea2b05711e067dc9a96c03e951e6837ea007d92ed7bbfc7132bc750ab52cc406",
+"last_seen": "2026-12-06",
+"published": "2026-12-01T22:32:34Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+"url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "02150a09d4bcb24299f4063d3c2e295a2ad609ffad42d4957a91c33967988bc9",
+"last_seen": "2026-12-06",
+"published": "2026-12-06T04:03:56Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+"url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "b1335962589bfc6f41df475e234733182c4c02c1bd222256cf7c6e6438b75ba6",
+"last_seen": "2026-12-06",
+"published": "2026-12-06T12:32:50Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Local models are good enough now",
+"url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "d1af172a839461d25fa6c69d950dce998558fbd9f2d277b89fc04039dcc2265c",
+"last_seen": "2026-12-06",
+"published": "2026-12-05T19:30:07Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "The need for at least a third mobile OS option",
+"url": "https://blog.ovalerio.net/archives/3359",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "af7ec9ab38b5b6a958d2ebe8e6a6dfeaaa39a33d6725dd52ba1215f34a252210",
+"last_seen": "2026-12-06",
+"published": "2026-12-06T08:58:29Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+"title": "'Cutting contact with my family was devastating, but I found peace'",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o",
+"weight": 1
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-06T19:10:31Z",
+"id": "0aea0d935ec64867a9bdb6b354b7d4e79f5844f226f5b3a9098ac138a335d781",
+"last_seen": "2026-12-06",
+"published": "2026-12-06T13:05:38Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Nafez Sabih's assassination exposes how Israel uses Gaza 'truce' to hunt Hamas leaders and sway domestic politics.",
+"title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+"url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+"weight": 1
+}
+]
