@@ -426,5 +426,190 @@
 "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
 "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-145822"
+],
+"cvss": 8.5,
+"first_seen": "2026-12-07T01:15:51Z",
+"id": "CVE-2026-145822",
+"last_seen": "2026-12-07",
+"published": "2026-12-06T19:16:59Z",
+"reasons": [
+"CVSS 8.5",
+"matches Linux kernel sudo (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Red Star OS 3.0 contains an os command injection vulnerability in the imagemount binary that allows local users to escalate to root by passing shell metacharacters in the directory argument. Attackers with passwordless sudo access to imagemount can inject commands via the unsanitized directory…",
+"title": "CVE-2026-145822: Red Star OS 3.0 contains an os command injection vulnerability in the imagemount binary that allows local users to escalate to root by…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145822",
+"vendor_matches": [
+{
+"points": 2,
+"term": "sudo",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2024-51092"
+],
+"cvss": 9.1,
+"epss": 0.06254,
+"first_seen": "2026-12-07T01:15:51Z",
+"id": "CVE-2024-51092",
+"last_seen": "2026-12-07",
+"published": "2026-12-06T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "librenms librenms. LibreNMS before 24.10.0 allows a remote attacker to execute arbitrary code via OS command injection involving AboutController.php's index(), SettingsController.php's update(), and PollDevice.php's initRrdDirectory().",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2024-51092: librenms librenms Improper Neutralization of Special Elements used in an OS Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-51092"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-07T01:15:51Z",
+"id": "d4395208cc5ab20bd7c11c77ba2aff9ac25945ab349413b1d3f96ee8f528ad54",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-07",
+"published": "2026-12-06T21:01:30Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+"title": "Liberty Mutual investigates data breach after hackers email customers",
+"url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-07T01:15:51Z",
+"id": "740545ba4fff0625b94066200aca4dffb0da5afb2244d8eb6c89ff0b204f72aa",
+"last_seen": "2026-12-07",
+"published": "2026-12-06T16:20:37Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Cracking the cryptogram in a Zürich law firm's window",
+"url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-07T01:15:51Z",
+"id": "79b4193e0949af56ce69806629773fd4389ac2a08484dd3677c2d8340ba7a576",
+"last_seen": "2026-12-07",
+"published": "2026-12-01T16:14:11Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "I randomly started caring about coconut water",
+"url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-07T01:15:51Z",
+"id": "83846f35b51d9b827b4fe230eceb5f7d924f227c45e1fcaf4b1507ffc4580537",
+"last_seen": "2026-12-07",
+"published": "2026-12-06T20:21:36Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+"url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-07T01:15:51Z",
+"id": "7ed1d754077cfd95a43c504591310c68c288bf20eaba71e5d824976e12c746af",
+"last_seen": "2026-12-07",
+"published": "2026-12-01T15:58:51Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "How Hot Are Mitochondria?",
+"url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+"weight": 3
 }
 ]
