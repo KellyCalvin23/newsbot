@@ -611,5 +611,473 @@
 "title": "How Hot Are Mitochondria?",
 "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
 "weight": 3
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-143575"
+],
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "CVE-2026-143575",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-07",
+"published": "2026-12-07T02:18:28Z",
+"reasons": [
+"unauthenticated",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: ipvs: validate cport in received sync records Local templates have cport 0 and IP_VS_CONN_F_NO_CPORT clear, so ip_vs_conn_in_get() cannot match them. A template received over the unauthenticated sync protocol with a nonzero cport…",
+"title": "CVE-2026-143575: In the Linux kernel, the following vulnerability has been resolved: ipvs: validate cport in received sync records Local templates have…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143575",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142121"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "CVE-2026-142121",
+"last_seen": "2026-12-07",
+"published": "2026-12-07T09:18:45Z",
+"reasons": [
+"CVSS 8.8",
+"matches Linux kernel sudo (Tier 2)",
+"topic: Docker"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "ONLYOFFICE Workspace Docker deployments version 12.8 and earlier allow the onlyoffice service account to execute service-management commands with excessive passwordless sudo privileges. A local attacker with access to this account can escalate privileges to root inside the container.",
+"title": "CVE-2026-142121: ONLYOFFICE Workspace Docker deployments version 12.8 and earlier allow the onlyoffice service account to execute service-management…",
+"topic_hits": [
+"Docker"
+],
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142121",
+"vendor_matches": [
+{
+"points": 2,
+"term": "sudo",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2023-6021"
+],
+"cvss": 7.5,
+"epss": 0.3738,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "CVE-2023-6021",
+"last_seen": "2026-12-07",
+"published": "2026-12-07T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.5",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "ray_project ray. LFI in Ray's log API endpoint allows attackers to read any file on the server without authentication. The issue is fixed in version 2.8.1+. Ray maintainers' response can be found here…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2023-6021: ray_project ray Path Traversal: '\\..\\filename'",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2023-6021"
+},
+{
+"category": "security",
+"coverage_count": 2,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "64bdc53c81c91122f379c25f800fd2acc585c157654b4519dbc8ea27e78b135e",
+"keyword_hits": [
+"zero-day",
+"unauthenticated"
+],
+"last_seen": "2026-12-07",
+"published": "2026-12-07T08:30:41Z",
+"reasons": [
+"zero-day",
+"matches Microsoft Exchange Server (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer",
+"SecurityWeek"
+],
+"summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+"title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+"url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Exchange Server",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "1e1eab3c218c69c37c6e2348996edef955765c2084c77444b602306500f44821",
+"last_seen": "2026-12-07",
+"published": "2026-12-07T01:58:58Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Anonymous Lean proof of resolution of singularities",
+"url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "e7eaf181492bc1b549761c6885f975931b964189ae12d7b0654027e94e92db23",
+"last_seen": "2026-12-07",
+"published": "2026-12-07T03:41:28Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+"url": "https://chetaslua.github.io/pelican-ride/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "513c161c41d2330059ec4522e65efb75e9229732afd1aa0c9f5b3d18c664aa84",
+"last_seen": "2026-12-07",
+"published": "2026-12-06T20:29:13Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "NSA weighing restrictions on AI-powered cryptography work",
+"url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "0592bdda131fe6c4085280d594a083370beae22c068688793db48338679d47af",
+"last_seen": "2026-12-07",
+"published": "2026-12-06T07:53:47Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+"url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "b4f995fcc14f5a4b42e090af5c032aaf5d2048aa24c7ef872fdcabb9152c1a23",
+"last_seen": "2026-12-07",
+"published": "2026-12-06T22:53:09Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+"url": "https://twitter.com/game00dev/status/2129709935953076495",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "bd3c415ab02469313e1fe28ca8a366fb433d8dbb90074acb27c5240d8ef3b9ad",
+"last_seen": "2026-12-07",
+"published": "2026-12-07T08:37:10Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "The threat has been contained but it will likely add more pressure to a struggling port network.",
+"title": "South Africa's ports face fresh disruption after cyber threat",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "e5f9395588606364e2c1d6892991d2258d274fd821038c685203dca61f6369fa",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-07",
+"published": "2026-12-07T09:36:45Z",
+"reasons": [
+"data breach",
+"source weight +1"
+],
+"route": "digest",
+"score": 4,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "WHI Holdings postpones listing on Tokyo Stock Exchange following data breach.",
+"title": "Japan’s biggest IPO of 2026 suspended after cyberattack",
+"url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "7f6e9bd0b0d97df9f69a8a9b639b6d6593a26063c8dea21af4ac2218d9429a29",
+"last_seen": "2026-12-07",
+"published": "2026-12-07T05:21:41Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] There are numerous investment opportunities to explore at the new commercial hub planned around the upcoming Kigali International Airport in Bugesera District, officials have said.",
+"title": "Opportunities At New Airport City - What to Know",
+"topic_hits": [
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612070090.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "4f322815977f6196b02588bac699fa23df77422347a3d47495ae5b7c6ac2dd7d",
+"last_seen": "2026-12-07",
+"published": "2026-12-07T05:21:41Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] African countries need to connect their national payment and digital identity systems and align regulations to make cross-border trade faster and cheaper, experts said.",
+"title": "How Digital Infrastructure Is Holding Back Africa's Cross-Border Trade",
+"topic_hits": [
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612070091.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "dcc4b6010647a0cef85f34ddf4706d412edb6556d78337c3a56657a2797447f7",
+"last_seen": "2026-12-07",
+"published": "2026-12-07T05:21:41Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] One year after Rwanda and DR Congo signed the Washington Accords, the Kinshasa-backed FDLR genocidal militia remains active in eastern DR Congo, while questions over the failure to enforce reciprocal commitments have undermined the agreement, analysts say.",
+"title": "One Year On, How Are Washington Accords Faring?",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612070092.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "4acd3e202b57c6acc5ff5ffbf91bf7b65d96192d27a750850e8ed59bdaaeedbd",
+"last_seen": "2026-12-07",
+"published": "2026-12-07T05:52:30Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda has exported more than 400 tonnes of goods worth Rwf1.258 billion to other African countries under the African Continental Free Trade Area (AfCFTA) since 2022, but five outstanding protocols and financing constraints continue to limit participation.",
+"title": "Senate Calls for Faster Implementation of AfCFTA As Exports Reach Rwf1bn",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612070135.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "eb4376408ec827821866e05d07ccc19856098b5a13aee6cb00b7a8cf2d4975b9",
+"last_seen": "2026-12-07",
+"published": "2026-12-07T05:52:28Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] The National Bank of Rwanda (NBR) is planning to expand its national digital payment system, eKash, with new services that will allow businesses, government institutions and other service providers to collect payments from customers using different banks and mobile money platforms.",
+"title": "Govt Plans Ekash Upgrade for Merchant, Bill Payments",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612070132.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-07T09:54:35Z",
+"id": "f51707e35b1b3b3deb6dcc845c84093eff7eec2f6350f3f340339d9d13ea32d1",
+"last_seen": "2026-12-07",
+"published": "2026-12-07T05:52:27Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] About 10,000 mine workers across Rwanda are expected to benefit from a proposed climate insurance pilot scheme designed to protect their incomes against disruptions caused by extreme weather events, particularly heavy rainfall and flooding.",
+"title": "Mine Workers to Get Protection Against Weather-Related Income Losses",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612070131.html",
+"weight": 1
 }
 ]
