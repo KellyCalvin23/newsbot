@@ -665,6 +665,143 @@
 "category": "vulnerabilities",
 "coverage_count": 1,
 "cve_ids": [
+"CVE-2026-129475"
+],
+"cvss": 9.8,
+"epss": 0.00338,
+"first_seen": "2026-12-09T05:31:22Z",
+"id": "CVE-2026-129475",
+"last_seen": "2026-12-09",
+"published": "2026-12-03T20:17:34Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') in the entity engine date filter used by the performFind service in Apache OFBiz 24.09.08 on all platforms allows an authenticated user with access to a find or lookup screen to inject SQL into database queries via…",
+"title": "CVE-2026-129475: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') in the entity engine date filter used by the…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129475",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-136805"
+],
+"cvss": 9.1,
+"first_seen": "2026-12-09T05:31:22Z",
+"id": "CVE-2026-136805",
+"last_seen": "2026-12-09",
+"published": "2026-12-08T21:21:22Z",
+"reasons": [
+"CVSS 9.1",
+"matches VMware vCenter (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "On affected versions of DANZ Monitoring Fabric (DMF) using any vendor integration (vCenter, CloudVision, NSX, or Nutanix), exposed internal API endpoints allow unauthorized access that can modify mirroring session configuration on the integrated vendor instance, or expose details about the network…",
+"title": "CVE-2026-136805: On affected versions of DANZ Monitoring Fabric (DMF) using any vendor integration (vCenter, CloudVision, NSX, or Nutanix), exposed internal…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136805",
+"vendor_matches": [
+{
+"points": 2,
+"term": "vCenter",
+"tier": 2,
+"vendor": "VMware"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-77631"
+],
+"cvss": 9.3,
+"first_seen": "2026-12-09T05:31:22Z",
+"id": "CVE-2026-77631",
+"last_seen": "2026-12-09",
+"published": "2026-12-08T22:19:39Z",
+"reasons": [
+"CVSS 9.3",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "SQLite MCP Server is a Model Context Protocol server that provides SQLite database operations over stdio or Streamable HTTP. Prior to 1.1.0, the create_table tool passed user-supplied SQL to validateCreateTableQuery, which verified that the text started with CREATE TABLE but did not call…",
+"title": "CVE-2026-77631: SQLite MCP Server is a Model Context Protocol server that provides SQLite database operations over stdio or Streamable HTTP",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77631",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-132874"
+],
+"cvss": 9.6,
+"first_seen": "2026-12-09T05:31:22Z",
+"id": "CVE-2026-132874",
+"last_seen": "2026-12-09",
+"published": "2026-12-08T23:18:20Z",
+"reasons": [
+"CVSS 9.6",
+"matches Adobe (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain unauthorized read and write access to internal resources. Exploitation of this issue…",
+"title": "CVE-2026-132874: Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Adobe",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
 "CVE-2026-126125"
 ],
 "cvss": 8.8,
@@ -2578,6 +2715,206 @@
 {
 "points": 2,
 "term": "Exchange",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-136811"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-09T05:31:22Z",
+"id": "CVE-2026-136811",
+"last_seen": "2026-12-09",
+"published": "2026-12-08T21:21:23Z",
+"reasons": [
+"CVSS 8.8",
+"matches Arista VeloCloud (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "On affected VeloCloud Edge software, Remote Diagnostics does not correctly validate the input of certain remote diagnostic tests. An authenticated user with access to Remote Diagnostics either via API calls or VeloCloud Orchestrator GUI can send a specially crafted request to execute arbitrary…",
+"title": "CVE-2026-136811: On affected VeloCloud Edge software, Remote Diagnostics does not correctly validate the input of certain remote diagnostic tests",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136811",
+"vendor_matches": [
+{
+"points": 3,
+"term": "VeloCloud",
+"tier": 1,
+"vendor": "Arista"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-136817"
+],
+"cvss": 8.6,
+"first_seen": "2026-12-09T05:31:22Z",
+"id": "CVE-2026-136817",
+"last_seen": "2026-12-09",
+"published": "2026-12-08T21:21:24Z",
+"reasons": [
+"CVSS 8.6",
+"matches Arista (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "On affected versions of the Arista Edge Threat Management - Arista Next Generation Firewall (NGFW), an authenticated administrator with access to the NGFW Administration Interface can perform a command injection via a malformed backup file, resulting in full compromise of the NGFW system.",
+"title": "CVE-2026-136817: On affected versions of the Arista Edge Threat Management - Arista Next Generation Firewall (NGFW), an authenticated administrator with…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136817",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Arista",
+"tier": 1,
+"vendor": "Arista"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"first_seen": "2026-12-09T05:31:22Z",
+"id": "b5ba1c179115e7344bca849ce82cfb4481a4a8a13c1c391a18c1d2ec66fa0a1e",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-09",
+"published": "2026-12-08T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8.",
+"title": "ZDI-26-1213: (0Day) Microsoft Qlib Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1213/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"first_seen": "2026-12-09T05:31:22Z",
+"id": "92a8c7fe3516ca1fe521b44d43a26e0c92a4e0c7fa51c347b8edaa8a0fde0b8f",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-09",
+"published": "2026-12-08T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8.",
+"title": "ZDI-26-1212: (0Day) Microsoft Qlib qrun Template Injection Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1212/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"first_seen": "2026-12-09T05:31:22Z",
+"id": "fdc9a00672e10ec9b833c9113eefa3f62ec1f9e2d14ff784f0ec3767eb97544b",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-09",
+"published": "2026-12-08T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8.",
+"title": "ZDI-26-1211: (0Day) Microsoft Qlib Expression Parser Code Injection Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1211/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"first_seen": "2026-12-09T05:31:22Z",
+"id": "13152c14aa05c1636a00062a0fa0948b94ed99de9bd16973ee08915c28422787",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-09",
+"published": "2026-12-08T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Microsoft WinDbg. An attacker must first obtain the ability to execute high-privileged code on a kernel debugging target machine in order to exploit this vulnerability. The ZDI has assigned a…",
+"title": "ZDI-26-1210: (0Day) Microsoft WinDbg Untrusted Pointer Dereference Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1210/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
 "tier": 2,
 "vendor": "Microsoft"
 }
@@ -17175,356 +17512,6 @@
 {
 "points": 2,
 "term": "Microsoft",
-"tier": 2,
-"vendor": "Microsoft"
-}
-]
-},
-{
-"category": "vulnerabilities",
-"coverage_count": 2,
-"cve_ids": [
-"CVE-2026-45590"
-],
-"cvss": 8.8,
-"first_seen": "2026-12-08T20:55:41Z",
-"id": "CVE-2026-45590",
-"last_seen": "2026-12-08",
-"published": "2026-12-08T18:24:21Z",
-"reasons": [
-"CVSS 8.8",
-"matches Microsoft (Tier 2)"
-],
-"route": "digest",
-"score": 4,
-"source": "NVD",
-"source_type": "nvd",
-"sources": [
-"Microsoft MSRC",
-"NVD"
-],
-"summary": "Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.",
-"title": "CVE-2026-45590: Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45590",
-"vendor_matches": [
-{
-"points": 2,
-"term": "Microsoft",
-"tier": 2,
-"vendor": "Microsoft"
-}
-]
-},
-{
-"category": "vulnerabilities",
-"coverage_count": 2,
-"cve_ids": [
-"CVE-2026-81965"
-],
-"cvss": 7.0,
-"first_seen": "2026-12-08T20:55:41Z",
-"id": "CVE-2026-81965",
-"last_seen": "2026-12-08",
-"published": "2026-12-08T18:24:28Z",
-"reasons": [
-"CVSS 7.0",
-"matches Microsoft Windows (Tier 2)"
-],
-"route": "digest",
-"score": 4,
-"source": "NVD",
-"source_type": "nvd",
-"sources": [
-"Microsoft MSRC",
-"NVD"
-],
-"summary": "Use after free in Windows Standards-Based Storage Management Service allows an authorized attacker to elevate privileges locally.",
-"title": "CVE-2026-81965: Use after free in Windows Standards-Based Storage Management Service allows an authorized attacker to elevate privileges locally.",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81965",
-"vendor_matches": [
-{
-"points": 2,
-"term": "Windows",
-"tier": 2,
-"vendor": "Microsoft"
-}
-]
-},
-{
-"category": "vulnerabilities",
-"coverage_count": 2,
-"cve_ids": [
-"CVE-2026-81966"
-],
-"cvss": 7.0,
-"first_seen": "2026-12-08T20:55:41Z",
-"id": "CVE-2026-81966",
-"last_seen": "2026-12-08",
-"published": "2026-12-08T18:24:28Z",
-"reasons": [
-"CVSS 7.0",
-"matches Microsoft Windows (Tier 2)"
-],
-"route": "digest",
-"score": 4,
-"source": "NVD",
-"source_type": "nvd",
-"sources": [
-"Microsoft MSRC",
-"NVD"
-],
-"summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Standards-Based Storage Management Service allows an authorized attacker to elevate privileges locally.",
-"title": "CVE-2026-81966: Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Standards-Based Storage Management…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81966",
-"vendor_matches": [
-{
-"points": 2,
-"term": "Windows",
-"tier": 2,
-"vendor": "Microsoft"
-}
-]
-},
-{
-"category": "vulnerabilities",
-"coverage_count": 2,
-"cve_ids": [
-"CVE-2026-81967"
-],
-"cvss": 7.0,
-"first_seen": "2026-12-08T20:55:41Z",
-"id": "CVE-2026-81967",
-"last_seen": "2026-12-08",
-"published": "2026-12-08T18:24:28Z",
-"reasons": [
-"CVSS 7.0",
-"matches Microsoft Windows (Tier 2)"
-],
-"route": "digest",
-"score": 4,
-"source": "NVD",
-"source_type": "nvd",
-"sources": [
-"Microsoft MSRC",
-"NVD"
-],
-"summary": "Heap-based buffer overflow in Windows Standards-Based Storage Management Service allows an authorized attacker to elevate privileges locally.",
-"title": "CVE-2026-81967: Heap-based buffer overflow in Windows Standards-Based Storage Management Service allows an authorized attacker to elevate privileges…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81967",
-"vendor_matches": [
-{
-"points": 2,
-"term": "Windows",
-"tier": 2,
-"vendor": "Microsoft"
-}
-]
-},
-{
-"category": "vulnerabilities",
-"coverage_count": 2,
-"cve_ids": [
-"CVE-2026-81968"
-],
-"cvss": 7.0,
-"first_seen": "2026-12-08T20:55:41Z",
-"id": "CVE-2026-81968",
-"last_seen": "2026-12-08",
-"published": "2026-12-08T18:24:28Z",
-"reasons": [
-"CVSS 7.0",
-"matches Microsoft Windows (Tier 2)"
-],
-"route": "digest",
-"score": 4,
-"source": "NVD",
-"source_type": "nvd",
-"sources": [
-"Microsoft MSRC",
-"NVD"
-],
-"summary": "Use after free in Windows Standards-Based Storage Management Service allows an authorized attacker to elevate privileges locally.",
-"title": "CVE-2026-81968: Use after free in Windows Standards-Based Storage Management Service allows an authorized attacker to elevate privileges locally.",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81968",
-"vendor_matches": [
-{
-"points": 2,
-"term": "Windows",
-"tier": 2,
-"vendor": "Microsoft"
-}
-]
-},
-{
-"category": "vulnerabilities",
-"coverage_count": 2,
-"cve_ids": [
-"CVE-2026-81970"
-],
-"cvss": 7.0,
-"first_seen": "2026-12-08T20:55:41Z",
-"id": "CVE-2026-81970",
-"last_seen": "2026-12-08",
-"published": "2026-12-08T18:24:28Z",
-"reasons": [
-"CVSS 7.0",
-"matches Microsoft Windows (Tier 2)"
-],
-"route": "digest",
-"score": 4,
-"source": "NVD",
-"source_type": "nvd",
-"sources": [
-"Microsoft MSRC",
-"NVD"
-],
-"summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-"title": "CVE-2026-81970: Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81970",
-"vendor_matches": [
-{
-"points": 2,
-"term": "Windows",
-"tier": 2,
-"vendor": "Microsoft"
-}
-]
-},
-{
-"category": "vulnerabilities",
-"coverage_count": 2,
-"cve_ids": [
-"CVE-2026-84002"
-],
-"cvss": 8.1,
-"first_seen": "2026-12-08T20:55:41Z",
-"id": "CVE-2026-84002",
-"last_seen": "2026-12-08",
-"published": "2026-12-08T18:24:29Z",
-"reasons": [
-"CVSS 8.1",
-"matches Microsoft Office (Tier 2)"
-],
-"route": "digest",
-"score": 4,
-"source": "NVD",
-"source_type": "nvd",
-"sources": [
-"Microsoft MSRC",
-"NVD"
-],
-"summary": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Office Project allows an authorized attacker to elevate privileges over a network.",
-"title": "CVE-2026-84002: Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Office Project allows an authorized…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84002",
-"vendor_matches": [
-{
-"points": 2,
-"term": "Office",
-"tier": 2,
-"vendor": "Microsoft"
-}
-]
-},
-{
-"category": "vulnerabilities",
-"coverage_count": 2,
-"cve_ids": [
-"CVE-2026-85937"
-],
-"cvss": 7.0,
-"first_seen": "2026-12-08T20:55:41Z",
-"id": "CVE-2026-85937",
-"last_seen": "2026-12-08",
-"published": "2026-12-08T18:24:29Z",
-"reasons": [
-"CVSS 7.0",
-"matches Microsoft Windows (Tier 2)"
-],
-"route": "digest",
-"score": 4,
-"source": "NVD",
-"source_type": "nvd",
-"sources": [
-"Microsoft MSRC",
-"NVD"
-],
-"summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-"title": "CVE-2026-85937: Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85937",
-"vendor_matches": [
-{
-"points": 2,
-"term": "Windows",
-"tier": 2,
-"vendor": "Microsoft"
-}
-]
-},
-{
-"category": "vulnerabilities",
-"coverage_count": 2,
-"cve_ids": [
-"CVE-2026-85944"
-],
-"cvss": 7.0,
-"first_seen": "2026-12-08T20:55:41Z",
-"id": "CVE-2026-85944",
-"last_seen": "2026-12-08",
-"published": "2026-12-08T18:24:29Z",
-"reasons": [
-"CVSS 7.0",
-"matches Microsoft Windows (Tier 2)"
-],
-"route": "digest",
-"score": 4,
-"source": "NVD",
-"source_type": "nvd",
-"sources": [
-"Microsoft MSRC",
-"NVD"
-],
-"summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-"title": "CVE-2026-85944: Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85944",
-"vendor_matches": [
-{
-"points": 2,
-"term": "Windows",
-"tier": 2,
-"vendor": "Microsoft"
-}
-]
-},
-{
-"category": "vulnerabilities",
-"coverage_count": 2,
-"cve_ids": [
-"CVE-2026-87703"
-],
-"cvss": 7.0,
-"first_seen": "2026-12-08T20:55:41Z",
-"id": "CVE-2026-87703",
-"last_seen": "2026-12-08",
-"published": "2026-12-08T18:24:29Z",
-"reasons": [
-"CVSS 7.0",
-"matches Microsoft Windows (Tier 2)"
-],
-"route": "digest",
-"score": 4,
-"source": "NVD",
-"source_type": "nvd",
-"sources": [
-"Microsoft MSRC",
-"NVD"
-],
-"summary": "Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-"title": "CVE-2026-87703: Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87703",
-"vendor_matches": [
-{
-"points": 2,
-"term": "Windows",
 "tier": 2,
 "vendor": "Microsoft"
 }
