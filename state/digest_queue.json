@@ -5,13 +5,14 @@
 "cve_ids": [
 "CVE-2026-118424"
 ],
+"cvss": 5.3,
 "epss": 0.00199,
 "first_seen": "2026-12-09T19:20:14Z",
 "id": "CVE-2026-118424",
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "published": "2026-12-09T07:19:14Z",
 "reasons": [
 "unauthenticated",
@@ -33,43 +34,6 @@
 "term": "Google",
 "tier": 2,
 "vendor": "Google"
-}
-]
-},
-{
-"category": "vulnerabilities",
-"coverage_count": 1,
-"cve_ids": [
-"CVE-2026-128820"
-],
-"epss": 0.00216,
-"first_seen": "2026-12-09T19:20:14Z",
-"id": "CVE-2026-128820",
-"keyword_hits": [
-"unauthenticated"
-],
-"last_seen": "2026-12-09",
-"published": "2026-12-09T07:20:27Z",
-"reasons": [
-"unauthenticated",
-"matches WordPress Core (Tier 2)"
-],
-"route": "digest",
-"score": 5,
-"source": "NVD",
-"source_type": "nvd",
-"sources": [
-"NVD"
-],
-"summary": "The WP STAGING WordPress plugin before 4.22.0 does not make a staging copy non-bootable when it deletes the copy's database tables, so WordPress core's installer becomes reachable again on the still web-served copy, allowing unauthenticated visitors to reinstall the copy with credentials of their…",
-"title": "CVE-2026-128820: The WP STAGING WordPress plugin before 4.22.0 does not make a staging copy non-bootable when it deletes the copy's database tables, so…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128820",
-"vendor_matches": [
-{
-"points": 2,
-"term": "WordPress Core",
-"tier": 2,
-"vendor": "WordPress Core"
 }
 ]
 },
@@ -4813,12 +4777,13 @@
 "cve_ids": [
 "CVE-2026-148502"
 ],
+"cvss": 5.3,
 "first_seen": "2026-12-09T19:20:14Z",
 "id": "CVE-2026-148502",
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "published": "2026-12-09T15:18:56Z",
 "reasons": [
 "unauthenticated",
@@ -12499,6 +12464,2673 @@
 "Rwanda"
 ],
 "url": "https://allafrica.com/stories/202612090100.html",
+"weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-69515"
+],
+"cvss": 8.8,
+"epss": 0.01576,
+"first_seen": "2026-12-04T07:44:56Z",
+"id": "CVE-2026-69515",
+"last_seen": "2026-12-10",
+"published": "2026-12-04T00:19:18Z",
+"reasons": [
+"CVSS 8.8",
+"matches Azure (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"Microsoft MSRC",
+"NVD"
+],
+"summary": "Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
+"title": "CVE-2026-69515: Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69515",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Azure",
+"tier": 3,
+"vendor": "Azure"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-144427"
+],
+"cvss": 7.5,
+"epss": 0.00355,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-144427",
+"last_seen": "2026-12-10",
+"published": "2026-12-04T21:17:55Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache ActiveMQ (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Note: CVE-2026-144427 corrects the affected versions in the original advisory for CVE-2026-39304. That advisory incorrectly listed the affected Apache ActiveMQ Classic 5.x versions as \"before 5.19.4\". Version 5.19.4 is affected. The fix was released in 5.19.5, so the correct range is \"before…",
+"title": "CVE-2026-144427: Note: CVE-2026-144427 corrects the affected versions in the original advisory for CVE-2026-39304",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144427",
+"vendor_matches": [
+{
+"points": 2,
+"term": "ActiveMQ",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-55109"
+],
+"cvss": 8.8,
+"epss": 0.00369,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-55109",
+"last_seen": "2026-12-10",
+"published": "2026-12-04T21:17:58Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing Authorization vulnerability in Apache Ozone Recon. Recon exposes a state-changing administrative endpoint, PUT /api/v1/datanodes/remove, to any authenticated but non-administrative user. This issue affects Apache Ozone: 2.0.0, from 2.1.0 through 2.1.1. Users are recommended to upgrade to…",
+"title": "CVE-2026-55109: Missing Authorization vulnerability in Apache Ozone Recon. Recon exposes a state-changing administrative endpoint, PUT…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55109",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-148490"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-148490",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T15:18:55Z",
+"reasons": [
+"CVSS 8.8",
+"matches Jenkins (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Jenkins Git client Plugin 6.7.1 and earlier does not validate the remote URL and the refspec when pushing to a remote repository, allowing attackers able to control the remote URL or the tag name of a push (e.g., through a build parameter) to execute arbitrary OS commands on the agent running the…",
+"title": "CVE-2026-148490: Jenkins Git client Plugin 6.7.1 and earlier does not validate the remote URL and the refspec when pushing to a remote repository, allowing…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148490",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Jenkins",
+"tier": 3,
+"vendor": "Jenkins"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146624"
+],
+"cvss": 8.5,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-146624",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T20:24:05Z",
+"reasons": [
+"CVSS 8.5",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper link resolution before file access in the ssh_keygen PAM module in AWS Research and Engineering Studio (RES) before 2026.09 might allow an authenticated local user to escalate privileges to root on a Linux virtual desktop host via a crafted symbolic link. To remediate this issue, users are…",
+"title": "CVE-2026-146624: Improper link resolution before file access in the ssh_keygen PAM module in AWS Research and Engineering Studio (RES) before 2026.09 might…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146624",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-21610"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-21610",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T20:25:06Z",
+"reasons": [
+"CVSS 7.1",
+"matches Atlassian Confluence (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "This High severity BASM (Broken Authentication & Session Management) vulnerability was introduced in versions 9.2.0 and 10.2.0 of Confluence Data Center. This BASM (Broken Authentication & Session Management) vulnerability, with a CVSS Score of 7.1, allows an authenticated attacker to perform…",
+"title": "CVE-2026-21610: This High severity BASM (Broken Authentication & Session Management) vulnerability was introduced in versions 9.2.0 and 10.2.0 of…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21610",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Confluence",
+"tier": 3,
+"vendor": "Atlassian"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-82366"
+],
+"cvss": 8.5,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-82366",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T20:29:34Z",
+"reasons": [
+"CVSS 8.5",
+"matches Linux kernel sudo (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An incorrect permission assignment vulnerability was discovered in the Linux container deployment of Guardian/CMC, where internal service accounts were granted unrestricted sudo rights on a scheduling utility. A local attacker who controls one of the affected service accounts can leverage the…",
+"title": "CVE-2026-82366: An incorrect permission assignment vulnerability was discovered in the Linux container deployment of Guardian/CMC, where internal service…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82366",
+"vendor_matches": [
+{
+"points": 2,
+"term": "sudo",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-87049"
+],
+"cvss": 8.7,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-87049",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T20:31:38Z",
+"reasons": [
+"CVSS 8.7",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A flaw was found in operator-foundry. Untrusted external actors can exploit over-permissive GitHub access tokens and Google Cloud Platform (GCP) Workload Identity Federation credentials granted to a third-party reusable workflow. By invoking this workflow on untrusted-triggerable events without…",
+"title": "CVE-2026-87049: A flaw was found in operator-foundry",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87049",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-109113"
+],
+"cvss": 8.5,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-109113",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T22:17:42Z",
+"reasons": [
+"CVSS 8.5",
+"matches GitLab (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user to run code in merge request pipelines with access to secrets and runners reserved for…",
+"title": "CVE-2026-109113: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109113",
+"vendor_matches": [
+{
+"points": 2,
+"term": "GitLab",
+"tier": 3,
+"vendor": "GitLab"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142385"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-142385",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T22:17:46Z",
+"reasons": [
+"CVSS 7.5",
+"matches Fortinet (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An Excessive Platform Resource Consumption within a Loop vulnerability [CWE-1050] vulnerability in Fortinet FortiMail 8.0.0, FortiMail 7.6.0 through 7.6.5, FortiMail 7.4.0 through 7.4.7, FortiNDR 7.6.0 through 7.6.4, FortiNDR 7.4 all versions, FortiNDR 7.2 all versions, FortiNDR 7.1 all versions…",
+"title": "CVE-2026-142385: An Excessive Platform Resource Consumption within a Loop vulnerability [CWE-1050] vulnerability in Fortinet FortiMail 8.0.0, FortiMail…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142385",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Fortinet",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142386"
+],
+"cvss": 8.3,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-142386",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T22:17:46Z",
+"reasons": [
+"CVSS 8.3",
+"matches Fortinet FortiSIEM (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated user to disclose information via crafted requests.",
+"title": "CVE-2026-142386: A improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated user to disclose information via crafted…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142386",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiSIEM",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142387"
+],
+"cvss": 5.3,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-142387",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T22:17:46Z",
+"reasons": [
+"unauthenticated",
+"matches Fortinet FortiSIEM (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an unauthenticated attacker to disclose a limited set of information via crafted requests.",
+"title": "CVE-2026-142387: An improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an unauthenticated attacker to disclose a limited set of…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142387",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiSIEM",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142388"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-142388",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T22:17:46Z",
+"reasons": [
+"CVSS 8.8",
+"matches Fortinet FortiSIEM (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests.",
+"title": "CVE-2026-142388: An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] vulnerability in…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142388",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiSIEM",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142389"
+],
+"cvss": 4.8,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-142389",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T22:17:46Z",
+"reasons": [
+"matches Fortinet FortiSIEM (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An improper neutralization of script-related html tags in a web page vulnerability in Fortinet FortiSIEM 7.5.0 may allow a privileged attacker to perform an XSS attack",
+"title": "CVE-2026-142389: An improper neutralization of script-related html tags in a web page vulnerability in Fortinet FortiSIEM 7.5.0 may allow a privileged…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142389",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiSIEM",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142390"
+],
+"cvss": 2.3,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-142390",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T22:17:47Z",
+"reasons": [
+"matches Fortinet FortiSIEM (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A improper input validation vulnerability in Fortinet FortiSIEM 7.6.0, FortiSIEM 7.5.0 may allow an authenticated attacker to submit invalid parameters via proxied requests.",
+"title": "CVE-2026-142390: A improper input validation vulnerability in Fortinet FortiSIEM 7.6.0, FortiSIEM 7.5.0 may allow an authenticated attacker to submit…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142390",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiSIEM",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142391"
+],
+"cvss": 5.4,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-142391",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T22:17:47Z",
+"reasons": [
+"unauthenticated",
+"matches Fortinet FortiOS (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An improperly implemented security check for standard vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4 all versions, FortiOS 7.2 all versions may allow a remote unauthenticated attacker to gain improper access control via a Global Scope Override in the SSL VPN…",
+"title": "CVE-2026-142391: An improperly implemented security check for standard vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4 all…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142391",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiOS",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142392"
+],
+"cvss": 6.5,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-142392",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T22:17:47Z",
+"reasons": [
+"unauthenticated",
+"matches Fortinet FortiOS (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An excessive iteration vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2 all versions may allow a remote unauthenticated attacker to cause a denial of service via a malicious FTP response. This requires the victim to visit a malicious…",
+"title": "CVE-2026-142392: An excessive iteration vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2 all…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142392",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiOS",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-144390"
+],
+"cvss": 5.3,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-144390",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T22:17:47Z",
+"reasons": [
+"unauthenticated",
+"matches Fortinet FortiOS (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A out-of-bounds write vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.8, FortiOS 7.4 all versions, FortiOS 7.2 all versions may allow an unauthenticated attacker to crash the capwap daemon via crafted UDP packets.",
+"title": "CVE-2026-144390: A out-of-bounds write vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.8, FortiOS 7.4 all versions, FortiOS 7.2 all…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144390",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiOS",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-149134"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-149134",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T22:17:57Z",
+"reasons": [
+"CVSS 7.5",
+"matches Fortinet FortiManager (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A concurrent execution using shared resource with improper synchronization ('race condition') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, FortiAnalyzer 7.6.0 through 7.6.9, FortiAnalyzer Cloud 8.0.0 through 8.0.2, FortiAnalyzer Cloud 7.6.0 through 7.6.8, FortiManager 8.0.0 through…",
+"title": "CVE-2026-149134: A concurrent execution using shared resource with improper synchronization ('race condition') vulnerability in Fortinet FortiAnalyzer 8.0.0…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149134",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiManager",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-149135"
+],
+"cvss": 8.2,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-149135",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T22:17:57Z",
+"reasons": [
+"CVSS 8.2",
+"matches Fortinet (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A incorrect comparison vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, FortiAnalyzer 7.6.4 through 7.6.9, FortiAnalyzer 7.4.7 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.0 through 8.0.2, FortiAnalyzer Cloud 7.6.4 through 7.6.8, FortiAnalyzer Cloud 7.4.7…",
+"title": "CVE-2026-149135: A incorrect comparison vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, FortiAnalyzer 7.6.4 through 7.6.9, FortiAnalyzer 7.4.7…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149135",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Fortinet",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-95855"
+],
+"cvss": 9.0,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-95855",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T22:18:00Z",
+"reasons": [
+"CVSS 9.0",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the local HTTP transport does not validate Host and Origin headers, allowing a malicious webpage to use DNS rebinding to reach a victim local MCP endpoint and invoke tools with the server-held CircleCI…",
+"title": "CVE-2026-95855: CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95855",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-95856"
+],
+"cvss": 9.5,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-95856",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T22:18:00Z",
+"reasons": [
+"CVSS 9.5",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.16.1, the run_evaluation_tests tool accepts promptFiles[].fileName as an unconstrained string and interpolates it without quoting into shell commands in a generated CircleCI pipeline configuration. In…",
+"title": "CVE-2026-95856: CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95856",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-0343"
+],
+"cvss": 6.1,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-0343",
+"keyword_hits": [
+"RCE",
+"remote code execution"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T23:17:07Z",
+"reasons": [
+"RCE",
+"matches Palo Alto Networks PAN-OS (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD",
+"Palo Alto Networks"
+],
+"summary": "A remote code execution (RCE) vulnerability in the Palo Alto Networks PAN-OS® software enables an authenticated administrator with network access to execute arbitrary code with root privileges. The security risk posed by this issue is minimized by restricting access to the management interface to…",
+"title": "CVE-2026-0343: A remote code execution (RCE) vulnerability in the Palo Alto Networks PAN-OS® software enables an authenticated administrator with network…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0343",
+"vendor_matches": [
+{
+"points": 3,
+"term": "PAN-OS",
+"tier": 1,
+"vendor": "Palo Alto Networks"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-103689"
+],
+"cvss": 3.7,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-103689",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T23:17:08Z",
+"reasons": [
+"unauthenticated",
+"matches GitLab (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "GitLab has remediated an issue in GitLab EE affecting all versions from 10.7.0 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an unauthenticated user to view the names of private groups due to missing authorization checks in protected…",
+"title": "CVE-2026-103689: GitLab has remediated an issue in GitLab EE affecting all versions from 10.7.0 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103689",
+"vendor_matches": [
+{
+"points": 2,
+"term": "GitLab",
+"tier": 3,
+"vendor": "GitLab"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-104903"
+],
+"cvss": 3.7,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-104903",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T23:17:08Z",
+"reasons": [
+"unauthenticated",
+"matches GitLab (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 10.7 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an unauthenticated user to view limited information from private group milestones in public projects after…",
+"title": "CVE-2026-104903: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 10.7 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104903",
+"vendor_matches": [
+{
+"points": 2,
+"term": "GitLab",
+"tier": 3,
+"vendor": "GitLab"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-110942"
+],
+"cvss": 4.8,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-110942",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T23:17:09Z",
+"reasons": [
+"unauthenticated",
+"matches GitLab (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 15.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an unauthenticated user to run GitLab for Slack commands on behalf of other users due to improper verification…",
+"title": "CVE-2026-110942: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 15.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110942",
+"vendor_matches": [
+{
+"points": 2,
+"term": "GitLab",
+"tier": 3,
+"vendor": "GitLab"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137111"
+],
+"cvss": 7.6,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-137111",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T23:17:10Z",
+"reasons": [
+"CVSS 7.6",
+"matches GitLab (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.4 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user with a composite identity token to run pipelines on protected branches and tags that its…",
+"title": "CVE-2026-137111: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.4 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137111",
+"vendor_matches": [
+{
+"points": 2,
+"term": "GitLab",
+"tier": 3,
+"vendor": "GitLab"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-141181"
+],
+"cvss": 5.3,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-141181",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T23:17:12Z",
+"reasons": [
+"unauthenticated",
+"matches GitLab (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 16.5 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an unauthenticated user to access GitLab Pages sites that require client certificate authentication without…",
+"title": "CVE-2026-141181: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 16.5 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141181",
+"vendor_matches": [
+{
+"points": 2,
+"term": "GitLab",
+"tier": 3,
+"vendor": "GitLab"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-141365"
+],
+"cvss": 5.3,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-141365",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T23:17:13Z",
+"reasons": [
+"unauthenticated",
+"matches GitLab (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.0 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an unauthenticated user to cause a denial of service through excessive memory consumption due to improper…",
+"title": "CVE-2026-141365: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.0 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141365",
+"vendor_matches": [
+{
+"points": 2,
+"term": "GitLab",
+"tier": 3,
+"vendor": "GitLab"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-145260"
+],
+"cvss": 5.3,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-145260",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T23:17:14Z",
+"reasons": [
+"unauthenticated",
+"matches GitLab (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.0 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an unauthenticated user to cause a denial of service by triggering excessive outbound notification emails due…",
+"title": "CVE-2026-145260: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.0 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145260",
+"vendor_matches": [
+{
+"points": 2,
+"term": "GitLab",
+"tier": 3,
+"vendor": "GitLab"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-19227"
+],
+"cvss": 3.7,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-19227",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T23:17:21Z",
+"reasons": [
+"unauthenticated",
+"matches GitLab (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "GitLab has remediated an issue in GitLab EE affecting all versions from 14.9 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an unauthenticated user with control of an upstream repository to delete or overwrite protected tags in projects…",
+"title": "CVE-2026-19227: GitLab has remediated an issue in GitLab EE affecting all versions from 14.9 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19227",
+"vendor_matches": [
+{
+"points": 2,
+"term": "GitLab",
+"tier": 3,
+"vendor": "GitLab"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-95857"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-95857",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T23:17:24Z",
+"reasons": [
+"CVSS 8.8",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.19.1, get_build_failure_logs and download_usage_api_data pass caller-controlled outputDir values directly to filesystem directory and write operations, while find_underused_resource_classes accepts an unchecked…",
+"title": "CVE-2026-95857: CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95857",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-95858"
+],
+"cvss": 9.0,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-95858",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T23:17:24Z",
+"reasons": [
+"CVSS 9.0",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. From 0.16.1 until 0.19.2, the remote transport can run with REQUIRE_REQUEST_TOKEN=false while MCP_BIND_HOST selects a non-loopback interface, and its Host and Origin checks do not authenticate non-browser clients because…",
+"title": "CVE-2026-95858: CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95858",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137052"
+],
+"cvss": 7.2,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-137052",
+"last_seen": "2026-12-10",
+"published": "2026-12-10T04:17:18Z",
+"reasons": [
+"CVSS 7.2",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The Xagio SEO & AEO – AI SEO for Google Rankings & AI Visibility plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'HTTP_USER_AGENT / HTTP_CLIENT_IP' parameter in all versions up to, and including, 7.1.0.55 due to insufficient input sanitization and output escaping. This…",
+"title": "CVE-2026-137052: The Xagio SEO & AEO – AI SEO for Google Rankings & AI Visibility plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137052",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-101119"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-101119",
+"last_seen": "2026-12-10",
+"published": "2026-12-10T05:19:21Z",
+"reasons": [
+"CVSS 7.5",
+"matches PaperCut (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A code execution vulnerability exists in PaperCut NG/MF. This vulnerability requires an attacker to have administrator access and a maliciously prepared class file, already written to disk. A successful exploitation of this vulnerability will result in the execution of code found in the class file.",
+"title": "CVE-2026-101119: A code execution vulnerability exists in PaperCut NG/MF",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101119",
+"vendor_matches": [
+{
+"points": 2,
+"term": "PaperCut",
+"tier": 3,
+"vendor": "PaperCut"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-110708"
+],
+"cvss": 5.4,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-110708",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-10T05:19:21Z",
+"reasons": [
+"unauthenticated",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The Widgets for Google Reviews plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'review text body' parameter in all versions up to, and including, 15.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject…",
+"title": "CVE-2026-110708: The Widgets for Google Reviews plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'review text body' parameter in…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110708",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-6894"
+],
+"cvss": 9.0,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-6894",
+"last_seen": "2026-12-10",
+"published": "2026-12-10T05:20:10Z",
+"reasons": [
+"CVSS 9.0",
+"matches PaperCut (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An issue was identified in the update synchronization mechanism of the Print Deploy component of PaperCut NG/MF. The application’s update service automatically retrieves and processes update manifests from the management server to maintain software currency. The vulnerability exists because the…",
+"title": "CVE-2026-6894: An issue was identified in the update synchronization mechanism of the Print Deploy component of PaperCut NG/MF",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6894",
+"vendor_matches": [
+{
+"points": 2,
+"term": "PaperCut",
+"tier": 3,
+"vendor": "PaperCut"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-94182"
+],
+"cvss": 9.3,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-94182",
+"last_seen": "2026-12-10",
+"published": "2026-12-10T05:20:13Z",
+"reasons": [
+"CVSS 9.3",
+"matches PaperCut (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.",
+"title": "CVE-2026-94182: A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+"vendor_matches": [
+{
+"points": 2,
+"term": "PaperCut",
+"tier": 3,
+"vendor": "PaperCut"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137278"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-137278",
+"last_seen": "2026-12-10",
+"published": "2026-12-10T07:18:03Z",
+"reasons": [
+"CVSS 8.8",
+"matches WordPress Core (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The Ultimate Classified Listings – Classifieds, Directory & Marketplace plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 2.5 This is due to the `allow_attachment_actions()` function being registered as a global filter on WordPress Core's…",
+"title": "CVE-2026-137278: The Ultimate Classified Listings – Classifieds, Directory & Marketplace plugin for WordPress is vulnerable to Privilege Escalation in all…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137278",
+"vendor_matches": [
+{
+"points": 2,
+"term": "WordPress Core",
+"tier": 2,
+"vendor": "WordPress Core"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146568"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-146568",
+"last_seen": "2026-12-10",
+"published": "2026-12-10T07:18:04Z",
+"reasons": [
+"CVSS 7.5",
+"matches Linux kernel OpenSSL (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A flaw was found in Envoy when built with OpenSSL. The network external authorization filter can be configured to send a TLS alert when a connection is denied. In the OpenSSL compatibility layer, that path terminates the Envoy process instead of closing only the denied connection. A remote client…",
+"title": "CVE-2026-146568: A flaw was found in Envoy when built with OpenSSL",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146568",
+"vendor_matches": [
+{
+"points": 2,
+"term": "OpenSSL",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-128114"
+],
+"cvss": 7.2,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-128114",
+"last_seen": "2026-12-10",
+"published": "2026-12-10T08:18:46Z",
+"reasons": [
+"CVSS 7.2",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The Media Cloud for Bunny CDN, Amazon S3, Cloudflare R2, Google Cloud Storage, DigitalOcean and more plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'request body' parameter in all versions up to, and including, 4.7.5 due to insufficient input sanitization and output…",
+"title": "CVE-2026-128114: The Media Cloud for Bunny CDN, Amazon S3, Cloudflare R2, Google Cloud Storage, DigitalOcean and more plugin for WordPress is vulnerable to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128114",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-88960"
+],
+"cvss": 5.9,
+"epss": 0.00525,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-88960",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-10T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Grafana Labs Grafana. An unauthenticated attacker who has obtained encrypted values from a Grafana database, for example from a backup, can submit them to the login page in a cookie and read back the decrypted secrets, such as data source credentials and alerting contact point secrets (reliance on…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-88960: Grafana Labs Grafana Exposure of Sensitive Information to an Unauthorized Actor",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88960"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-126486"
+],
+"cvss": 7.6,
+"epss": 0.00346,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-126486",
+"last_seen": "2026-12-10",
+"published": "2026-12-10T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.6",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "open-emr openemr. OpenEMR before 8.5.0 contains a missing authorization vulnerability in portal/import_template.php, where several portal document template modes lack admin/forms ACL and CSRF checks. Any authenticated staff user can send mode=save_profiles to delete all template profile…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-126486: open-emr openemr Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126486"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2023-37967"
+],
+"epss": 0.00728,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2023-37967",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "designinvento directorypress. Missing Authorization vulnerability in Designinvento DirectoryPress directorypress allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects DirectoryPress: from n/a through 3.6.2.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2023-37967: designinvento directorypress Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2023-37967"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-125866"
+],
+"cvss": 4.7,
+"epss": 0.00224,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-125866",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Ultimate Member Ultimate Member. The Ultimate Member WordPress plugin before 2.14.3 does not escape the submitted value of a Rating field before outputting it in an attribute when a registration form is redisplayed after a validation error, which could allow unauthenticated attackers to perform…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-125866: Ultimate Member ultimate_member Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125866"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-147610"
+],
+"epss": 0.00245,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-147610",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Nuxt nuxt. Nuxt 3.0.0 and later before 4.7.0 matches route rules against the request path without collapsing repeated or leading encoded slashes, while its page router still resolves such paths to catch-all page routes. Unauthenticated attackers can request paths such as //admin/secret or…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-147610: Nuxt nuxt Interpretation Conflict",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147610"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-136117"
+],
+"cvss": 7.1,
+"epss": 0.00299,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-136117",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Solid Plugins, LLC Solid Affiliate. Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Solid Plugins, LLC Solid Affiliate solid_affiliate allows Stored XSS.This issue affects Solid Affiliate: from n/a through 3.3.0.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-136117: solidpluginsllc solid_affiliate Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136117"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-133994"
+],
+"cvss": 9.1,
+"first_seen": "2026-11-25T02:34:12Z",
+"id": "CVE-2026-133994",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T22:17:44Z",
+"reasons": [
+"CVSS 9.1"
+],
+"route": "digest",
+"score": 4,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"NVD",
+"Zero Day Initiative"
+],
+"summary": "LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability. This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio. Authentication is required to exploit this vulnerability. The specific flaw exists within the plugin…",
+"title": "CVE-2026-133994: LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133994"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140208"
+],
+"epss": 0.00276,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-140208",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-10T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Adobe Acrobat (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8…",
+"title": "ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1249/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Acrobat",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140198"
+],
+"epss": 0.00276,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-140198",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-10T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Adobe Acrobat (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8…",
+"title": "ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1248/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Acrobat",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140195"
+],
+"epss": 0.00276,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-140195",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-10T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Adobe Acrobat (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8…",
+"title": "ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1247/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Acrobat",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140185"
+],
+"epss": 0.00405,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-140185",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Adobe Acrobat (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8…",
+"title": "ZDI-26-1244: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1244/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Acrobat",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140172"
+],
+"epss": 0.00276,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-140172",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Adobe Acrobat (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8…",
+"title": "ZDI-26-1242: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1242/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Acrobat",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140169"
+],
+"epss": 0.00276,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-140169",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Adobe Acrobat (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8…",
+"title": "ZDI-26-1241: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1241/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Acrobat",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140167"
+],
+"epss": 0.00405,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-140167",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Adobe Acrobat (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8…",
+"title": "ZDI-26-1240: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1240/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Acrobat",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140158"
+],
+"epss": 0.00276,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-140158",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Adobe Acrobat (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8…",
+"title": "ZDI-26-1237: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1237/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Acrobat",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140143"
+],
+"epss": 0.00276,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-140143",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Adobe Acrobat (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8…",
+"title": "ZDI-26-1231: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1231/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Acrobat",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140140"
+],
+"epss": 0.00276,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-140140",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Adobe Acrobat (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8…",
+"title": "ZDI-26-1229: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1229/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Acrobat",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140061"
+],
+"epss": 0.00316,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-140061",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Adobe Acrobat (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8…",
+"title": "ZDI-26-1227: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1227/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Acrobat",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138022"
+],
+"epss": 0.00276,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "CVE-2026-138022",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Adobe Acrobat (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8…",
+"title": "ZDI-26-1226: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1226/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Acrobat",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cvss": 5.9,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "5c503ed30452325c905513fcf2c8c448ffc721f28daef5423319c6d193389c21",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T07:00:00Z",
+"reasons": [
+"unauthenticated",
+"matches Fortinet FortiOS (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "Fortinet PSIRT",
+"source_type": "rss",
+"sources": [
+"Fortinet PSIRT"
+],
+"summary": "CVSSv3 Score: 5.9 An excessive iteration vulnerability [CWE-834] in the FortiOS SSL VPN FTP proxy response parsing may allow a remote unauthenticated attacker to cause a Denial of Service via a malicious FTP response. This requires the victim to visit a malicious attacker owned FTP server. Revised…",
+"title": "Denial of service in the SSLVPN",
+"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-288",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiOS",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cvss": 2.2,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "cc6089b7fc91929a3a1d130b8084dc9a1b24e03f74aecd7476af7bc0d850edd8",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T07:00:00Z",
+"reasons": [
+"matches Fortinet FortiSIEM (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "Fortinet PSIRT",
+"source_type": "rss",
+"sources": [
+"Fortinet PSIRT"
+],
+"summary": "CVSSv3 Score: 2.2 An improper input validation vulnerability [CWE-20] in FortiSIEM Windows Agent templates may allow an authenticated attacker to submit invalid parameters via proxied requests. Revised on 2026-12-09 00:00:00",
+"title": "Improper input validation in Windows Agent Templates",
+"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-286",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiSIEM",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cvss": 7.5,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "1b0655e776e21ac5994fe5762ab311b6bc19042436dc919d86e74c2d4d151df5",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T07:00:00Z",
+"reasons": [
+"CVSS 7.5",
+"matches Fortinet FortiSIEM (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "Fortinet PSIRT",
+"source_type": "rss",
+"sources": [
+"Fortinet PSIRT"
+],
+"summary": "CVSSv3 Score: 7.5 Improper Access Control vulnerabilities [CWE-284] in FortiSIEM may allow an attacker to disclose confidential information via crafted requests. Revised on 2026-12-09 00:00:00",
+"title": "Multiple Improper Access Control vulnerabilities inside API endpoints",
+"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-283",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiSIEM",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cvss": 8.2,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "fa41776ac734d50274c80500128055f11a19a32534706846e3d63a8b59bd9f40",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T07:00:00Z",
+"reasons": [
+"CVSS 8.2",
+"matches Fortinet FortiSIEM (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "Fortinet PSIRT",
+"source_type": "rss",
+"sources": [
+"Fortinet PSIRT"
+],
+"summary": "CVSSv3 Score: 8.2 An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] in FortiSIEM may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests. Revised on 2026-12-09 00:00:00",
+"title": "OS command injection in SNMP Trap",
+"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-284",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiSIEM",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cvss": 5.0,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "04fc16e142616b8f5e5b04cd51c05bd221f60130c1f1d1c7cdc78f28561e95a9",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T07:00:00Z",
+"reasons": [
+"unauthenticated",
+"matches Fortinet FortiOS (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "Fortinet PSIRT",
+"source_type": "rss",
+"sources": [
+"Fortinet PSIRT"
+],
+"summary": "CVSSv3 Score: 5.0 Multiple Out-of-Bound Write vulnerabilities [CWE-787] in FortiOS may allow an unauthenticated attacker to crash the CAPWAP daemon via crafted UDP packets. Revised on 2026-12-09 00:00:00",
+"title": "Out of Bound Write in capwap",
+"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-289",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiOS",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cvss": 4.9,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "a4a36942458f5952850c31a3c90c4a8e7bb926fb83f2a6402e6da04613970ee8",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T07:00:00Z",
+"reasons": [
+"unauthenticated",
+"matches Fortinet FortiOS (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "Fortinet PSIRT",
+"source_type": "rss",
+"sources": [
+"Fortinet PSIRT"
+],
+"summary": "CVSSv3 Score: 4.9 Improperly Implemented Security Check for Standard vulnerability [CWE-358] in FortiOS Web-Mode SSLVPN may allow a remote unauthenticated attacker to hijack a user session via a Global Scope Override in the SSL VPN Portal JavaScript. This requires the victim to visit an attacker…",
+"title": "Session Hijacking via Global Scope Override in SSLVPN Portal JavaScript",
+"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-287",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiOS",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cvss": 4.2,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "06f4802139da1404f054d3080427f77f9b483954377787e88974c9ca03d9ee07",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T07:00:00Z",
+"reasons": [
+"matches Fortinet FortiSIEM (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "Fortinet PSIRT",
+"source_type": "rss",
+"sources": [
+"Fortinet PSIRT"
+],
+"summary": "CVSSv3 Score: 4.2 An improper neutralization of script-related HTML tags in a web page vulnerability [CWE-80] in FortiSIEM may allow a privileged attacker to perform an XSS attack via crafted HTTP or HTTPS requests. Revised on 2026-12-09 00:00:00",
+"title": "Stored XSS in administrative interface",
+"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-285",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiSIEM",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cvss": 7.3,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "6753ae3817a619aa0a8d4a18b2ec9a42d8135191fb121b9b277d11dcb382d570",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-09T07:00:00Z",
+"reasons": [
+"CVSS 7.3",
+"unauthenticated"
+],
+"route": "digest",
+"score": 5,
+"source": "Fortinet PSIRT",
+"source_type": "rss",
+"sources": [
+"Fortinet PSIRT"
+],
+"summary": "CVSSv3 Score: 7.3 An Excessive Platform Resource Consumption within a Loop vulnerability [CWE-1050] in FortiMail, FortiVoice, FortiRecorder and FortiNDR may allow an unauthenticated attacker to perform a DoS attack via crafted HTTP requests. Revised on 2026-12-09 00:00:00",
+"title": "Unauthenticated resource exhaustion in GUI",
+"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-282"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "46ad03838131795b95081972c6b22eb2dda197f94dc163196d9cda86796a1fe9",
+"keyword_hits": [
+"RCE",
+"remote code execution"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-10T07:27:01Z",
+"reasons": [
+"RCE",
+"matches Apache HTTP Server (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are…",
+"title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+"url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+"vendor_matches": [
+{
+"points": 2,
+"term": "HTTP Server",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "2ca639859ed41ef12759cd8df4ebd6577fb7a5f16a2b64410b54605b24e9af44",
+"keyword_hits": [
+"RCE"
+],
+"last_seen": "2026-12-10",
+"published": "2026-12-10T06:41:22Z",
+"reasons": [
+"RCE",
+"matches Ivanti (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The…",
+"title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+"url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Ivanti",
+"tier": 1,
+"vendor": "Ivanti"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "c4708222bb12744829fe089246d851bd75a417e6c67391f28ae704b191048c9d",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T18:16:47Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "The internet needs new locks. Don't let NSA pick them",
+"url": "https://soghoian.net/blog/internet-needs-new-locks/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "43f7b60f7603b3795bce40ea17d7cd0047843fa335a3af7c4cadf87b7f939ad4",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T21:29:44Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+"url": "https://olo-desktop.com/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "cb2be815e92339b703f974f099b0ff57f722bd8f82f0212ba0532e69aa22ce72",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T21:16:45Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "After Oakland installed classroom air purifiers, kids missed less school",
+"url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "93018e1bdaf60ada9b70324747266bbd51a7cdf41699e6922724e31c84091a04",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T18:43:50Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+"url": "https://twitter.com/i/trending/2130681329087906197",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "f05533bbc01149ae51f71ed37a7edc504c410a0e2bfefb84c42d983f33023cc6",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T10:29:58Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Ask HN: What are the best resources/examples for writing well?",
+"url": "https://news.ycombinator.com/item?id=50820868",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "2679025818668412c10623128e552a4bba3c7769033dff8b88d617dacd5056ae",
+"last_seen": "2026-12-10",
+"published": "2026-12-09T19:55:07Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+"url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+"weight": 3
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "50a343d0e7b178a6418f251f341ae91cf16fc55d2317273f2f1141688817353a",
+"last_seen": "2026-12-10",
+"published": "2026-12-10T02:00:56Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "The move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.",
+"title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+"url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "25937a3938b65d5ae719af5cf52fa80d4f35010737853cb468277332eb393a6e",
+"last_seen": "2026-12-10",
+"published": "2026-12-10T06:04:23Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[This Day] The Basketball Africa League (BAL) on Tuesday announced that the league's seventh season will tip off on March 19, 2027, with the Kalahari Conference group phase at SunBet Arena in Pretoria, South Africa, from March 19-28, followed by the Nile Conference group phase at BK Arena in…",
+"title": "Basketball Africa League Announces S'Africa, Rwanda As Hosts of 2027 Season",
+"topic_hits": [
+"Rwanda",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612100140.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "8f396b1223087ec06e62b6697295de36cd1e345deeb282acbcec53353b2f8fa8",
+"last_seen": "2026-12-10",
+"published": "2026-12-10T05:12:36Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] As Rwanda joins the 16 Days of Activism against Gender-Based Violence, speaking out against child defilement must go beyond awareness. Families, communities and institutions must put children's safety and justice ahead of reputation, fear and informal settlements.",
+"title": "16 Days of Activism - When Silence Protects the Abuser, Children Pay the Price",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612100093.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-10T08:21:33Z",
+"id": "ad663521353f9becc924ed3ca0b80d463c1f6c7c8420bd948a5c359b68494fb9",
+"last_seen": "2026-12-10",
+"published": "2026-12-10T04:47:12Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda stands to benefit from a $2.48 billion regional programme aimed at advancing digital inclusion across Eastern and Southern Africa, with support from the Common Market for Eastern and Southern Africa (COMESA) and the World Bank.",
+"title": "How Rwanda Could Benefit From a $2.48bn Regional Digital Push",
+"topic_hits": [
+"Rwanda",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612100034.html",
 "weight": 1
 }
 ]
