@@ -1817,5 +1817,894 @@
 "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
 "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-147818"
+],
+"cvss": 7.1,
+"epss": 0.00665,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "CVE-2026-147818",
+"last_seen": "2026-12-11",
+"published": "2026-12-10T19:21:18Z",
+"reasons": [
+"CVSS 7.1",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Open-Generative-AI desktop (Electron) through build 2.1.0, prior to commit 33a4c53, contains a DOM-based cross-site scripting vulnerability that allows an attacker controlling or intercepting the configured Wan2GP MCP server to inject unescaped progress status strings into the generate button's…",
+"title": "CVE-2026-147818: Open-Generative-AI desktop (Electron) through build 2.1.0, prior to commit 33a4c53, contains a DOM-based cross-site scripting vulnerability…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147818",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-54738"
+],
+"cvss": 9.8,
+"epss": 0.0049,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "CVE-2025-54738",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "NooTheme Jobmonster. Authentication Bypass Using an Alternate Path or Channel vulnerability in NooTheme Jobmonster noo-jobmonster allows Authentication Abuse.This issue affects Jobmonster: from n/a through 4.7.9.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-54738: NooTheme Jobmonster Authentication Bypass Using an Alternate Path or Channel",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54738"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-141170"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "CVE-2026-141170",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-11",
+"published": "2026-12-11T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Magnolia International Ltd. Magnolia DX Core and Magnolia CMS Community Edition. Server-side template injection in the FreeMarker-based e-mail rendering of Magnolia DX Core and Magnolia CMS Community Edition allows an unauthenticated remote attacker to execute arbitrary code on the server by…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-141170: Improper Neutralization of Special Elements Used in a Template Engine",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141170"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-9148"
+],
+"cvss": 7.2,
+"epss": 0.00292,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "CVE-2026-9148",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.2",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "advancedcoding Comments – wpDiscuz. The Comments – wpDiscuz plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the guest commenter 'Website' field in versions up to, and including, 7.6.56 This is due to insufficient output escaping in the getCommentAuthor() function, which…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-9148: gvectors wpdiscuz Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9148"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-144346"
+],
+"cvss": 9.8,
+"epss": 0.01449,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "CVE-2026-144346",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Crocoblock JetAppointment. The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-144346: crocoblock.jetimpexinc jetappointment Deserialization of Untrusted Data",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140098"
+],
+"cvss": 6.9,
+"epss": 0.0065,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "CVE-2026-140098",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "vitejs Vite. Vite is a frontend tooling framework for JavaScript. In 8.4.0-beta.1, a network-exposed development server can register a request-chosen file outside server.fs.allow in config.environments.client.safeModulePaths when processing ?worker&import or ?sharedworker&import, while ?wasm…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-140098: vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140098"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-16795"
+],
+"cvss": 7.5,
+"epss": 0.00639,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "CVE-2026-16795",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.5",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "AYS Pro Plugins Quiz Maker Agency. The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to SQL Injection via the 'user_id' parameter in all versions up to, and including, 8.8.6 (Business), up to, and including, 21.8.6 (Developer), and up to, and including, 31.8.6…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-16795: ays-pro quiz_maker Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16795"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2024-47823"
+],
+"epss": 0.00895,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "CVE-2024-47823",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Laravel livewire. Livewire is a full-stack framework for Laravel that allows for dynamic UI components without leaving PHP. In livewire/livewire prior to `2.12.7` and `v3.5.2`, the file extension of an uploaded file is guessed based on the MIME type. As a result, the actual file extension from the…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2024-47823: Laravel livewire Improper Input Validation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-47823"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "56251eae05e6e42a45c1adb2111856b289bd0a024ea5a891f6e7e9399624d7ab",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-11",
+"published": "2026-12-11T17:09:20Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+"title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+"url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "dce07c9b1947e12e6ef99850519d023ef0a638de31bd84350a6be4c1c2499afc",
+"keyword_hits": [
+"zero-day"
+],
+"last_seen": "2026-12-11",
+"published": "2026-12-11T09:34:17Z",
+"reasons": [
+"zero-day",
+"matches F5 BIG-IP (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+"title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+"url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+"vendor_matches": [
+{
+"points": 3,
+"term": "BIG-IP",
+"tier": 1,
+"vendor": "F5"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "cfd93093155d39a02ace3c303045c261286e2bdfc8e236cae7b533cc9c5d558d",
+"keyword_hits": [
+"supply chain attack"
+],
+"last_seen": "2026-12-11",
+"published": "2026-12-11T12:00:03Z",
+"reasons": [
+"supply chain attack",
+"matches Microsoft (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer…",
+"title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+"url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "f736ae42ff569967ff9d1290b9763c3acf7a5c68626fbd042b44b62f464640ed",
+"keyword_hits": [
+"zero-day",
+"0-day"
+],
+"last_seen": "2026-12-11",
+"published": "2026-12-11T09:19:37Z",
+"reasons": [
+"zero-day",
+"matches Citrix NetScaler (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG)…",
+"title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+"url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+"vendor_matches": [
+{
+"points": 3,
+"term": "NetScaler",
+"tier": 1,
+"vendor": "Citrix"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "392e37ef1c22753671ebf905c56caa76d82621efa62c238bc1562ea68a6bbe6d",
+"keyword_hits": [
+"RCE"
+],
+"last_seen": "2026-12-11",
+"published": "2026-12-11T07:06:30Z",
+"reasons": [
+"RCE",
+"matches Citrix NetScaler (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by…",
+"title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+"url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+"vendor_matches": [
+{
+"points": 3,
+"term": "NetScaler",
+"tier": 1,
+"vendor": "Citrix"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "172a4eee5033621e5929f9395f80eba4e72cef617160562a7332dc10d6549a0a",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-11",
+"published": "2026-12-11T12:15:28Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .",
+"title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+"url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "6349d101a1e48bdad754f0b41436691a3561dd63e7dd0eb3f212191fdda03406",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-11",
+"published": "2026-12-11T11:54:55Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
+"title": "Avant Data Breach Impacts Close to 11 Million People",
+"url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "7cb83c2da16b98c411e616517720622bd8e002cfb8d50d6267b1c749560433e9",
+"keyword_hits": [
+"out-of-band"
+],
+"last_seen": "2026-12-11",
+"published": "2026-12-11T08:56:38Z",
+"reasons": [
+"out-of-band",
+"matches Microsoft (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek .",
+"title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+"url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "a58e16310807ff5089de6610c14b3b79dfc5ca3920c3d8717c2a51febee818a9",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T08:57:01Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "OpenFace – A permanent archive for open-source AI models",
+"url": "https://openface.co/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "c769c7acafdaa433be07b5b1b665741bd3bf235d2d3c1510afdadcf1aae7891b",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T05:00:21Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Is your son an open source AI hacker?",
+"url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "89be75c042021b9d8f27febdc8144fb6b22dcbcf039181303e6d8b6b43c1acdd",
+"last_seen": "2026-12-11",
+"published": "2026-12-10T11:40:19Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "DeepSeek weighs $250B IPO, filing by February",
+"url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "f24e978da12c7a36d9c0a9f006fd702880c2bf352a286660d6585bb6d9fde65c",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T15:49:40Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Stop the STOP CSAM Act",
+"url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "5dd0521c5f97095eaa24c0ff5ac61570d2adf44b8e213ea5d353ee6693c2dce9",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T08:17:03Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Compromising Global Passport, Visa and Immigration Systems",
+"url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "9b461fc596d4810440f121885000f4b17ea2ee5a13f1bc1ff6df468e0a932e7d",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T01:58:35Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+"url": "https://twitter.com/echinaceous/status/2130878499208724658",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "3a78f029fedc3cbdfa6f91ea00ecd61469470b07ffef54f064b8c2da4401da28",
+"last_seen": "2026-12-11",
+"published": "2026-12-10T18:28:53Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Evangelion UI",
+"url": "https://www.ff.bio/ui/evangelion",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "9e9bf7d4506bb092a67fae66227c29a905ca2cae4986bc54dcca698a40330e63",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T12:28:05Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+"url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "10dd6a4fed23f42b0a8ec0c9dc067966f80f5f8109059065be1b6c6de59c24e2",
+"last_seen": "2026-12-11",
+"published": "2026-12-10T20:48:43Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Bring back netbooks please",
+"url": "https://jetgirl.art/bring-back-netbooks-please/",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "62088612cb9f025491e89761748ca43123d99512a5390da72c0540978499fbb3",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T04:57:17Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
+"title": "Africa's $10bn startup boom in question as firms close shop",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "885c5bcba714a8cafc52dbe4393320284bcc39f6206da02a5e70c79d436749fe",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T14:55:38Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Ghana’s President John Mahama urged Africa to reap the rewards of its own mineral wealth.",
+"title": "‘The era of colonial domination is over’ says Ghana’s president",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "49d9a812ad2fc3dd0ae1a3a8ba7dd1019186427ed2b55077172977dd34916da6",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T05:26:32Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda has launched a geoscience laboratory to support mineral exploration, improve the accuracy of mineral analysis and strengthen the country's capacity to verify minerals destined for export.",
+"title": "Rwanda Launches Geoscience Lab to Strengthen Mineral Testing",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612110147.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "61daee0c71d605ca70ed8a5accd74fb1ce06df45fcc47368a5b3849520150a7f",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T05:26:29Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda's annual urban inflation rate increased to 21.5 per cent in November 2026, up from 19.5 per cent in October, with food and non-alcoholic beverages being the biggest contributor to the annual increase in consumer prices.",
+"title": "Inflation Rises to 21.5% As Food Prices Increase",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612110142.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "4ca6a422667e01fa8958f1534f74bbf13470fe0f31743cba37c5de2d91d99a5d",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T05:22:55Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Trinity Metals has secured a $30 million investment from Japan's JX Advanced Metals Corporation, a deal signed on the opening day of Rwanda Mining Week 2026 as government officials made the case that partnerships with investors, financiers and academia will be key to expanding mineral…",
+"title": "Rwanda Woos Mining Partners As Trinity Metals Secures $30m",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612110131.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "2b645aede2e1624941185ac7900e279e4d54906fd5980d94670d000c2a868786",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T04:59:56Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Mining companies in Rwanda are considering introducing employment quotas for women as part of efforts to increase female representation in a sector traditionally dominated by men.",
+"title": "Mining Firms Mull Job Quotas to Bridge Gender Gap",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612110052.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-11T17:11:35Z",
+"id": "dc57c95abdbc1e8bbced862f47ca7a12d307cfae5e0dd5a480735d328a0ca808",
+"last_seen": "2026-12-11",
+"published": "2026-12-11T04:59:56Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Embezzlement was the most frequently recorded offence among 2,499 corruption-related cases investigated by the Rwanda Investigation Bureau (RIB) over three years, involving 5,585 suspects, according to figures from the institution.",
+"title": "Embezzlement Tops Nearly 2,500 Corruption-Related Cases - RIB",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612110053.html",
+"weight": 1
 }
 ]
