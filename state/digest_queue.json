@@ -1,1 +1,528 @@
-[]
+[
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-85735"
+],
+"cvss": 7.7,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "CVE-2026-85735",
+"last_seen": "2026-12-12",
+"published": "2026-12-11T18:24:21Z",
+"reasons": [
+"CVSS 7.7",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "mcp-shell-server provides an MCP server for allowlisted shell command execution with argument validation and audit logging. Prior to 1.1.2, the Git-specific policy in src/mcp_shell_server/command_validator.py rejects only selected execution-capable git -c configuration keys, allowing other keys…",
+"title": "CVE-2026-85735: mcp-shell-server provides an MCP server for allowlisted shell command execution with argument validation and audit logging",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85735",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150348"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "CVE-2026-150348",
+"last_seen": "2026-12-12",
+"published": "2026-12-11T20:18:35Z",
+"reasons": [
+"CVSS 7.1",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incus before 7.7.0 contains a memory exhaustion vulnerability in its built-in S3 server that allows bucket key holders to crash incusd by declaring oversized aws-chunked chunk sizes. Attackers can send requests with large chunk headers that trigger unbounded buffer allocation, terminating the…",
+"title": "CVE-2026-150348: Incus before 7.7.0 contains a memory exhaustion vulnerability in its built-in S3 server that allows bucket key holders to crash incusd by…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150348",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-84977"
+],
+"cvss": 8.6,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "CVE-2026-84977",
+"last_seen": "2026-12-12",
+"published": "2026-12-11T21:20:50Z",
+"reasons": [
+"CVSS 8.6",
+"matches Cloudflare (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Starting in version 1.2.0 and prior to version 1.9.5, web/login/index.php and web/inc/main.php trust the CF-Connecting-IP header from any client without verifying that the request came from a Cloudflare address. An…",
+"title": "CVE-2026-84977: Hestia Control Panel is a lightweight and powerful control panel for the modern web",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84977",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Cloudflare",
+"tier": 3,
+"vendor": "Cloudflare"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2018-15139"
+],
+"cvss": 8.8,
+"epss": 0.19191,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "CVE-2018-15139",
+"last_seen": "2026-12-12",
+"published": "2026-12-11T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "open-emr openemr. Unrestricted file upload in interface/super/manage_site_files.php in versions of OpenEMR before 5.0.1.4 allows a remote authenticated attacker to execute arbitrary PHP code by uploading a file with a PHP extension via the images upload form and accessing it in the images directory.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2018-15139: open-emr openemr Unrestricted Upload of File with Dangerous Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2018-15139"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-148824"
+],
+"cvss": 8.1,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "CVE-2026-148824",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-12",
+"published": "2026-12-11T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.1",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "guru-aliexpress AliNext. The AliNext – AliExpress Dropshipping Plugin for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.7.6 via the 'controller' parameter parameter. This makes it possible for unauthenticated attackers to include and…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-148824: ali2woo aliexpress_dropshipping_with_alinext Improper Control of Filename for Include/Require Statement in PHP Program",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148824"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-149744"
+],
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "CVE-2026-149744",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-12",
+"published": "2026-12-11T06:00:00Z",
+"reasons": [
+"remote code execution"
+],
+"route": "digest",
+"score": 3,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.0. The following CVEs…",
+"title": "ZDI-26-1267: 7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1267/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "262ea979cd4ad506bea87ab57b6d7e51ab0a3f5eb7d8afa271f83c9a06e1c0c6",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-12",
+"published": "2026-12-11T20:16:48Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+"title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+"url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "69a382d805f6dbaabf18d6b89ee54ef74a2ee5492206b1789f2d2b9e65d2bcc9",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-12",
+"published": "2026-12-11T21:13:30Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+"title": "International Police Take Down Chaos Ransomware, Arrest 4",
+"url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "183d57eb223a2f02c57232a74a27890813895ae50c6aaa26c773ffd7f6c1f2fa",
+"last_seen": "2026-12-12",
+"published": "2026-12-11T18:57:48Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "GPT-6.3 Astra",
+"url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "0edf93426dd4a7adfb042dea9357e9f2edaef964733b9f2d694296bbed4d489b",
+"last_seen": "2026-12-12",
+"published": "2026-12-11T21:32:56Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Portable Markdown – A PDF Alternative",
+"url": "https://portablemarkdown.com",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "2081ddbf019ff65dec5bb7ec69fe4d70bb42a4dbb81c9e3e448ad5ad00fb9cea",
+"last_seen": "2026-12-12",
+"published": "2026-12-11T18:53:40Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Jank is being renamed to ClojureNative",
+"url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "4a08c601509eb38fe30cc5dd4e0eab2e9b1d92ee51fe123a31f64efa233a5357",
+"last_seen": "2026-12-12",
+"published": "2026-12-11T13:13:34Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "A Statement from Cryptography Researchers",
+"url": "https://cryptography-letter.ai",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "1b2d014ab6b266ed19eda583f88c14ed4214a5e636d241ff8686607f73613675",
+"last_seen": "2026-12-12",
+"published": "2026-12-11T21:12:51Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+"url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "42ea6bfda8005145a6936063093510c533f48dd1e1fd94b1a779362ed0798729",
+"last_seen": "2026-12-12",
+"published": "2026-12-11T18:09:45Z",
+"reasons": [
+"matches Microsoft Windows (Tier 2)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+"url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+],
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "0e167bf71cb51de1d240f7455876e0a273b07ab452fc3d2873818ee2c4c521a1",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-12",
+"published": "2026-12-12T07:37:42Z",
+"reasons": [
+"data breach",
+"source weight +1"
+],
+"route": "digest",
+"score": 4,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+"title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+"url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "b0b806f8512f90ad8bdb34c275b3c221e03d0cd699c1d797dcb1918bdcb8443c",
+"last_seen": "2026-12-12",
+"published": "2026-12-12T06:57:00Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "The bloc’s ability to tackle insecurity and democratic erosion is being undermined by its own member states.",
+"title": "ECOWAS must reclaim authority in West Africa",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.aljazeera.com/opinions/2026/12/12/ecowas-must-reclaim-authority-in-west-africa?traffic_source=rss",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "35e48a14091ae6a28b7c5a1ae18afe52a7479aad39d4d8f9b74241bd90bbf5df",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-12",
+"published": "2026-12-12T02:05:27Z",
+"reasons": [
+"data breach",
+"source weight +1"
+],
+"route": "digest",
+"score": 4,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Irish airline claims no payment details exposed, as other businesses report similar cyberattack incidents.",
+"title": "Ryanair confirms data breach affecting 500,000 customers",
+"url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "841ba704d1c0ccae89cee48b305d364c06084334f025593dc85d0f66741aec7c",
+"last_seen": "2026-12-12",
+"published": "2026-12-11T17:42:45Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Tony Football Academy Rwanda have been selected to compete in the 2027 Gothia Elite Trophy, an exclusive competition that brings together some of the world's leading Under-17 football teams.",
+"title": "Tony Football Academy Rwanda to Compete At Gothia Cup 2027",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612110654.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-12T08:48:36Z",
+"id": "90bff83bac6fee01ac0eda8434afce5179a727dcbb064224238b4b0388a58eac",
+"last_seen": "2026-12-12",
+"published": "2026-12-11T17:42:44Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] When the Rotary Presidential Peace Conference gathers in Kigali in February 2027, it should leave the world with a demanding question: What are we prepared to do differently to make peace endure?",
+"title": "A Call to Make Peace a Shared Responsibility",
+"topic_hits": [
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612110652.html",
+"weight": 1
+}
+]
