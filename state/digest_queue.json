@@ -101,5 +101,221 @@
 "title": "How Diplomats See the World",
 "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
 "weight": 3
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-148796"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "CVE-2026-148796",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T10:19:01Z",
+"reasons": [
+"CVSS 8.8",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Cross-Site Request Forgery (CSRF) vulnerability in miniOrange Secure MCP Server for Claude, ChatGPT, Gemini and other AI Agents miniorange-secure-mcp-server allows Cross Site Request Forgery.This issue affects Secure MCP Server for Claude, ChatGPT, Gemini and other AI Agents: from n/a before 1.5.13.",
+"title": "CVE-2026-148796: Cross-Site Request Forgery (CSRF) vulnerability in miniOrange Secure MCP Server for Claude, ChatGPT, Gemini and other AI Agents…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148796",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-126380"
+],
+"cvss": 9.4,
+"epss": 0.0055,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "CVE-2026-126380",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.4",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "vvveb vvveb. Vvveb before 1.0.9.0 contains a denylist bypass in system/traits/media.php where '.phar' is misconfigured with a leading dot, allowing authenticated administrators to upload .phar PHP files. Attackers can upload a GIF magic-byte polyglot webshell bypassing binary inspection and execute…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-126380: vvveb vvveb Unrestricted Upload of File with Dangerous Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126380"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-148857"
+],
+"cvss": 7.1,
+"epss": 0.00838,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "CVE-2026-148857",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "open-emr openemr. OpenEMR before 8.6.0 contains a missing authorization vulnerability in multi_patients_finder_ajax.php and multi_patients_finder.php that lets authenticated low-privilege users access patient data. Attackers lacking the patients/demo ACL can enumerate the full roster via by-name or…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-148857: open-emr openemr Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148857"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "10d3223d4ae97faddc20e32920f3a9013b93d5a1b0e34aa5e232e7af5193d0e6",
+"last_seen": "2026-12-13",
+"published": "2026-12-12T21:44:48Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "I found re-used images in Alzheimer's papers",
+"url": "https://science.caseyhandmer.com/alzheimers/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "eba4f085346dec889b11b229810700d55a97a076adea739f6d36077d228ab3ac",
+"last_seen": "2026-12-13",
+"published": "2026-12-12T22:48:46Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "The extended Riemann hypothesis",
+"url": "https://math.mit.edu/~drew/erh/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "37e1373b7e921cdb8f3a4c33d8c5d674a29959b7c14160b512dd39ecedd8a787",
+"last_seen": "2026-12-13",
+"published": "2026-12-12T20:19:27Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Cat Petting Simulator",
+"url": "https://pet-the-cat.pages.dev/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "e7ae03a6bd72c6326156f5bceb2974495ff6bc708bc686020d2b59e0d0ff4738",
+"last_seen": "2026-12-13",
+"published": "2026-12-12T17:02:50Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+"url": "https://github.com/McFredward/TableTop-Beamer",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "98b969d2911bc5af61c13e822e835dcb7af1d600b9172c939cd5180f73a4b75a",
+"last_seen": "2026-12-13",
+"published": "2026-12-12T17:42:47Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+"url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+"weight": 3
 }
 ]

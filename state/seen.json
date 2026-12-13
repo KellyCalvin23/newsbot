@@ -1828,7 +1828,7 @@
 "CVE-2026-97229"
 ],
 "meta": {
-"nvd_cursor": "2026-12-13T00:38:50Z"
+"nvd_cursor": "2026-12-13T13:55:37Z"
 },
 "seeded_sources": [
 "Al Jazeera",
@@ -1924,10 +1924,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "0035edff429c0e6347dd47b266c057053fe93d556cdc590c9a1a157e8653964b",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T06:39:53Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -1935,8 +1931,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
-"url": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss",
 "weight": 1
 },
 "0040e4129c527b878b157fb2e7d84ad4ac15186fef71fa854644d8ab6408553b": {
@@ -2379,20 +2373,13 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"CVSS 9.8",
-"unauthenticated"
-],
 "route": "alert",
 "score": 7,
 "source": "Fortinet PSIRT",
 "source_type": "rss",
 "sources": [
 "Fortinet PSIRT"
-],
-"title": "Path confusion vulnerability in GUI",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280"
+]
 },
 "01d6cee3f9e03244182bc170e50fa274b9824ce4d7a485d632044eb0713f2032": {
 "category": "tech",
@@ -3318,11 +3305,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"unauthenticated",
-"matches Fortinet FortiOS (Tier 1)"
-],
 "route": "digest",
 "score": 6,
 "source": "Fortinet PSIRT",
@@ -3330,8 +3312,6 @@
 "sources": [
 "Fortinet PSIRT"
 ],
-"title": "Out of Bound Write in capwap",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-289",
 "vendor_matches": [
 {
 "points": 3,
@@ -3607,10 +3587,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "063db3467079f5a9a733907471c18dc83fd1542959fa5f78574cda58b58cd558",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T01:15:44Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -3618,8 +3594,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
-"url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss",
 "weight": 1
 },
 "064718ec644fdc5d3977124eb168c78c773a8165be6b94172a0bfe823b7975e8": {
@@ -3848,10 +3822,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "06f4802139da1404f054d3080427f77f9b483954377787e88974c9ca03d9ee07",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"matches Fortinet FortiSIEM (Tier 1)"
-],
 "route": "digest",
 "score": 3,
 "source": "Fortinet PSIRT",
@@ -3859,8 +3829,6 @@
 "sources": [
 "Fortinet PSIRT"
 ],
-"title": "Stored XSS in administrative interface",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-285",
 "vendor_matches": [
 {
 "points": 3,
@@ -6653,10 +6621,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "0f42dcab54615839ca412ecb2e5f8b7beaa2ee0ac3545f18b02f1717b6d0efc1",
 "last_seen": "2026-12-11",
-"published": "2026-12-10T00:30:51Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -6664,8 +6628,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
-"url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo",
 "weight": 1
 },
 "0f4f89a4a2ca68af2e2b5e9412d642b6965aebdcf0600e059d01d2449e1fb44c": {
@@ -7030,6 +6992,30 @@
 "sources": [
 "Dark Reading"
 ]
+},
+"10d3223d4ae97faddc20e32920f3a9013b93d5a1b0e34aa5e232e7af5193d0e6": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "10d3223d4ae97faddc20e32920f3a9013b93d5a1b0e34aa5e232e7af5193d0e6",
+"last_seen": "2026-12-13",
+"published": "2026-12-12T21:44:48Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "I found re-used images in Alzheimer's papers",
+"url": "https://science.caseyhandmer.com/alzheimers/",
+"weight": 3
 },
 "10dd6a4fed23f42b0a8ec0c9dc067966f80f5f8109059065be1b6c6de59c24e2": {
 "category": "tech",
@@ -8481,6 +8467,27 @@
 "Ars Technica"
 ]
 },
+"14b953a29d92d039658aeeba00a877c2debeb48711d78eaa5065fe2f3a8d0100": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "14b953a29d92d039658aeeba00a877c2debeb48711d78eaa5065fe2f3a8d0100",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T12:12:04Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Nigerian presidential candidate survives assassination attempt, party says",
+"url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss",
+"weight": 1
+},
 "14c76c4305b67870ae877ebb6c440d5c1d9d98afcb3a5c616c37b0969e3d6b6f": {
 "category": "world",
 "coverage_count": 1,
@@ -8537,6 +8544,22 @@
 ],
 "weight": 3
 },
+"14d15de891e14deae707415fea34a1fcfb0ab8b8f35ef9d89241eba4acbd425f": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "14d15de891e14deae707415fea34a1fcfb0ab8b8f35ef9d89241eba4acbd425f",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T06:14:43Z",
+"route": "drop",
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+"url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+},
 "14e730f830ead9d5db201c01c90eba319c8f39e33c3e24d62c5928d28e8fef67": {
 "category": "tech",
 "coverage_count": 1,
@@ -8556,10 +8579,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "14fc4f31fed1a7c58d598e3653695db528156afd4d2de02e96c3d363f5af8ea0",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T00:45:02Z",
-"reasons": [
-"matches Microsoft (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "The Verge",
@@ -8567,8 +8586,6 @@
 "sources": [
 "The Verge"
 ],
-"title": "House House confirms it pulled Untitled Goose Game from Xbox",
-"url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
 "vendor_matches": [
 {
 "points": 2,
@@ -8711,6 +8728,27 @@
 "sources": [
 "Ars Technica"
 ]
+},
+"158d6647bf643ebdf366c3925b5b067cb8d405c73e77a46c2f87d7cbd9e8a507": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "158d6647bf643ebdf366c3925b5b067cb8d405c73e77a46c2f87d7cbd9e8a507",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T11:33:40Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+"url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
+"weight": 1
 },
 "158e9886ccfd269b8b99db80a13bf22421b894dd00e775fbdcf13befdb76d49a": {
 "category": "world",
@@ -9195,10 +9233,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "1722e6a3af8427592d7919a3c118bfcb4fa5a84d70ca4fcba11a7ed61596a94f",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T02:21:22Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -9206,8 +9240,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
-"url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
 "weight": 1
 },
 "172a4eee5033621e5929f9395f80eba4e72cef617160562a7332dc10d6549a0a": {
@@ -9505,15 +9537,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "181288159d3bfa37f43f94e23ecacbf70fac7c0001fca5396e52c0b11c604fe1",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T23:19:04Z",
 "route": "drop",
 "source": "The Verge",
 "source_type": "rss",
 "sources": [
 "The Verge"
-],
-"title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+]
 },
 "1826d12f48890b9da12e4d47302b0d4d2698dab1c7278278ddda0f9201afc1fe": {
 "category": "security",
@@ -10511,11 +10540,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "1b0655e776e21ac5994fe5762ab311b6bc19042436dc919d86e74c2d4d151df5",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"CVSS 7.5",
-"matches Fortinet FortiSIEM (Tier 1)"
-],
 "route": "digest",
 "score": 5,
 "source": "Fortinet PSIRT",
@@ -10523,8 +10547,6 @@
 "sources": [
 "Fortinet PSIRT"
 ],
-"title": "Multiple Improper Access Control vulnerabilities inside API endpoints",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-283",
 "vendor_matches": [
 {
 "points": 3,
@@ -10687,10 +10709,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "1b5b70a82dad5954285d96e764e6deca109c619bdb55953d16dd3289e6c0ccf1",
 "last_seen": "2026-12-11",
-"published": "2026-12-10T03:59:52Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -10698,8 +10716,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-"url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
 "weight": 1
 },
 "1b5bda1fa27d86bb0f476e53a11879435000d5363bd688c2670955b9750c7949": {
@@ -10918,10 +10934,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "1c0e8129cf7e4771d11ba9a6c2b6940fa5b29e2bd524bce2f99b4e0efc00ba37",
 "last_seen": "2026-12-13",
-"published": "2026-12-10T05:12:32Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "allAfrica Rwanda",
@@ -10929,8 +10941,6 @@
 "sources": [
 "allAfrica Rwanda"
 ],
-"title": "Taxi Operators, Health Workers Targeted in New First Aid Training Drive",
-"url": "https://allafrica.com/stories/202612100086.html",
 "weight": 1
 },
 "1c0ffb6486b8807b791dd8f43e1f53e485a2390305ff990c7e9d6b83b561fdb8": {
@@ -11387,10 +11397,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "1d40af9441a9547845a6aa03ba4d75dc50aaa27e02ab5af107c086d0c2ca3a8b",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T03:42:56Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -11398,8 +11404,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
-"url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
 "weight": 1
 },
 "1d46af3692a6be25c9fe4ad3ac2c51bb974dec4e11d9f1d54183de58f6520e01": {
@@ -11968,6 +11972,29 @@
 "sources": [
 "The Hacker News"
 ]
+},
+"1faca144730d9f75fbdc79f08481b8f68dedbac9de0447b7652a7417aa66499d": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "1faca144730d9f75fbdc79f08481b8f68dedbac9de0447b7652a7417aa66499d",
+"last_seen": "2026-12-13",
+"muted_hits": [
+"deal"
+],
+"published": "2026-12-13T11:34:20Z",
+"reasons": [
+"muted: deal"
+],
+"route": "drop",
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "India, Canada announce trade deal: How do they each gain?",
+"url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
+"weight": 1
 },
 "1fba0e7a0284e725bf6a8806fa3c69c9e1e58a8ff99c7e8c8c37b147f42737a2": {
 "category": "world",
@@ -12905,6 +12932,27 @@
 "The Verge"
 ]
 },
+"2257f85ef2e460605827eb9fbd1bc456c0994146632f72157689b8eec58e0e4c": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "2257f85ef2e460605827eb9fbd1bc456c0994146632f72157689b8eec58e0e4c",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T13:52:09Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Residents remain in shock after Serbia’s Baric explosion",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss",
+"weight": 1
+},
 "225f6206701d326d5eaf3887709779e3a7b8d4a0b468f5b372570089c97120e9": {
 "category": "world",
 "coverage_count": 1,
@@ -13244,6 +13292,27 @@
 "sources": [
 "BBC World"
 ],
+"weight": 1
+},
+"238b6670fcb4642570d0c891b1093fe395f6ebf8f609d3dd7421f74739574a7a": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "238b6670fcb4642570d0c891b1093fe395f6ebf8f609d3dd7421f74739574a7a",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T13:04:15Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
+"url": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
 "weight": 1
 },
 "238ee2510e744ffe4680d2c06189145ee9d22876736cd34c8f314b711e4045ae": {
@@ -13750,11 +13819,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "25937a3938b65d5ae719af5cf52fa80d4f35010737853cb468277332eb393a6e",
 "last_seen": "2026-12-13",
-"published": "2026-12-10T06:04:23Z",
-"reasons": [
-"topic: Rwanda",
-"source weight +1"
-],
 "route": "digest",
 "score": 3,
 "source": "allAfrica Rwanda",
@@ -13762,12 +13826,10 @@
 "sources": [
 "allAfrica Rwanda"
 ],
-"title": "Basketball Africa League Announces S'Africa, Rwanda As Hosts of 2027 Season",
 "topic_hits": [
 "Rwanda",
 "Africa"
 ],
-"url": "https://allafrica.com/stories/202612100140.html",
 "weight": 1
 },
 "25aaf874cae842d5104029b077e84fd91a3b8359e9a67af59e8c8f6a19e0cf3b": {
@@ -13776,7 +13838,22 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "25aaf874cae842d5104029b077e84fd91a3b8359e9a67af59e8c8f6a19e0cf3b",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T05:03:17Z",
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"weight": 1
+},
+"25c008a39e99ec19907561eda2417adc50e477c291c31f4afb8f947e49870a1c": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "25c008a39e99ec19907561eda2417adc50e477c291c31f4afb8f947e49870a1c",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T13:33:45Z",
 "reasons": [
 "source weight +1"
 ],
@@ -13787,8 +13864,8 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
-"url": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
+"title": "Malcolm X: Justice by any means",
+"url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/13/malcolm-x-justice-by-any-means?traffic_source=rss",
 "weight": 1
 },
 "25d21da761c680f10dc58029a6a770083f625d465131d7df5befd5c8fba84ae3": {
@@ -13890,6 +13967,27 @@
 "hn"
 ],
 "weight": 3
+},
+"2604af24e20904121e588c4ce4d41e2ff3a5f4e453a33a9188c6b53f0cfb43b9": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "2604af24e20904121e588c4ce4d41e2ff3a5f4e453a33a9188c6b53f0cfb43b9",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T06:59:45Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Escaped tiger captured in India after eight-day search",
+"url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss",
+"weight": 1
 },
 "26102b447553e1b1ad41fb8f531530779c532e142955154249c6e59aac6f5871": {
 "category": "world",
@@ -14096,10 +14194,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "2679025818668412c10623128e552a4bba3c7769033dff8b88d617dacd5056ae",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T19:55:07Z",
-"reasons": [
-"source weight +3"
-],
 "route": "digest",
 "score": 3,
 "source": "Hacker News",
@@ -14110,8 +14204,6 @@
 "tags": [
 "hn"
 ],
-"title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-"url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
 "weight": 3
 },
 "26811aa91ff11aebaf28682e6e818f78f0dbf1f337cbb48afc74abb112e6731f": {
@@ -14446,6 +14538,27 @@
 ],
 "weight": 1
 },
+"27ed4ccb0c6f8c4cadf879785e59494758c808afdf89ecdd8ca1cddbe5defaf6": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "27ed4ccb0c6f8c4cadf879785e59494758c808afdf89ecdd8ca1cddbe5defaf6",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T09:22:37Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Photos: Drought and war leave Darfur struggling for survival",
+"url": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
+"weight": 1
+},
 "27f739d18413b17a760861c09771726702ef32232774827b8f975f31788ee8bb": {
 "category": "world",
 "coverage_count": 1,
@@ -14500,10 +14613,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "2801c28225139f79d585d1b90907f98588d793a281b3f9aeaefe7c747414d37e",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T05:49:20Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -14511,8 +14620,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-"url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
 "weight": 1
 },
 "2801d17a18e615c8c9136a04aa5c68521fcd84f6dad4afa6b5c56a0bd9c6cb80": {
@@ -15744,11 +15851,6 @@
 "RCE"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-10T06:41:22Z",
-"reasons": [
-"RCE",
-"matches Ivanti (Tier 1)"
-],
 "route": "digest",
 "score": 6,
 "source": "The Hacker News",
@@ -15756,8 +15858,6 @@
 "sources": [
 "The Hacker News"
 ],
-"title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-"url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
 "vendor_matches": [
 {
 "points": 3,
@@ -16790,15 +16890,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "2ff4e2cbce12a1439012430067ed6fc7b79865b1c14edb2b8efbc385ce1687ba",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T21:00:00Z",
 "route": "drop",
 "source": "The Verge",
 "source_type": "rss",
 "sources": [
 "The Verge"
-],
-"title": "Just how shady is Trump’s Nvidia stock?",
-"url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia"
+]
 },
 "2fff3575cea11a32983053d305e1b771f47d12f81ae70a14352eafab9f951ebf": {
 "category": "tech",
@@ -17579,12 +17676,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"CVSS 8.2",
-"unauthenticated",
-"matches Fortinet FortiManager (Tier 1)"
-],
 "route": "alert",
 "score": 8,
 "source": "Fortinet PSIRT",
@@ -17592,8 +17683,6 @@
 "sources": [
 "Fortinet PSIRT"
 ],
-"title": "Incorrect comparison in clusterd",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-293",
 "vendor_matches": [
 {
 "points": 3,
@@ -19583,6 +19672,30 @@
 "The Verge"
 ]
 },
+"37e1373b7e921cdb8f3a4c33d8c5d674a29959b7c14160b512dd39ecedd8a787": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "37e1373b7e921cdb8f3a4c33d8c5d674a29959b7c14160b512dd39ecedd8a787",
+"last_seen": "2026-12-13",
+"published": "2026-12-12T20:19:27Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Cat Petting Simulator",
+"url": "https://pet-the-cat.pages.dev/",
+"weight": 3
+},
 "37f07720987a22cafc28c97cf60a28cb15254ae18891f4a954e248aff43ad7f7": {
 "category": "world",
 "coverage_count": 1,
@@ -20221,10 +20334,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "3a21571464453bc0e040cbad5b1d4376953826735f55e4df3fcdb3664eca7299",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T20:36:12Z",
-"reasons": [
-"matches Google (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Ars Technica",
@@ -20232,8 +20341,6 @@
 "sources": [
 "Ars Technica"
 ],
-"title": "Google will spin up quantum computer at MIT in 2028",
-"url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
 "vendor_matches": [
 {
 "points": 2,
@@ -20411,6 +20518,22 @@
 }
 ]
 },
+"3ae14067b5871d50805a383f85858af23d583ed3a52fee73641235056afff118": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "3ae14067b5871d50805a383f85858af23d583ed3a52fee73641235056afff118",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T13:00:00Z",
+"route": "drop",
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+"url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend"
+},
 "3ae42be42816733094a868fd672bbbf862f59a0b774cee28227f129739167ba2": {
 "category": "world",
 "coverage_count": 1,
@@ -20439,6 +20562,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"3b0b09b0148e2495c72648b02d1785dc342fe2f73d335441a42a1d61a07aac0b": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "3b0b09b0148e2495c72648b02d1785dc342fe2f73d335441a42a1d61a07aac0b",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T10:42:33Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+"url": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss",
 "weight": 1
 },
 "3b1bb4bf8fead9707598b1b10b62602873fa0affa381ab49c300e0b4587c1785": {
@@ -20772,10 +20916,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "3c12f87b7b174ee130438701f0c88cea38f875fdb95a2950045094828ec6873c",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T23:05:22Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -20783,8 +20923,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Can $34,000 buy you a decent job in China? This family thought so",
-"url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o",
 "weight": 1
 },
 "3c168c84b6e744632e7d34d646a3921bb15966dcc029b383056d46f78d364054": {
@@ -22194,15 +22332,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "408a70a1bdf297dfd05bc2725fd1623d5b45df6be73d67e0ef185de9b80ef873",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T19:30:00Z",
 "route": "drop",
 "source": "The Verge",
 "source_type": "rss",
 "sources": [
 "The Verge"
-],
-"title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
-"url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale"
+]
 },
 "40a1ab92a68b49f0c413ba3207d03f4a070fb39e73d7c7578bbd5231d06bcbc2": {
 "category": "world",
@@ -22645,6 +22780,22 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"41fb24c811e7e9c460ce39148918814564cc7e9dd01323e7d0965de9ba12d2d1": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "41fb24c811e7e9c460ce39148918814564cc7e9dd01323e7d0965de9ba12d2d1",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T12:05:14Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+"url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
 },
 "4200d9e17c6fa2388675f9bcc4d8f30169d48bc8d2ea89e0cee5e143b83350bf": {
 "category": "world",
@@ -23354,10 +23505,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "43f7b60f7603b3795bce40ea17d7cd0047843fa335a3af7c4cadf87b7f939ad4",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T21:29:44Z",
-"reasons": [
-"source weight +3"
-],
 "route": "digest",
 "score": 3,
 "source": "Hacker News",
@@ -23368,8 +23515,6 @@
 "tags": [
 "hn"
 ],
-"title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-"url": "https://olo-desktop.com/",
 "weight": 3
 },
 "43f9c803b496969386ebd7323fe5d274226500f286c3f6c193cabdab241465a4": {
@@ -23510,10 +23655,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "44537054465217cc147bff6fb84359bc41e90e894ebf2bb1ea98c2ebf5c828c3",
 "last_seen": "2026-12-11",
-"published": "2026-12-10T00:28:17Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -23521,8 +23662,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
-"url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o",
 "weight": 1
 },
 "4458141d5f3f82e985774e1f2ee6e34cbd94be81ba8ad4ecf09ba1395c0d42a1": {
@@ -24019,10 +24158,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "45d54ec83c15b8ff1c4b5fdd6b69b84deef45aa309e0fd2602332216c86bffe0",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T21:02:37Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -24030,8 +24165,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-"url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
 "weight": 1
 },
 "45d5de58d8db2021cde3b4017f1de6c9f435ef240266eb422599709a0402aceb": {
@@ -24229,10 +24362,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "46716b448145b263d47fd9d60cb522f27ab3393b28a8fa1c5101ef681a4e8a99",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T05:57:38Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -24240,8 +24369,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Israeli who lost parents on October 7 holds government accountable",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss",
 "weight": 1
 },
 "4676aa1107d79c6ecb3077d8fffb7c43164f2eb67d8dd71ac050c5b1947645f4": {
@@ -24272,10 +24399,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "4683375959a4b891af1a63a0072556f26db80f7bf32f394eecd5a6398c9fe5fb",
 "last_seen": "2026-12-13",
-"published": "2026-12-10T05:12:35Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "allAfrica Rwanda",
@@ -24283,8 +24406,6 @@
 "sources": [
 "allAfrica Rwanda"
 ],
-"title": "Rwandan Author's Genocide Memoir to Feature On Times Square Billboard",
-"url": "https://allafrica.com/stories/202612100090.html",
 "weight": 1
 },
 "4683b51d682932c58775c4b4cf86b2b0a225cb39842cd2e53f965ef3dcf00ff1": {
@@ -24380,11 +24501,6 @@
 "remote code execution"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-10T07:27:01Z",
-"reasons": [
-"RCE",
-"matches Apache HTTP Server (Tier 2)"
-],
 "route": "digest",
 "score": 5,
 "source": "The Hacker News",
@@ -24392,8 +24508,6 @@
 "sources": [
 "The Hacker News"
 ],
-"title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-"url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
 "vendor_matches": [
 {
 "points": 2,
@@ -27001,10 +27115,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "4e75e6e2874cb29b606376c4f40e2a1f18f42446c1748209e0c4b8cd53225890",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:18:23Z",
-"reasons": [
-"matches Microsoft Windows (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Ars Technica",
@@ -27012,8 +27122,6 @@
 "sources": [
 "Ars Technica"
 ],
-"title": "Microsoft finally addresses years of complaints about Windows Search",
-"url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
 "vendor_matches": [
 {
 "points": 2,
@@ -27486,10 +27594,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "5032b06278f5c4a74d46ecd5d7f404e0f1eed3342443c99fcc4f96d5f7965b43",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T00:44:31Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -27497,8 +27601,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Serbia’s students pick medical doctor as PM candidate",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/serbias-students-pick-medical-doctor-as-pm-candidate?traffic_source=rss",
 "weight": 1
 },
 "503a17847af6e0f26b04ed22fa127119e631a96e30c7ca324ccf621c91a51484": {
@@ -27557,6 +27659,27 @@
 ],
 "weight": 1
 },
+"5061871c9284f58cc5d5c9b51b3cceb81eeeb413c63cbefc7f0ecc0b5c1d10a9": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "5061871c9284f58cc5d5c9b51b3cceb81eeeb413c63cbefc7f0ecc0b5c1d10a9",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T10:38:08Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Smoke rises from site of Serbia blast as cause remains unclear",
+"url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o",
+"weight": 1
+},
 "5071dfee85fc145161161c106cb67725f0c543c775e63d2e5b4a29cd67302046": {
 "category": "world",
 "coverage_count": 1,
@@ -27612,11 +27735,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "50a343d0e7b178a6418f251f341ae91cf16fc55d2317273f2f1141688817353a",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T02:00:56Z",
-"reasons": [
-"big story: ceasefire",
-"source weight +1"
-],
 "route": "digest",
 "score": 3,
 "source": "Al Jazeera",
@@ -27624,8 +27742,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-"url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
 "weight": 1
 },
 "50b225724d02e9805527736ff9f051a2e399a02aa43252629ca04cdea64b1b34": {
@@ -28910,6 +29026,27 @@
 "topic_hits": [
 "Rwanda"
 ],
+"weight": 1
+},
+"54a73d236803bb7dea4ce72e1d4163f8a0a0dba8c28c5bb8f951f8b88f28ae72": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "54a73d236803bb7dea4ce72e1d4163f8a0a0dba8c28c5bb8f951f8b88f28ae72",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T11:05:33Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "LIVE: Arsenal vs Bournemouth – Premier League",
+"url": "https://www.aljazeera.com/sports/liveblog/2026/12/13/live-arsenal-vs-bournemouth-premier-league?traffic_source=rss",
 "weight": 1
 },
 "54b2c83e86bbc774fb14bc9245ff700adf265a454c0baf40b5674ac60230abfc": {
@@ -30450,10 +30587,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "598ee9398dea2ea7ef221c1b496ebb0d9b9797c846cce47f6194cb2d739b253a",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T05:24:44Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -30461,8 +30594,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Is Lebanon’s political system reaching breaking point?",
-"url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
 "weight": 1
 },
 "5990b7856f8bab131b1581dc99777a76a8918cce0e78433908390d105bf6833d": {
@@ -30718,6 +30849,27 @@
 "sources": [
 "BleepingComputer"
 ]
+},
+"5a85262d1787902c80683da4639ad5d707d57c9fa3e32a40801f98d2b2309e11": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "5a85262d1787902c80683da4639ad5d707d57c9fa3e32a40801f98d2b2309e11",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T03:36:30Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+"url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
+"weight": 1
 },
 "5a8e65cf2fac506b6d0064051d97e9ee1391747fa76fa53a8e233f9fc0dd79e1": {
 "category": "world",
@@ -31182,6 +31334,27 @@
 }
 ]
 },
+"5bf7339d8baab52d2f29bd86d30ca3188451ef427e879904a20c93b01f310ce5": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "5bf7339d8baab52d2f29bd86d30ca3188451ef427e879904a20c93b01f310ce5",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T12:25:07Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
+"url": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss",
+"weight": 1
+},
 "5c0c7bc273542021b4aa2b7594c9aee852df81af337b08b111af49aafc78e621": {
 "category": "world",
 "coverage_count": 1,
@@ -31331,11 +31504,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"unauthenticated",
-"matches Fortinet FortiOS (Tier 1)"
-],
 "route": "digest",
 "score": 6,
 "source": "Fortinet PSIRT",
@@ -31343,8 +31511,6 @@
 "sources": [
 "Fortinet PSIRT"
 ],
-"title": "Denial of service in the SSLVPN",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-288",
 "vendor_matches": [
 {
 "points": 3,
@@ -31956,10 +32122,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "5e30231b6c9ae99c1d82336b261f40bb13ec5333ea71e67f2556573572f9a0fc",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T05:06:15Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -31967,8 +32129,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
-"url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
 "weight": 1
 },
 "5e303004cfa6503bd06de7b5b99c84acfdde3e13355d196d99380489537b462e": {
@@ -33075,10 +33235,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "6253d23a6a9649cf1cdbed4862aa37e299d497b8cec0e9728064a154a44d193f",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T07:06:52Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -33086,8 +33242,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "At least 12 dead as powerful storm hits Paraguay’s capital",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
 "weight": 1
 },
 "6254e54fb27e9768339f3d7fc45731e83537fd5fe6249dd524ae735fda7a993f": {
@@ -33593,6 +33747,27 @@
 ],
 "weight": 1
 },
+"642c865687b63f7c5e15d7e7faaa257119c4738f80c1d68f63ba104c0831e149": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "642c865687b63f7c5e15d7e7faaa257119c4738f80c1d68f63ba104c0831e149",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T13:10:21Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final",
+"url": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss",
+"weight": 1
+},
 "6431840e6b44d6139092c4c9fa0201229dce6a0afc5863cd0e30ebf919b9532d": {
 "category": "security",
 "coverage_count": 1,
@@ -33921,6 +34096,27 @@
 ],
 "weight": 1
 },
+"650e079172d76eb18de32973603d802248f6c4d0dc9e34ebf8e74b2ddef97de4": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "650e079172d76eb18de32973603d802248f6c4d0dc9e34ebf8e74b2ddef97de4",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T12:25:50Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Serbia mourns as factory explosions death toll rises to 13",
+"url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+"weight": 1
+},
 "6515eba6a2b1fcb6475d3cd36614fa9a5492154fa26ccad1842ca448c77969fa": {
 "category": "world",
 "coverage_count": 1,
@@ -33990,12 +34186,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"CVSS 7.5",
-"unauthenticated",
-"matches Fortinet FortiOS (Tier 1)"
-],
 "route": "alert",
 "score": 8,
 "source": "Fortinet PSIRT",
@@ -34003,8 +34193,6 @@
 "sources": [
 "Fortinet PSIRT"
 ],
-"title": "Missing release of memory after effective lifetime in iked",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-291",
 "vendor_matches": [
 {
 "points": 3,
@@ -34391,6 +34579,27 @@
 ],
 "weight": 1
 },
+"66cbf4bf8361952b7a04573176b313b2a27ce7ce14abbad75d4546ad718b4428": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "66cbf4bf8361952b7a04573176b313b2a27ce7ce14abbad75d4546ad718b4428",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T00:33:20Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+"url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o",
+"weight": 1
+},
 "66d36bbde15f95263ac15cb10bf617910579fe6b7b3781d807bc2e59a2999018": {
 "category": "world",
 "coverage_count": 1,
@@ -34597,20 +34806,13 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"CVSS 7.3",
-"unauthenticated"
-],
 "route": "digest",
 "score": 5,
 "source": "Fortinet PSIRT",
 "source_type": "rss",
 "sources": [
 "Fortinet PSIRT"
-],
-"title": "Unauthenticated resource exhaustion in GUI",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-282"
+]
 },
 "6756b306d0a216c1f77280590c402e09bd7c03ff149c02f2b8fd073a617f0d6c": {
 "category": "security",
@@ -34998,15 +35200,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "68944da69d76f7620e89157c794be64fe829a7cc4ae017500b7168c7aa8d995c",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T20:00:00Z",
 "route": "drop",
 "source": "The Verge",
 "source_type": "rss",
 "sources": [
 "The Verge"
-],
-"title": "Here are the shipping deadlines to send your holiday gifts on time",
-"url": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex"
+]
 },
 "68a3391849c0bc55c241276ebb2bb8395a437d127cc96e453ba3eefb27c3ea34": {
 "category": "world",
@@ -35243,10 +35442,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "695768d33b18af23d0907c06d85abb5d6b840ab78f78101ceea19cd78737a0ae",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T20:11:08Z",
-"reasons": [
-"matches Microsoft Windows (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "BleepingComputer",
@@ -35254,8 +35449,6 @@
 "sources": [
 "BleepingComputer"
 ],
-"title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-"url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
 "vendor_matches": [
 {
 "points": 2,
@@ -35299,10 +35492,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "69a133e0f1ffe2e8f30dbb3a52aaaa4adbbc074839f3f4b33b04d387b1b4164e",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T06:20:05Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -35310,8 +35499,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Tyson Fury wins coin toss during face-off with Anthony Joshua",
-"url": "https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss",
 "weight": 1
 },
 "69a382d805f6dbaabf18d6b89ee54ef74a2ee5492206b1789f2d2b9e65d2bcc9": {
@@ -35520,6 +35707,27 @@
 "vendor": "Apple"
 }
 ]
+},
+"6aaed1933aab267f7153cac1ceab326110111f4d07b0cf7595430ccfc1c7a1c4": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "6aaed1933aab267f7153cac1ceab326110111f4d07b0cf7595430ccfc1c7a1c4",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T12:37:55Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "How war is reshaping business, trade and the economy in Sudan",
+"url": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
+"weight": 1
 },
 "6ab048d8dca460ff88092d992261e2994f7ae3245c36c8fc724fd2eda1acbb4f": {
 "category": "vulnerabilities",
@@ -36784,6 +36992,27 @@
 "SecurityWeek"
 ]
 },
+"6e9bb5a50d0e0eeafc04492cbdfcd9db9ced91db1d40940a3caea4e7a36a4441": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "6e9bb5a50d0e0eeafc04492cbdfcd9db9ced91db1d40940a3caea4e7a36a4441",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T02:25:54Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Escaped tiger recaptured alive in India after a week on loose",
+"url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
+"weight": 1
+},
 "6ea2768ba559cfe764b44f0771203e0465ccd5dc80440f866843ce42a0ebc647": {
 "category": "world",
 "coverage_count": 1,
@@ -36905,20 +37134,13 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"CVSS 9.1",
-"unauthenticated"
-],
 "route": "alert",
 "score": 7,
 "source": "Fortinet PSIRT",
 "source_type": "rss",
 "sources": [
 "Fortinet PSIRT"
-],
-"title": "Weak password recovery mechanism for forgotten password",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-296"
+]
 },
 "6f14820c13c2c71235f69d478a01cf5a7a38b30f6b7704d3f5040270f5823bd5": {
 "category": "security",
@@ -37023,6 +37245,27 @@
 "sources": [
 "BBC World"
 ],
+"weight": 1
+},
+"6f64290b4d9ffe44d9ce24a0510be232b737975ffd0421cfc060cccd251845ea": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "6f64290b4d9ffe44d9ce24a0510be232b737975ffd0421cfc060cccd251845ea",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T09:33:25Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
+"url": "https://www.aljazeera.com/sports/2026/12/13/australias-carey-and-cummins-dig-in-to-draw-tough-first-new-zealand-test?traffic_source=rss",
 "weight": 1
 },
 "6f765fcf802166eb063f8a2b99a585df46cf96ab5d10f4d55e8f7b79fa19b945": {
@@ -37396,6 +37639,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"70b91a1fa9304b3bb35c3be8c1b119c56ff92c299e33c09f2c9fd225b2364153": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "70b91a1fa9304b3bb35c3be8c1b119c56ff92c299e33c09f2c9fd225b2364153",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T10:33:18Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
+"url": "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints?traffic_source=rss",
 "weight": 1
 },
 "70c3916f9ab50a69c9ec9fea9c1213aa783e164329f8321ec87ce966223c92ba": {
@@ -38193,6 +38457,27 @@
 "vendor": "Microsoft"
 }
 ]
+},
+"73d45e3a79a67e5f0faef8c8e3e1ef7735cf4b67850e84c5fad09e2707dff569": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "73d45e3a79a67e5f0faef8c8e3e1ef7735cf4b67850e84c5fad09e2707dff569",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T00:27:57Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+"url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o",
+"weight": 1
 },
 "73de7dc135cc54f22944ff24b79a8c54caf3cec950b4d78b813d0c47570da6ad": {
 "category": "world",
@@ -39716,15 +40001,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "78898b41e32747df8cb11df96cf11d5e101d26416fa86731a182ed8510e00b35",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T05:00:00Z",
 "route": "drop",
 "source": "The Verge",
 "source_type": "rss",
 "sources": [
 "The Verge"
-],
-"title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
-"url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered"
+]
 },
 "78e8aa2fa114bd29a29ebf0336c92a36cf4b1d268dfe5b3233f54b496d3b8fee": {
 "category": "world",
@@ -40478,10 +40760,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "7b51a51bb211468a20c67d1c83f7b165fc6709895ad32a4341e1d99c735f1d9b",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T04:08:43Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -40489,8 +40767,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Colombia’s president says drone missed him but killed a woman",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
 "weight": 1
 },
 "7b556bf9798f76326570d4735dbf155a658978744d9b2f6bd688d5de40879cb1": {
@@ -40771,12 +41047,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"CVSS 8.3",
-"unauthenticated",
-"matches Fortinet FortiManager (Tier 1)"
-],
 "route": "alert",
 "score": 8,
 "source": "Fortinet PSIRT",
@@ -40784,8 +41054,6 @@
 "sources": [
 "Fortinet PSIRT"
 ],
-"title": "Improper authentication in OFTP",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-294",
 "vendor_matches": [
 {
 "points": 3,
@@ -41511,15 +41779,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "7e8bdd38b1f34a868f66bc1c913bb246d47cec3cd62e74513493130d0e939530",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T20:25:04Z",
 "route": "drop",
 "source": "Ars Technica",
 "source_type": "rss",
 "sources": [
 "Ars Technica"
-],
-"title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
-"url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/"
+]
 },
 "7e8f18c0247e30b8ebdc8557697ce824617f997a7ecf63f8eaa9b822f6e06237": {
 "category": "world",
@@ -43559,16 +43824,33 @@
 ],
 "weight": 1
 },
+"84d5d3c23ef77c5251009bc6253d136a007b0f9f93f1c8eb69f75e482ed96155": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "84d5d3c23ef77c5251009bc6253d136a007b0f9f93f1c8eb69f75e482ed96155",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T09:14:02Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Teen female driver targeting Formula 1 history",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/teen-female-driver-targeting-formula-1-history?traffic_source=rss",
+"weight": 1
+},
 "84e446d0b54d3946dbc072a84e8a0e96d2676e3c9dddf6c4f235c4329047eb5a": {
 "category": "world",
 "coverage_count": 1,
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "84e446d0b54d3946dbc072a84e8a0e96d2676e3c9dddf6c4f235c4329047eb5a",
 "last_seen": "2026-12-11",
-"published": "2026-12-10T07:27:46Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -43576,8 +43858,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-"url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go",
 "weight": 1
 },
 "84e5e71b7a482e9130d8f38fe4c19af1cb23fc3fd94041878430d9f6a9816dcb": {
@@ -45177,6 +45457,27 @@
 "The Verge"
 ]
 },
+"89fa15561fe7e2febb8216edf2b890da5c184244a189524f92a7a5c2dbd8a8dd": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "89fa15561fe7e2febb8216edf2b890da5c184244a189524f92a7a5c2dbd8a8dd",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T06:34:05Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "What we know about the deadly Serbia factory blast",
+"url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
+"weight": 1
+},
 "89fd569ff89d53eb780ec5cce2d1665a827c9c159ad615a0952115fd97a81984": {
 "category": "world",
 "coverage_count": 1,
@@ -46030,10 +46331,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "8c48b770a728d7bc0c1447056a9b5f98c13ded9a8801d3cf83829d13a9a615be",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T23:09:13Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -46041,8 +46338,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Has Australia's under-16s social media ban worked, one year on?",
-"url": "https://www.bbc.co.uk/news/videos/c6x201w832edo",
 "weight": 1
 },
 "8c4e0b728db0e6c5a50fe54d71535263d66b0fe6f38ca93051059c65ca47a0ee": {
@@ -47097,11 +47392,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "8f396b1223087ec06e62b6697295de36cd1e345deeb282acbcec53353b2f8fa8",
 "last_seen": "2026-12-13",
-"published": "2026-12-10T05:12:36Z",
-"reasons": [
-"topic: Rwanda",
-"source weight +1"
-],
 "route": "digest",
 "score": 3,
 "source": "allAfrica Rwanda",
@@ -47109,11 +47399,9 @@
 "sources": [
 "allAfrica Rwanda"
 ],
-"title": "16 Days of Activism - When Silence Protects the Abuser, Children Pay the Price",
 "topic_hits": [
 "Rwanda"
 ],
-"url": "https://allafrica.com/stories/202612100093.html",
 "weight": 1
 },
 "8f42b337c9c6a0be9a28b1df024ea20684a2d526d33eb6b8bcc1aa65e6015fc9": {
@@ -47457,10 +47745,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "9005f0d10458bf7c62202e42883fa733547f23262f52b495d30cb9d8c1b90212",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T06:28:00Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -47468,8 +47752,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Bangladesh’s BNP is fighting the old regime with a self-inflicted handicap",
-"url": "https://www.aljazeera.com/opinions/2026/12/10/bangladeshs-bnp-is-fighting-the-old-regime-with-a-self-inflicted-handicap?traffic_source=rss",
 "weight": 1
 },
 "9024091d522db2f0ee2b9dce3ba3192cea8a00b88b17baccaaafaef3e19f57f1": {
@@ -47759,15 +48041,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "90b51cf6c816cb886d720c38fd4d4eab25e71d5feae7e464cc78adce008f330c",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T19:24:38Z",
 "route": "drop",
 "source": "Ars Technica",
 "source_type": "rss",
 "sources": [
 "Ars Technica"
-],
-"title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-"url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
+]
 },
 "90bff83bac6fee01ac0eda8434afce5179a727dcbb064224238b4b0388a58eac": {
 "category": "world",
@@ -47898,10 +48177,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "90ec035cd9e2898973da2b03379738d191513026ee98c2ab35a39540e22a6e00",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T19:51:56Z",
-"reasons": [
-"matches Microsoft Windows (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "The Record",
@@ -47909,8 +48184,6 @@
 "sources": [
 "The Record"
 ],
-"title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
-"url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
 "vendor_matches": [
 {
 "points": 2,
@@ -48035,10 +48308,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "9159242fec418aa64eed071f35a8483d7f3f8b00bb8d9cfcb39e179bd6a4e03b",
 "last_seen": "2026-12-13",
-"published": "2026-12-10T04:47:11Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "allAfrica Rwanda",
@@ -48046,8 +48315,6 @@
 "sources": [
 "allAfrica Rwanda"
 ],
-"title": "Born With HIV - Byukusenge's Journey From Fear to Hope and Advocacy",
-"url": "https://allafrica.com/stories/202612100033.html",
 "weight": 1
 },
 "915bcdf63deeeb43a5c183142e9d61db27f825a530eefc563434a2afece7d20b": {
@@ -48691,10 +48958,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "93018e1bdaf60ada9b70324747266bbd51a7cdf41699e6922724e31c84091a04",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T18:43:50Z",
-"reasons": [
-"source weight +3"
-],
 "route": "digest",
 "score": 3,
 "source": "Hacker News",
@@ -48705,8 +48968,6 @@
 "tags": [
 "hn"
 ],
-"title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-"url": "https://twitter.com/i/trending/2130681329087906197",
 "weight": 3
 },
 "9303a0eb50a879fdecd74871459a6a6b105124b57fb026eb14fef7ce8c8153ff": {
@@ -50403,6 +50664,30 @@
 "infostealer"
 ]
 },
+"98b969d2911bc5af61c13e822e835dcb7af1d600b9172c939cd5180f73a4b75a": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "98b969d2911bc5af61c13e822e835dcb7af1d600b9172c939cd5180f73a4b75a",
+"last_seen": "2026-12-13",
+"published": "2026-12-12T17:42:47Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+"url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+"weight": 3
+},
 "98bcedb6c2f6d375a8ed20842807617353f07c2d91af871816100c9853a37b12": {
 "category": "tech",
 "coverage_count": 1,
@@ -50711,10 +50996,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "9971a093baddd50eb9f3059b0f9d0a7ed0ed46323eb55820fc0d44618a682239",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T00:06:18Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -50722,8 +51003,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Who are the foreign military contractors operating in eastern DRC?",
-"url": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
 "weight": 1
 },
 "9971e1c22aea33e81587143858c88a2747e0471fea048ecc6cade3898142b17c": {
@@ -50971,6 +51250,27 @@
 "vendor": "Fortinet"
 }
 ]
+},
+"9a5a559975e93bd6b3b7e1901c79590a0b98653a67adf68a4eadc51a1882d7fa": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "9a5a559975e93bd6b3b7e1901c79590a0b98653a67adf68a4eadc51a1882d7fa",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T10:15:02Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Escaped tiger captured after eight-day hunt in India",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss",
+"weight": 1
 },
 "9a692a15f03631987e37d8d9a43726634c7f21029e142668ce0e1e2b5d442cfb": {
 "category": "world",
@@ -51323,6 +51623,27 @@
 "sources": [
 "BBC World"
 ],
+"weight": 1
+},
+"9c04e6bae4a6a6f829ab3b63e5257ea08776cc7256e022e2cb4fd26c480dcaf3": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "9c04e6bae4a6a6f829ab3b63e5257ea08776cc7256e022e2cb4fd26c480dcaf3",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T08:05:08Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "2026: The year in pictures",
+"url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
 "weight": 1
 },
 "9c20475925ee3f7ce103b183c17c78d32251cbb6fc5717c6d7e7cf18f48ec178": {
@@ -52038,10 +52359,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "9df9507134db36400179b2eea12a09303e2dda8dc0b1f421432fbb99bb3b8d10",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T22:20:00Z",
-"reasons": [
-"matches Google Chromium (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Palo Alto Networks",
@@ -52049,8 +52366,6 @@
 "sources": [
 "Palo Alto Networks"
 ],
-"title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-"url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
 "vendor_matches": [
 {
 "points": 2,
@@ -54358,11 +54673,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2020-9402",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T00:00:00Z",
-"reasons": [
-"new VulnCheck KEV",
-"matches Oracle (Tier 2)"
-],
 "route": "alert",
 "score": 7,
 "source": "VulnCheck KEV",
@@ -54373,8 +54683,6 @@
 "tags": [
 "vulncheck_kev"
 ],
-"title": "CVE-2020-9402: djangoproject django Improper Neutralization of Special Elements used in an SQL Command",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2020-9402",
 "vendor_matches": [
 {
 "points": 2,
@@ -55650,10 +55958,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2023-37967",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T00:00:00Z",
-"reasons": [
-"new VulnCheck KEV"
-],
 "route": "digest",
 "score": 5,
 "source": "VulnCheck KEV",
@@ -55663,9 +55967,7 @@
 ],
 "tags": [
 "vulncheck_kev"
-],
-"title": "CVE-2023-37967: designinvento directorypress Missing Authorization",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2023-37967"
+]
 },
 "CVE-2023-40829": {
 "category": "vulnerabilities",
@@ -58948,11 +59250,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T23:17:04Z",
-"reasons": [
-"unauthenticated",
-"capped: not on watchlist"
-],
 "route": "drop",
 "score": 2,
 "source": "NVD",
@@ -58960,9 +59257,7 @@
 "sources": [
 "NVD",
 "Palo Alto Networks"
-],
-"title": "CVE-2026-0332: When configured using SAML, a session fixation vulnerability in Idira PAM Self-Hosted Password Vault Web Access (PVWA) enables an…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0332"
+]
 },
 "CVE-2026-0333": {
 "category": "vulnerabilities",
@@ -58974,10 +59269,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-0333",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T23:17:05Z",
-"reasons": [
-"matches Microsoft Windows (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "NVD",
@@ -58986,8 +59277,6 @@
 "NVD",
 "Palo Alto Networks"
 ],
-"title": "CVE-2026-0333: An integrity check bypass vulnerability in the Idira Secrets Manager Credential Provider and Central Credential Provider installer on…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0333",
 "vendor_matches": [
 {
 "points": 2,
@@ -59007,16 +59296,13 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-0334",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T23:17:05Z",
 "route": "drop",
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
 "NVD",
 "Palo Alto Networks"
-],
-"title": "CVE-2026-0334: An improper authorization vulnerability in the Idira PAM Self-Hosted Digital Vault enables an authenticated Vault user with low privileges…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0334"
+]
 },
 "CVE-2026-0335": {
 "category": "vulnerabilities",
@@ -59028,16 +59314,13 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-0335",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T23:17:05Z",
 "route": "drop",
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
 "NVD",
 "Palo Alto Networks"
-],
-"title": "CVE-2026-0335: An improper authorization vulnerability in the Idira PAM Self-Hosted Digital Vault enables an authenticated user with low privileges to…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0335"
+]
 },
 "CVE-2026-0336": {
 "category": "vulnerabilities",
@@ -59049,16 +59332,13 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-0336",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T23:17:05Z",
 "route": "drop",
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
 "NVD",
 "Palo Alto Networks"
-],
-"title": "CVE-2026-0336: A sensitive information disclosure vulnerability in the deployment automation for Idira PAM Self-Hosted Digital Vault enables a user with…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0336"
+]
 },
 "CVE-2026-0337": {
 "category": "vulnerabilities",
@@ -59070,16 +59350,13 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-0337",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T23:17:05Z",
 "route": "drop",
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
 "NVD",
 "Palo Alto Networks"
-],
-"title": "CVE-2026-0337: A sensitive information disclosure vulnerability in the deployment automation for Idira PAM Self-Hosted Privileged Session Manager (PSM)…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0337"
+]
 },
 "CVE-2026-0338": {
 "category": "vulnerabilities",
@@ -59091,16 +59368,13 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-0338",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T23:17:05Z",
 "route": "drop",
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
 "NVD",
 "Palo Alto Networks"
-],
-"title": "CVE-2026-0338: A sensitive information disclosure vulnerability in the deployment automation for Idira PAM Self-Hosted Password Vault Web Access (PVWA)…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0338"
+]
 },
 "CVE-2026-0339": {
 "category": "vulnerabilities",
@@ -59112,16 +59386,13 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-0339",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T23:17:06Z",
 "route": "drop",
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
 "NVD",
 "Palo Alto Networks"
-],
-"title": "CVE-2026-0339: An improper authorization vulnerability in the Idira PAM Self-Hosted Digital Vault enables an authenticated user with low privileges to…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0339"
+]
 },
 "CVE-2026-0340": {
 "category": "vulnerabilities",
@@ -59136,11 +59407,6 @@
 "remote code execution"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T23:17:06Z",
-"reasons": [
-"remote code execution",
-"capped: not on watchlist"
-],
 "route": "drop",
 "score": 2,
 "source": "NVD",
@@ -59148,9 +59414,7 @@
 "sources": [
 "NVD",
 "Palo Alto Networks"
-],
-"title": "CVE-2026-0340: A deserialization of untrusted data vulnerability in the Idira PAM Self-Hosted Digital Vault enables an authenticated user with low…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0340"
+]
 },
 "CVE-2026-0341": {
 "category": "vulnerabilities",
@@ -59162,16 +59426,13 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-0341",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T23:17:06Z",
 "route": "drop",
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
 "NVD",
 "Palo Alto Networks"
-],
-"title": "CVE-2026-0341: An improper check for unusual or exceptional conditions vulnerability in the Idira Secrets Manager Credential Provider and Central…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0341"
+]
 },
 "CVE-2026-0342": {
 "alerted": true,
@@ -59193,14 +59454,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T00:00:00Z",
-"reasons": [
-"new CISA KEV",
-"CVSS 8.3",
-"unauthenticated",
-"matches Palo Alto Networks PAN-OS (Tier 1)",
-"6 sources"
-],
 "route": "alert",
 "score": 10,
 "silent_update": true,
@@ -59218,8 +59471,6 @@
 "cisa_kev",
 "vulncheck_kev"
 ],
-"title": "CVE-2026-0342: palo_alto_networks PAN-OS Improper Verification of Cryptographic Signature",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
 "vendor_matches": [
 {
 "points": 3,
@@ -59243,11 +59494,6 @@
 "remote code execution"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T23:17:07Z",
-"reasons": [
-"RCE",
-"matches Palo Alto Networks PAN-OS (Tier 1)"
-],
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -59256,8 +59502,6 @@
 "NVD",
 "Palo Alto Networks"
 ],
-"title": "CVE-2026-0343: A remote code execution (RCE) vulnerability in the Palo Alto Networks PAN-OS® software enables an authenticated administrator with network…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0343",
 "vendor_matches": [
 {
 "points": 3,
@@ -60186,11 +60430,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-101119",
 "last_seen": "2026-12-11",
-"published": "2026-12-10T05:19:21Z",
-"reasons": [
-"CVSS 7.5",
-"matches PaperCut (Tier 3)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -60198,8 +60437,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-101119: A code execution vulnerability exists in PaperCut NG/MF",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-101119",
 "vendor_matches": [
 {
 "points": 2,
@@ -61184,11 +61421,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-10",
-"published": "2026-12-09T23:17:08Z",
-"reasons": [
-"unauthenticated",
-"matches GitLab (Tier 3)"
-],
 "route": "digest",
 "score": 5,
 "source": "NVD",
@@ -61196,8 +61428,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-103689: GitLab has remediated an issue in GitLab EE affecting all versions from 10.7.0 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103689",
 "vendor_matches": [
 {
 "points": 2,
@@ -61446,11 +61676,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-10",
-"published": "2026-12-09T23:17:08Z",
-"reasons": [
-"unauthenticated",
-"matches GitLab (Tier 3)"
-],
 "route": "digest",
 "score": 5,
 "source": "NVD",
@@ -61458,8 +61683,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-104903: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 10.7 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104903",
 "vendor_matches": [
 {
 "points": 2,
@@ -66500,11 +66723,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-109113",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:42Z",
-"reasons": [
-"CVSS 8.5",
-"matches GitLab (Tier 3)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -66512,8 +66730,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-109113: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109113",
 "vendor_matches": [
 {
 "points": 2,
@@ -68729,11 +68945,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-11",
-"published": "2026-12-10T05:19:21Z",
-"reasons": [
-"unauthenticated",
-"matches Google (Tier 2)"
-],
 "route": "digest",
 "score": 5,
 "source": "NVD",
@@ -68741,8 +68952,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-110708: The Widgets for Google Reviews plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'review text body' parameter in…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110708",
 "vendor_matches": [
 {
 "points": 2,
@@ -68860,11 +69069,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-11",
-"published": "2026-12-09T23:17:09Z",
-"reasons": [
-"unauthenticated",
-"matches GitLab (Tier 3)"
-],
 "route": "digest",
 "score": 5,
 "source": "NVD",
@@ -68872,8 +69076,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-110942: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 15.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110942",
 "vendor_matches": [
 {
 "points": 2,
@@ -116350,12 +116552,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T00:00:00Z",
-"reasons": [
-"new VulnCheck KEV",
-"unauthenticated",
-"capped: not on watchlist"
-],
 "route": "digest",
 "score": 6,
 "source": "VulnCheck KEV",
@@ -116366,9 +116562,7 @@
 ],
 "tags": [
 "vulncheck_kev"
-],
-"title": "CVE-2026-125866: Ultimate Member ultimate_member Improper Neutralization of Input During Web Page Generation",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125866"
+]
 },
 "CVE-2026-125878": {
 "category": "vulnerabilities",
@@ -118930,6 +119124,36 @@
 }
 ]
 },
+"CVE-2026-126380": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-126380"
+],
+"cvss": 9.4,
+"epss": 0.0055,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "CVE-2026-126380",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.4",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-126380: vvveb vvveb Unrestricted Upload of File with Dangerous Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126380"
+},
 "CVE-2026-126385": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -118985,12 +119209,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-126486",
 "last_seen": "2026-12-13",
-"published": "2026-12-10T00:00:00Z",
-"reasons": [
-"new VulnCheck KEV",
-"CVSS 7.6",
-"capped: not on watchlist"
-],
 "route": "digest",
 "score": 6,
 "source": "VulnCheck KEV",
@@ -119000,9 +119218,7 @@
 ],
 "tags": [
 "vulncheck_kev"
-],
-"title": "CVE-2026-126486: open-emr openemr Missing Authorization",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126486"
+]
 },
 "CVE-2026-126507": {
 "alerted": true,
@@ -122379,16 +122595,13 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-126959",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T22:17:44Z",
 "route": "drop",
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
 "NVD",
 "Zero Day Initiative"
-],
-"title": "CVE-2026-126959: Allegra importFile External XML Entity Processing Information Disclosure Vulnerability",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126959"
+]
 },
 "CVE-2026-126961": {
 "alerted": true,
@@ -126547,11 +126760,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-128114",
 "last_seen": "2026-12-11",
-"published": "2026-12-10T08:18:46Z",
-"reasons": [
-"CVSS 7.2",
-"matches Google (Tier 2)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -126559,8 +126767,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-128114: The Media Cloud for Bunny CDN, Amazon S3, Cloudflare R2, Google Cloud Storage, DigitalOcean and more plugin for WordPress is vulnerable to…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128114",
 "vendor_matches": [
 {
 "points": 2,
@@ -150614,12 +150820,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-136117",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T00:00:00Z",
-"reasons": [
-"new VulnCheck KEV",
-"CVSS 7.1",
-"capped: not on watchlist"
-],
 "route": "digest",
 "score": 6,
 "source": "VulnCheck KEV",
@@ -150630,9 +150830,7 @@
 ],
 "tags": [
 "vulncheck_kev"
-],
-"title": "CVE-2026-136117: solidpluginsllc solid_affiliate Improper Neutralization of Input During Web Page Generation",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136117"
+]
 },
 "CVE-2026-136165": {
 "alerted": true,
@@ -152577,11 +152775,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-137052",
 "last_seen": "2026-12-11",
-"published": "2026-12-10T04:17:18Z",
-"reasons": [
-"CVSS 7.2",
-"matches Google (Tier 2)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -152589,8 +152782,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-137052: The Xagio SEO & AEO – AI SEO for Google Rankings & AI Visibility plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137052",
 "vendor_matches": [
 {
 "points": 2,
@@ -152610,11 +152801,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-137111",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T23:17:10Z",
-"reasons": [
-"CVSS 7.6",
-"matches GitLab (Tier 3)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -152622,8 +152808,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-137111: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.4 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137111",
 "vendor_matches": [
 {
 "points": 2,
@@ -153342,11 +153526,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-137278",
 "last_seen": "2026-12-11",
-"published": "2026-12-10T07:18:03Z",
-"reasons": [
-"CVSS 8.8",
-"matches WordPress Core (Tier 2)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -153354,8 +153533,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-137278: The Ultimate Classified Listings – Classifieds, Directory & Marketplace plugin for WordPress is vulnerable to Privilege Escalation in all…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137278",
 "vendor_matches": [
 {
 "points": 2,
@@ -154702,10 +154879,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-138018",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Zero Day Initiative",
@@ -154713,8 +154886,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1224: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1224/",
 "vendor_matches": [
 {
 "points": 2,
@@ -154734,10 +154905,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-138020",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Zero Day Initiative",
@@ -154745,8 +154912,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1225: Adobe Acrobat Reader DC Font Parsing Use-After-Free Information Disclosure Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1225/",
 "vendor_matches": [
 {
 "points": 2,
@@ -154769,11 +154934,6 @@
 "remote code execution"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"remote code execution",
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "digest",
 "score": 5,
 "source": "Zero Day Initiative",
@@ -154781,8 +154941,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1226: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1226/",
 "vendor_matches": [
 {
 "points": 2,
@@ -159505,11 +159663,6 @@
 "remote code execution"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"remote code execution",
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "digest",
 "score": 5,
 "source": "Zero Day Initiative",
@@ -159517,8 +159670,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1227: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1227/",
 "vendor_matches": [
 {
 "points": 2,
@@ -159600,10 +159751,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-140137",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Zero Day Initiative",
@@ -159611,8 +159758,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1228: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1228/",
 "vendor_matches": [
 {
 "points": 2,
@@ -159635,11 +159780,6 @@
 "remote code execution"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"remote code execution",
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "digest",
 "score": 5,
 "source": "Zero Day Initiative",
@@ -159647,8 +159787,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1229: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1229/",
 "vendor_matches": [
 {
 "points": 2,
@@ -159668,10 +159806,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-140141",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Zero Day Initiative",
@@ -159679,8 +159813,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1230: Adobe Acrobat Reader DC ACE Color Profile Handling Out-Of-Bounds Read Information Disclosure Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1230/",
 "vendor_matches": [
 {
 "points": 2,
@@ -159703,11 +159835,6 @@
 "remote code execution"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"remote code execution",
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "digest",
 "score": 5,
 "source": "Zero Day Initiative",
@@ -159715,8 +159842,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1231: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1231/",
 "vendor_matches": [
 {
 "points": 2,
@@ -159736,10 +159861,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-140146",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Zero Day Initiative",
@@ -159747,8 +159868,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1232: Adobe Acrobat Reader DC JPEG Image Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1232/",
 "vendor_matches": [
 {
 "points": 2,
@@ -159768,10 +159887,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-140149",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Zero Day Initiative",
@@ -159779,8 +159894,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1233: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1233/",
 "vendor_matches": [
 {
 "points": 2,
@@ -159800,10 +159913,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-140151",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Zero Day Initiative",
@@ -159811,8 +159920,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1234: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1234/",
 "vendor_matches": [
 {
 "points": 2,
@@ -159832,10 +159939,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-140154",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Zero Day Initiative",
@@ -159843,8 +159946,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1235: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1235/",
 "vendor_matches": [
 {
 "points": 2,
@@ -159864,10 +159965,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-140157",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Zero Day Initiative",
@@ -159875,8 +159972,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1236: Adobe Acrobat Reader DC AGM Matrix Out-Of-Bounds Read Information Disclosure Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1236/",
 "vendor_matches": [
 {
 "points": 2,
@@ -159899,11 +159994,6 @@
 "remote code execution"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"remote code execution",
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "digest",
 "score": 5,
 "source": "Zero Day Initiative",
@@ -159911,8 +160001,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1237: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1237/",
 "vendor_matches": [
 {
 "points": 2,
@@ -159932,10 +160020,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-140161",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Zero Day Initiative",
@@ -159943,8 +160027,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1238: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1238/",
 "vendor_matches": [
 {
 "points": 2,
@@ -159964,10 +160046,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-140164",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Zero Day Initiative",
@@ -159975,8 +160053,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1239: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1239/",
 "vendor_matches": [
 {
 "points": 2,
@@ -159999,11 +160075,6 @@
 "remote code execution"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"remote code execution",
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "digest",
 "score": 5,
 "source": "Zero Day Initiative",
@@ -160011,8 +160082,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1240: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1240/",
 "vendor_matches": [
 {
 "points": 2,
@@ -160035,11 +160104,6 @@
 "remote code execution"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"remote code execution",
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "digest",
 "score": 5,
 "source": "Zero Day Initiative",
@@ -160047,8 +160111,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1241: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1241/",
 "vendor_matches": [
 {
 "points": 2,
@@ -160071,11 +160133,6 @@
 "remote code execution"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"remote code execution",
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "digest",
 "score": 5,
 "source": "Zero Day Initiative",
@@ -160083,8 +160140,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1242: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1242/",
 "vendor_matches": [
 {
 "points": 2,
@@ -160104,10 +160159,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-140178",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Zero Day Initiative",
@@ -160115,8 +160166,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1243: Adobe Acrobat Reader DC AGM Out-Of-Bounds Read Information Disclosure Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1243/",
 "vendor_matches": [
 {
 "points": 2,
@@ -160139,11 +160188,6 @@
 "remote code execution"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"remote code execution",
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "digest",
 "score": 5,
 "source": "Zero Day Initiative",
@@ -160151,8 +160195,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1244: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1244/",
 "vendor_matches": [
 {
 "points": 2,
@@ -160172,10 +160214,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-140188",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T06:00:00Z",
-"reasons": [
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Zero Day Initiative",
@@ -160183,8 +160221,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1245: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1245/",
 "vendor_matches": [
 {
 "points": 2,
@@ -160204,10 +160240,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-140192",
 "last_seen": "2026-12-13",
-"published": "2026-12-10T06:00:00Z",
-"reasons": [
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Zero Day Initiative",
@@ -160215,8 +160247,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1246/",
 "vendor_matches": [
 {
 "points": 2,
@@ -160239,11 +160269,6 @@
 "remote code execution"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-10T06:00:00Z",
-"reasons": [
-"remote code execution",
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "digest",
 "score": 5,
 "source": "Zero Day Initiative",
@@ -160251,8 +160276,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1247/",
 "vendor_matches": [
 {
 "points": 2,
@@ -160275,11 +160298,6 @@
 "remote code execution"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-10T06:00:00Z",
-"reasons": [
-"remote code execution",
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "digest",
 "score": 5,
 "source": "Zero Day Initiative",
@@ -160287,8 +160305,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1248/",
 "vendor_matches": [
 {
 "points": 2,
@@ -160311,11 +160327,6 @@
 "remote code execution"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-10T06:00:00Z",
-"reasons": [
-"remote code execution",
-"matches Adobe Acrobat (Tier 2)"
-],
 "route": "digest",
 "score": 5,
 "source": "Zero Day Initiative",
@@ -160323,8 +160334,6 @@
 "sources": [
 "Zero Day Initiative"
 ],
-"title": "ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1249/",
 "vendor_matches": [
 {
 "points": 2,
@@ -160920,11 +160929,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-11",
-"published": "2026-12-09T23:17:12Z",
-"reasons": [
-"unauthenticated",
-"matches GitLab (Tier 3)"
-],
 "route": "digest",
 "score": 5,
 "source": "NVD",
@@ -160932,8 +160936,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-141181: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 16.5 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141181",
 "vendor_matches": [
 {
 "points": 2,
@@ -160986,11 +160988,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-11",
-"published": "2026-12-09T23:17:13Z",
-"reasons": [
-"unauthenticated",
-"matches GitLab (Tier 3)"
-],
 "route": "digest",
 "score": 5,
 "source": "NVD",
@@ -160998,8 +160995,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-141365: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.0 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141365",
 "vendor_matches": [
 {
 "points": 2,
@@ -170426,12 +170421,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:45Z",
-"reasons": [
-"CVSS 9.8",
-"unauthenticated",
-"matches Fortinet FortiWeb (Tier 1)"
-],
 "route": "alert",
 "score": 10,
 "source": "NVD",
@@ -170439,8 +170428,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-142383: An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
 "vendor_matches": [
 {
 "points": 3,
@@ -170493,11 +170480,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-142385",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:46Z",
-"reasons": [
-"CVSS 7.5",
-"matches Fortinet (Tier 1)"
-],
 "route": "digest",
 "score": 5,
 "source": "NVD",
@@ -170505,8 +170487,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-142385: An Excessive Platform Resource Consumption within a Loop vulnerability [CWE-1050] vulnerability in Fortinet FortiMail 8.0.0, FortiMail…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142385",
 "vendor_matches": [
 {
 "points": 3,
@@ -170526,11 +170506,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-142386",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:46Z",
-"reasons": [
-"CVSS 8.3",
-"matches Fortinet FortiSIEM (Tier 1)"
-],
 "route": "digest",
 "score": 5,
 "source": "NVD",
@@ -170538,8 +170513,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-142386: A improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated user to disclose information via crafted…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142386",
 "vendor_matches": [
 {
 "points": 3,
@@ -170562,11 +170535,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:46Z",
-"reasons": [
-"unauthenticated",
-"matches Fortinet FortiSIEM (Tier 1)"
-],
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -170574,8 +170542,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-142387: An improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an unauthenticated attacker to disclose a limited set of…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142387",
 "vendor_matches": [
 {
 "points": 3,
@@ -170595,11 +170561,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-142388",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:46Z",
-"reasons": [
-"CVSS 8.8",
-"matches Fortinet FortiSIEM (Tier 1)"
-],
 "route": "digest",
 "score": 5,
 "source": "NVD",
@@ -170607,8 +170568,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-142388: An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] vulnerability in…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142388",
 "vendor_matches": [
 {
 "points": 3,
@@ -170628,10 +170587,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-142389",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:46Z",
-"reasons": [
-"matches Fortinet FortiSIEM (Tier 1)"
-],
 "route": "digest",
 "score": 3,
 "source": "NVD",
@@ -170639,8 +170594,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-142389: An improper neutralization of script-related html tags in a web page vulnerability in Fortinet FortiSIEM 7.5.0 may allow a privileged…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142389",
 "vendor_matches": [
 {
 "points": 3,
@@ -170660,10 +170613,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-142390",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:47Z",
-"reasons": [
-"matches Fortinet FortiSIEM (Tier 1)"
-],
 "route": "digest",
 "score": 3,
 "source": "NVD",
@@ -170671,8 +170620,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-142390: A improper input validation vulnerability in Fortinet FortiSIEM 7.6.0, FortiSIEM 7.5.0 may allow an authenticated attacker to submit…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142390",
 "vendor_matches": [
 {
 "points": 3,
@@ -170695,11 +170642,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:47Z",
-"reasons": [
-"unauthenticated",
-"matches Fortinet FortiOS (Tier 1)"
-],
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -170707,8 +170649,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-142391: An improperly implemented security check for standard vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4 all…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142391",
 "vendor_matches": [
 {
 "points": 3,
@@ -170731,11 +170671,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:47Z",
-"reasons": [
-"unauthenticated",
-"matches Fortinet FortiOS (Tier 1)"
-],
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -170743,8 +170678,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-142392: An excessive iteration vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2 all…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142392",
 "vendor_matches": [
 {
 "points": 3,
@@ -178531,11 +178464,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:47Z",
-"reasons": [
-"unauthenticated",
-"matches Fortinet FortiOS (Tier 1)"
-],
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -178543,8 +178471,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-144390: A out-of-bounds write vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.8, FortiOS 7.4 all versions, FortiOS 7.2 all…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144390",
 "vendor_matches": [
 {
 "points": 3,
@@ -178595,11 +178521,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-144427",
 "last_seen": "2026-12-10",
-"published": "2026-12-04T21:17:55Z",
-"reasons": [
-"CVSS 7.5",
-"matches Apache ActiveMQ (Tier 2)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -178607,8 +178528,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-144427: Note: CVE-2026-144427 corrects the affected versions in the original advisory for CVE-2026-39304",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144427",
 "vendor_matches": [
 {
 "points": 2,
@@ -178832,11 +178751,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-11",
-"published": "2026-12-09T23:17:14Z",
-"reasons": [
-"unauthenticated",
-"matches GitLab (Tier 3)"
-],
 "route": "digest",
 "score": 5,
 "source": "NVD",
@@ -178844,8 +178758,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-145260: GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.0 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145260",
 "vendor_matches": [
 {
 "points": 2,
@@ -181935,11 +181847,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-146568",
 "last_seen": "2026-12-11",
-"published": "2026-12-10T07:18:04Z",
-"reasons": [
-"CVSS 7.5",
-"matches Linux kernel OpenSSL (Tier 2)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -181947,8 +181854,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-146568: A flaw was found in Envoy when built with OpenSSL",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146568",
 "vendor_matches": [
 {
 "points": 2,
@@ -181998,11 +181903,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-146624",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T20:24:05Z",
-"reasons": [
-"CVSS 8.5",
-"matches AWS (Tier 3)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -182010,8 +181910,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-146624: Improper link resolution before file access in the ssh_keygen PAM module in AWS Research and Engineering Studio (RES) before 2026.09 might…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146624",
 "vendor_matches": [
 {
 "points": 2,
@@ -182404,14 +182302,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T22:17:53Z",
-"reasons": [
-"new CISA KEV",
-"CVSS 9.8",
-"unauthenticated",
-"matches Fortinet FortiManager (Tier 1)",
-"5 sources"
-],
 "route": "alert",
 "score": 10,
 "source": "NVD",
@@ -182426,8 +182316,6 @@
 "tags": [
 "cisa_kev"
 ],
-"title": "CVE-2026-147577: An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
 "vendor_matches": [
 {
 "points": 3,
@@ -182451,12 +182339,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T00:00:00Z",
-"reasons": [
-"new VulnCheck KEV",
-"unauthenticated",
-"capped: not on watchlist"
-],
 "route": "digest",
 "score": 6,
 "source": "VulnCheck KEV",
@@ -182467,9 +182349,7 @@
 ],
 "tags": [
 "vulncheck_kev"
-],
-"title": "CVE-2026-147610: Nuxt nuxt Interpretation Conflict",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147610"
+]
 },
 "CVE-2026-147617": {
 "alerted": true,
@@ -185771,11 +185651,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-148490",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T15:18:55Z",
-"reasons": [
-"CVSS 8.8",
-"matches Jenkins (Tier 3)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -185783,8 +185658,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-148490: Jenkins Git client Plugin 6.7.1 and earlier does not validate the remote URL and the refspec when pushing to a remote repository, allowing…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148490",
 "vendor_matches": [
 {
 "points": 2,
@@ -185979,6 +185852,39 @@
 }
 ]
 },
+"CVE-2026-148796": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-148796"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "CVE-2026-148796",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T10:19:01Z",
+"reasons": [
+"CVSS 8.8",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-148796: Cross-Site Request Forgery (CSRF) vulnerability in miniOrange Secure MCP Server for Claude, ChatGPT, Gemini and other AI Agents…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148796",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
 "CVE-2026-148824": {
 "category": "vulnerabilities",
 "coverage_count": 2,
@@ -186013,6 +185919,36 @@
 "title": "CVE-2026-148824: ali2woo aliexpress_dropshipping_with_alinext Improper Control of Filename for Include/Require Statement in PHP Program",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148824"
 },
+"CVE-2026-148857": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-148857"
+],
+"cvss": 7.1,
+"epss": 0.00838,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "CVE-2026-148857",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-148857: open-emr openemr Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148857"
+},
 "CVE-2026-149133": {
 "alerted": true,
 "category": "vulnerabilities",
@@ -186027,12 +185963,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:56Z",
-"reasons": [
-"CVSS 7.5",
-"unauthenticated",
-"matches Fortinet FortiOS (Tier 1)"
-],
 "route": "alert",
 "score": 8,
 "source": "NVD",
@@ -186040,8 +185970,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-149133: A missing release of memory after effective lifetime vulnerability in Fortinet FortiOS 8.0.0 through 8.0.3 may allow an unauthenticated…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149133",
 "vendor_matches": [
 {
 "points": 3,
@@ -186061,11 +185989,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-149134",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:57Z",
-"reasons": [
-"CVSS 7.5",
-"matches Fortinet FortiManager (Tier 1)"
-],
 "route": "digest",
 "score": 5,
 "source": "NVD",
@@ -186073,8 +185996,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-149134: A concurrent execution using shared resource with improper synchronization ('race condition') vulnerability in Fortinet FortiAnalyzer 8.0.0…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149134",
 "vendor_matches": [
 {
 "points": 3,
@@ -186094,11 +186015,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-149135",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:57Z",
-"reasons": [
-"CVSS 8.2",
-"matches Fortinet (Tier 1)"
-],
 "route": "digest",
 "score": 5,
 "source": "NVD",
@@ -186106,8 +186022,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-149135: A incorrect comparison vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, FortiAnalyzer 7.6.4 through 7.6.9, FortiAnalyzer 7.4.7…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149135",
 "vendor_matches": [
 {
 "points": 3,
@@ -186128,11 +186042,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-149136",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:57Z",
-"reasons": [
-"CVSS 9.1",
-"matches Fortinet FortiManager (Tier 1)"
-],
 "route": "alert",
 "score": 7,
 "source": "NVD",
@@ -186140,8 +186049,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-149136: An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149136",
 "vendor_matches": [
 {
 "points": 3,
@@ -186162,11 +186069,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-149137",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:57Z",
-"reasons": [
-"CVSS 9.8",
-"matches Fortinet (Tier 1)"
-],
 "route": "alert",
 "score": 7,
 "source": "NVD",
@@ -186174,8 +186076,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-149137: An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149137",
 "vendor_matches": [
 {
 "points": 3,
@@ -186199,12 +186099,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:17:57Z",
-"reasons": [
-"CVSS 9.1",
-"unauthenticated",
-"matches Fortinet (Tier 1)"
-],
 "route": "alert",
 "score": 10,
 "source": "NVD",
@@ -186212,8 +186106,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-149138: A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149138",
 "vendor_matches": [
 {
 "points": 3,
@@ -187413,11 +187305,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-11",
-"published": "2026-12-09T23:17:21Z",
-"reasons": [
-"unauthenticated",
-"matches GitLab (Tier 3)"
-],
 "route": "digest",
 "score": 5,
 "source": "NVD",
@@ -187425,8 +187312,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-19227: GitLab has remediated an issue in GitLab EE affecting all versions from 14.9 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19227",
 "vendor_matches": [
 {
 "points": 2,
@@ -187965,11 +187850,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-21610",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T20:25:06Z",
-"reasons": [
-"CVSS 7.1",
-"matches Atlassian Confluence (Tier 3)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -187977,8 +187857,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-21610: This High severity BASM (Broken Authentication & Session Management) vulnerability was introduced in versions 9.2.0 and 10.2.0 of…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21610",
 "vendor_matches": [
 {
 "points": 2,
@@ -188002,12 +187880,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-10",
-"published": "2026-12-09T20:25:08Z",
-"reasons": [
-"CVSS 7.1",
-"unauthenticated",
-"matches Atlassian Jira (Tier 3)"
-],
 "route": "alert",
 "score": 7,
 "source": "NVD",
@@ -188015,8 +187887,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-21615: This High severity IDOR (Insecure Direct Object Reference) vulnerability was introduced in versions 10.3.26 and 11.3.12 of Jira Service…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21615",
 "vendor_matches": [
 {
 "points": 2,
@@ -189862,12 +189732,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-52910",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T00:00:00Z",
-"reasons": [
-"new CISA KEV",
-"CVSS 7.8",
-"matches Linux kernel (Tier 2)"
-],
 "route": "alert",
 "score": 10,
 "source": "CISA KEV",
@@ -189879,8 +189743,6 @@
 "tags": [
 "cisa_kev"
 ],
-"title": "CVE-2026-52910: Linux Kernel BPF Reuseport Race Condition Vulnerability",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
 "vendor_matches": [
 {
 "points": 2,
@@ -190086,11 +189948,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-55109",
 "last_seen": "2026-12-10",
-"published": "2026-12-04T21:17:58Z",
-"reasons": [
-"CVSS 8.8",
-"matches Apache (Tier 2)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -190098,8 +189955,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-55109: Missing Authorization vulnerability in Apache Ozone Recon. Recon exposes a state-changing administrative endpoint, PUT…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55109",
 "vendor_matches": [
 {
 "points": 2,
@@ -192440,11 +192295,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-6894",
 "last_seen": "2026-12-11",
-"published": "2026-12-10T05:20:10Z",
-"reasons": [
-"CVSS 9.0",
-"matches PaperCut (Tier 3)"
-],
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -192452,8 +192302,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-6894: An issue was identified in the update synchronization mechanism of the Print Deploy component of PaperCut NG/MF",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6894",
 "vendor_matches": [
 {
 "points": 2,
@@ -197107,11 +196955,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-82366",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T20:29:34Z",
-"reasons": [
-"CVSS 8.5",
-"matches Linux kernel sudo (Tier 2)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -197119,8 +196962,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-82366: An incorrect permission assignment vulnerability was discovered in the Linux container deployment of Guardian/CMC, where internal service…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82366",
 "vendor_matches": [
 {
 "points": 2,
@@ -198408,12 +198249,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-11",
-"published": "2026-12-10T05:20:11Z",
-"reasons": [
-"CVSS 9.2",
-"unauthenticated",
-"matches PaperCut (Tier 3)"
-],
 "route": "alert",
 "score": 9,
 "source": "NVD",
@@ -198421,8 +198256,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-85099: An authentication bypass vulnerability exists in PaperCut NG/MF multi-server synchronization components",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85099",
 "vendor_matches": [
 {
 "points": 2,
@@ -199450,11 +199283,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-87049",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T20:31:38Z",
-"reasons": [
-"CVSS 8.7",
-"matches Google (Tier 2)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -199462,8 +199290,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-87049: A flaw was found in operator-foundry",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87049",
 "vendor_matches": [
 {
 "points": 2,
@@ -201260,12 +201086,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-10T00:00:00Z",
-"reasons": [
-"new VulnCheck KEV",
-"unauthenticated",
-"capped: not on watchlist"
-],
 "route": "digest",
 "score": 6,
 "source": "VulnCheck KEV",
@@ -201275,9 +201095,7 @@
 ],
 "tags": [
 "vulncheck_kev"
-],
-"title": "CVE-2026-88960: Grafana Labs Grafana Exposure of Sensitive Information to an Unauthorized Actor",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88960"
+]
 },
 "CVE-2026-89109": {
 "category": "vulnerabilities",
@@ -204088,11 +203906,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-94182",
 "last_seen": "2026-12-11",
-"published": "2026-12-10T05:20:13Z",
-"reasons": [
-"CVSS 9.3",
-"matches PaperCut (Tier 3)"
-],
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -204100,8 +203913,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-94182: A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
 "vendor_matches": [
 {
 "points": 2,
@@ -204538,11 +204349,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-95855",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T22:18:00Z",
-"reasons": [
-"CVSS 9.0",
-"matches MCP server (Tier 3)"
-],
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -204550,8 +204356,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-95855: CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95855",
 "vendor_matches": [
 {
 "points": 2,
@@ -204571,11 +204375,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-95856",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T22:18:00Z",
-"reasons": [
-"CVSS 9.5",
-"matches MCP server (Tier 3)"
-],
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -204583,8 +204382,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-95856: CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95856",
 "vendor_matches": [
 {
 "points": 2,
@@ -204604,11 +204401,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-95857",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T23:17:24Z",
-"reasons": [
-"CVSS 8.8",
-"matches MCP server (Tier 3)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -204616,8 +204408,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-95857: CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95857",
 "vendor_matches": [
 {
 "points": 2,
@@ -204637,11 +204427,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-95858",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T23:17:24Z",
-"reasons": [
-"CVSS 9.0",
-"matches MCP server (Tier 3)"
-],
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -204649,8 +204434,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-95858: CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95858",
 "vendor_matches": [
 {
 "points": 2,
@@ -216938,15 +216721,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "a25ebb0319165d915f22abc538bc584a8fae1fda9fdf3eef44a379f737acdcec",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T19:50:20Z",
 "route": "drop",
 "source": "Ars Technica",
 "source_type": "rss",
 "sources": [
 "Ars Technica"
-],
-"title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
-"url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/"
+]
 },
 "a28086b84d87513867de2f11e4bc073a7e717848bbeb2b2ce166b9748c283c7c": {
 "category": "security",
@@ -217589,11 +217369,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"unauthenticated",
-"matches Fortinet FortiOS (Tier 1)"
-],
 "route": "digest",
 "score": 6,
 "source": "Fortinet PSIRT",
@@ -217601,8 +217376,6 @@
 "sources": [
 "Fortinet PSIRT"
 ],
-"title": "Session Hijacking via Global Scope Override in SSLVPN Portal JavaScript",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-287",
 "vendor_matches": [
 {
 "points": 3,
@@ -217827,12 +217600,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"CVSS 9.6",
-"exploited in the wild",
-"matches Fortinet FortiManager (Tier 1)"
-],
 "route": "alert",
 "score": 10,
 "source": "Fortinet PSIRT",
@@ -217840,8 +217607,6 @@
 "sources": [
 "Fortinet PSIRT"
 ],
-"title": "Authentication bypass in administrative interface",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
 "vendor_matches": [
 {
 "points": 3,
@@ -217857,10 +217622,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "a5388e94e42458e44a472af5cef4128372485a7fdc5d73d3275b6347e8a7f0de",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T01:16:11Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -217868,8 +217629,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Hezbollah supporters clash with riot police on ninth day of protests",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
 "weight": 1
 },
 "a5406df8048ece61eca4f032cd77c832036ade422839344088ddf1f06c145bb3": {
@@ -218856,15 +218615,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "a7e7b92ad322d51c0d65e983cd3a5c891c70059d088dc025127b1cc9d8548f7d",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T21:14:07Z",
 "route": "drop",
 "source": "Dark Reading",
 "source_type": "rss",
 "sources": [
 "Dark Reading"
-],
-"title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-"url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack"
+]
 },
 "a7ed70d095188358aa319cb99c3482c13eba3ba53548010fec5de06f49208a33": {
 "category": "world",
@@ -220183,15 +219939,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "ab2a4c70851e52c67a93b5614ac1f3383be91288f319f0d7360b965cce32961d",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T20:57:15Z",
 "route": "drop",
 "source": "BleepingComputer",
 "source_type": "rss",
 "sources": [
 "BleepingComputer"
-],
-"title": "Bare metal host Latitude.sh breach led to customer server hacks",
-"url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+]
 },
 "ab2ce41a4ca0fb94a6167305cc76369be64062bd2bfdc3c4165d7431f5960290": {
 "category": "world",
@@ -220337,10 +220090,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "ab7552c6a1e10954fb5fe5f091e5a2b9d8e45503f3fc396e3a7f592cbd722751",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T06:52:41Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -220348,8 +220097,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "When Israeli raids in occupied West Bank homes kill",
-"url": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
 "weight": 1
 },
 "ab7bdfcdde76cdc241f573caf7b3fd2c87aa2e76f9e32135abeb8f08c0d5d3b4": {
@@ -221000,10 +220747,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "ad2fa29923ca145e96c4f718e23fab1da7cd60143aa588a5257ebd6fc9ea217b",
 "last_seen": "2026-12-11",
-"published": "2026-12-10T07:35:31Z",
-"reasons": [
-"matches Microsoft (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "BleepingComputer",
@@ -221011,8 +220754,6 @@
 "sources": [
 "BleepingComputer"
 ],
-"title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-"url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
 "vendor_matches": [
 {
 "points": 2,
@@ -221063,11 +220804,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "ad663521353f9becc924ed3ca0b80d463c1f6c7c8420bd948a5c359b68494fb9",
 "last_seen": "2026-12-13",
-"published": "2026-12-10T04:47:12Z",
-"reasons": [
-"topic: Rwanda",
-"source weight +1"
-],
 "route": "digest",
 "score": 3,
 "source": "allAfrica Rwanda",
@@ -221075,12 +220811,10 @@
 "sources": [
 "allAfrica Rwanda"
 ],
-"title": "How Rwanda Could Benefit From a $2.48bn Regional Digital Push",
 "topic_hits": [
 "Rwanda",
 "Africa"
 ],
-"url": "https://allafrica.com/stories/202612100034.html",
 "weight": 1
 },
 "ad7e21953175732f6c08dab62eebf0f6bd1a550c83e504e879bdb6ea853b560d": {
@@ -221925,10 +221659,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "b0000903c2515c56ca7f5d9905a045cde312956c69c4bdb657ea8b06c6fc0ecd",
 "last_seen": "2026-12-13",
-"published": "2026-12-10T04:47:10Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "allAfrica Rwanda",
@@ -221936,8 +221666,6 @@
 "sources": [
 "allAfrica Rwanda"
 ],
-"title": "Mining Sector Targets 80% Mineral Recovery Rate",
-"url": "https://allafrica.com/stories/202612100032.html",
 "weight": 1
 },
 "b029e11fc075605daaa4e9483c61b97bbfb9a5a40518bba44cc28bbf4cd4e8ed": {
@@ -222384,15 +222112,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "b16a3bea4d5d2fbda1972f6075a9eabd2de7a10ac5e2e1448244407b99b951dc",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T21:32:00Z",
 "route": "drop",
 "source": "The Record",
 "source_type": "rss",
 "sources": [
 "The Record"
-],
-"title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
-"url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling"
+]
 },
 "b16c8bb5e24bc109f60f2a171859812601268e60858b86073582abc1c059109e": {
 "category": "world",
@@ -223126,6 +222851,27 @@
 "sources": [
 "Ars Technica"
 ]
+},
+"b3ad30822e12060b044c328ad6474a4578802205b8072406316abe8f52ebd469": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "b3ad30822e12060b044c328ad6474a4578802205b8072406316abe8f52ebd469",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T04:13:21Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+"url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o",
+"weight": 1
 },
 "b3bd96417f501c86a63ae93c8116e07537c2719cb501fcda514e31464948a53b": {
 "category": "world",
@@ -224904,10 +224650,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "b91e46f5d430ce4bf4426ef22cffd49537d16f9a6c261e0894c2a50256ea6ea7",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T02:05:53Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -224915,8 +224657,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Ukraine, US and Europe weigh peace talks with Russia",
-"url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
 "weight": 1
 },
 "b923afaceb4ee007c5480dda835b69993c16c724b46954cd7bafd828ba262a35": {
@@ -225903,15 +225643,33 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "bc558542622a5b243d7611a9caa9c173bdf0b8743de18dc3e7e5e3676faae118",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T22:00:00Z",
 "route": "drop",
 "source": "The Verge",
 "source_type": "rss",
 "sources": [
 "The Verge"
+]
+},
+"bc5ee97dbd9d593d9d412752caa250fef4fc1cf650dcb02f17da467b542f4e83": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "bc5ee97dbd9d593d9d412752caa250fef4fc1cf650dcb02f17da467b542f4e83",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T10:23:45Z",
+"reasons": [
+"source weight +1"
 ],
-"title": "Dune: Part Three ends the trilogy in breathtaking form",
-"url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review"
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Trump sets a ‘back to basics’ approach for G20 summit",
+"url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss",
+"weight": 1
 },
 "bc60cfe06516187fa9ee2d2d702cfa5e3743f06d56bcbc15b3a48272ddd18224": {
 "category": "tech",
@@ -226554,6 +226312,27 @@
 ],
 "weight": 1
 },
+"bedf1e7c880507a42cba2950a6cc9091fade652e9bacd4036cbaf2a940da7d59": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "bedf1e7c880507a42cba2950a6cc9091fade652e9bacd4036cbaf2a940da7d59",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T00:02:27Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+"url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo",
+"weight": 1
+},
 "bee85ede4b9586d37db934fc0cf66036c2b9316590b47dbe3f08caa3140bd4d3": {
 "category": "world",
 "coverage_count": 1,
@@ -226957,10 +226736,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "bfb9e1489a2f92c0d9576889063ae6cf1f2f602a6ad1a813888a9f95294fbc87",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T21:29:30Z",
-"reasons": [
-"matches Apple (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "Ars Technica",
@@ -226968,8 +226743,6 @@
 "sources": [
 "Ars Technica"
 ],
-"title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
-"url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
 "vendor_matches": [
 {
 "points": 2,
@@ -227966,15 +227739,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "c3406fb64aff6277dfdfcb246387f1908f972cd4f36826fb37142e44bb842875",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T21:15:28Z",
 "route": "drop",
 "source": "Ars Technica",
 "source_type": "rss",
 "sources": [
 "Ars Technica"
-],
-"title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-"url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
+]
 },
 "c3495623d1a18fc2354717c6bed82c6fe24ce1b64ac021ce6608a21599eb9f75": {
 "category": "tech",
@@ -227995,10 +227765,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "c34bb6f721ac68b932e0b81459b29b02a78bed32b5190c16920a0f5a8cab0fda",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T04:07:08Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -228006,8 +227772,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
-"url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
 "weight": 1
 },
 "c355cbfdb38f2e42b8ca3d1a85b23906550d8134a824dc783cc0813e74ee7c94": {
@@ -228430,10 +228194,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "c4708222bb12744829fe089246d851bd75a417e6c67391f28ae704b191048c9d",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T18:16:47Z",
-"reasons": [
-"source weight +3"
-],
 "route": "digest",
 "score": 3,
 "source": "Hacker News",
@@ -228444,8 +228204,6 @@
 "tags": [
 "hn"
 ],
-"title": "The internet needs new locks. Don't let NSA pick them",
-"url": "https://soghoian.net/blog/internet-needs-new-locks/",
 "weight": 3
 },
 "c482687a16ffdb4e5ba0c44fa99819b9a5238b50b9d0cf022376ab9765bebc6e": {
@@ -228854,10 +228612,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "c57bfea4708e6c3dba4e1a940fb12021a4f6c2ac029c51ab086f802dac91d3b0",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T19:25:51Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -228865,8 +228619,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-"url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
 "weight": 1
 },
 "c5817db74c9debb1347447cbdfe1f2608424790d60ba43fa3c07104d76d550b8": {
@@ -229133,6 +228885,27 @@
 ],
 "title": "Why is Canada launching its first foreign spy agency?",
 "url": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss",
+"weight": 1
+},
+"c644be18897abbc3df2f708e9daa60cfc91f9c71a49972ffdcb3ab7806b407bb": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "c644be18897abbc3df2f708e9daa60cfc91f9c71a49972ffdcb3ab7806b407bb",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T10:53:09Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+"url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
 "weight": 1
 },
 "c64f89c15ea62639651135e8fbd2c48ac2e25254896cd7f8f8f870e385d64c22": {
@@ -230214,6 +229987,27 @@
 ],
 "weight": 1
 },
+"ca2c78055b20944a13dda738f43147459da587b84fdf6bc72199239fd26280bf": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "ca2c78055b20944a13dda738f43147459da587b84fdf6bc72199239fd26280bf",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T12:04:01Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "How AI deepfakes are being used against Arab women",
+"url": "https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss",
+"weight": 1
+},
 "ca5781550aa82f16de424d55de74d5c3d122aa9ad69d8b89b120d89d3f0b08b9": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -230514,10 +230308,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "cb2be815e92339b703f974f099b0ff57f722bd8f82f0212ba0532e69aa22ce72",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T21:16:45Z",
-"reasons": [
-"source weight +3"
-],
 "route": "digest",
 "score": 3,
 "source": "Hacker News",
@@ -230528,8 +230318,6 @@
 "tags": [
 "hn"
 ],
-"title": "After Oakland installed classroom air purifiers, kids missed less school",
-"url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
 "weight": 3
 },
 "cb2c67829186e56fe35b5bc08fd4dd93381ee0afa96629cf6b0e3ec62c878b3b": {
@@ -231026,10 +230814,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "cc6089b7fc91929a3a1d130b8084dc9a1b24e03f74aecd7476af7bc0d850edd8",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"matches Fortinet FortiSIEM (Tier 1)"
-],
 "route": "digest",
 "score": 3,
 "source": "Fortinet PSIRT",
@@ -231037,8 +230821,6 @@
 "sources": [
 "Fortinet PSIRT"
 ],
-"title": "Improper input validation in Windows Agent Templates",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-286",
 "vendor_matches": [
 {
 "points": 3,
@@ -233664,10 +233446,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "d357b036571a315535221c3996dba15315d6f3fbbfa4c195b112c83fd81d1d4d",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T07:25:54Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -233675,8 +233453,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Storms claim more victims as they batter Gaza’s displaced population",
-"url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
 "weight": 1
 },
 "d388d9f501aa4ddcfd459bbad64ff10e3f859e1f0c1477f53efba84d6bcb35fc": {
@@ -233733,10 +233509,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "d3ab460bfc77a3a7f8860d9f9d3c6f6cd4354d6bb63783a4e793128a42fe0fad",
 "last_seen": "2026-12-11",
-"published": "2026-12-10T00:26:50Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -233744,8 +233516,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "What can Germany's far-right AfD do with its new power in east?",
-"url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do",
 "weight": 1
 },
 "d3b2ac07dc8afe187b151ceb58dcf6de8101660daf928d02cef7723b49bb3f92": {
@@ -236283,15 +236053,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "dbf22f824472cda63377e0394ae359739b6abf89378d2e134d695f8a37faa795",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T21:49:28Z",
 "route": "drop",
 "source": "Ars Technica",
 "source_type": "rss",
 "sources": [
 "Ars Technica"
-],
-"title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
-"url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/"
+]
 },
 "dc010236332a7cc0adb7466f3ea793a675f6f1c1519f2086a84c6021994faa46": {
 "category": "security",
@@ -236447,10 +236214,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "dc7d013f2b90dd89c2de7286231d1e4f35bf111d94c32634730e13858184417e",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T08:04:55Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -236458,8 +236221,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Eisenkot’s minority government set for confidence vote",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
 "weight": 1
 },
 "dc80ebfcc7c8928b9711cb265363334256e751da47dca0c4f48dd9bc461372fa": {
@@ -237444,6 +237205,27 @@
 "BleepingComputer"
 ]
 },
+"df74df42881057fdeeb8898d64f2fbf6db4b2a3a8c7499e76552727f30c9a0e9": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "df74df42881057fdeeb8898d64f2fbf6db4b2a3a8c7499e76552727f30c9a0e9",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T08:07:36Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+"url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
+"weight": 1
+},
 "df7a09cf26223c0f6ab06f9b85730b24f0b6d4baa3835831c8fa51a6962e10e1": {
 "category": "security",
 "coverage_count": 1,
@@ -237997,15 +237779,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "e0d2c098c785fd704260e3971e9ef219f54be18d4397e39fbd439d76c06c3919",
 "last_seen": "2026-12-11",
-"published": "2026-12-10T08:01:11Z",
 "route": "drop",
 "source": "BleepingComputer",
 "source_type": "rss",
 "sources": [
 "BleepingComputer"
-],
-"title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-"url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+]
 },
 "e0e6d5ff179dbda72da4f6d71e634be2136fec8a33a03ef951b17ad8e9ddaa41": {
 "category": "security",
@@ -239330,15 +239109,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "e50120c3cc572d72dd37e7f55286d2a23659bcd959e914ea38c9656f4d7814b3",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T19:47:51Z",
 "route": "drop",
 "source": "The Verge",
 "source_type": "rss",
 "sources": [
 "The Verge"
-],
-"title": "YouTube now shows different thumbnails to different people",
-"url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails"
+]
 },
 "e503034780be9714db4ec452674269d2e2c59a382e3e2c12d5ee2299604495c3": {
 "category": "security",
@@ -240060,6 +239836,30 @@
 ],
 "weight": 1
 },
+"e7ae03a6bd72c6326156f5bceb2974495ff6bc708bc686020d2b59e0d0ff4738": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "e7ae03a6bd72c6326156f5bceb2974495ff6bc708bc686020d2b59e0d0ff4738",
+"last_seen": "2026-12-13",
+"published": "2026-12-12T17:02:50Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+"url": "https://github.com/McFredward/TableTop-Beamer",
+"weight": 3
+},
 "e7ba718e728e601c3c55308416f5e8673fc68589094226d5c510937611c78012": {
 "category": "world",
 "coverage_count": 1,
@@ -240212,6 +240012,27 @@
 "hn"
 ],
 "weight": 3
+},
+"e7f8f05abd87c372e797f87488a8d7bdf118ffab877b8fd2a6eae1eaf977aa68": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "e7f8f05abd87c372e797f87488a8d7bdf118ffab877b8fd2a6eae1eaf977aa68",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T09:25:52Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Australia’s Mitch Marsh quits lengthy IPL to play five-week PSL instead",
+"url": "https://www.aljazeera.com/sports/2026/12/13/australias-mitch-marsh-quits-lengthy-ipl-to-play-5-week-psl-instead?traffic_source=rss",
+"weight": 1
 },
 "e80ed50e7b5f2b4b8bbbdfc2d627273fae8f36cf9d16e32ffee224ff4ac5b71f": {
 "category": "world",
@@ -240983,6 +240804,27 @@
 ],
 "weight": 1
 },
+"eabc8df562429e3ad8266357a8dea3d7f1bb919db54d7c4f5da9a9ca875cde2c": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "eabc8df562429e3ad8266357a8dea3d7f1bb919db54d7c4f5da9a9ca875cde2c",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T10:39:11Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "UFC 335: Diego Lopes wins ‘BMF’ title with 58-second KO of Charles Oliveira",
+"url": "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira?traffic_source=rss",
+"weight": 1
+},
 "eabce3e4d6b45bf05b048820ac331b9e943e3c53abe1b106c3b8f950872a7c1e": {
 "category": "tech",
 "coverage_count": 1,
@@ -241312,6 +241154,30 @@
 "The Verge"
 ]
 },
+"eba4f085346dec889b11b229810700d55a97a076adea739f6d36077d228ab3ac": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "eba4f085346dec889b11b229810700d55a97a076adea739f6d36077d228ab3ac",
+"last_seen": "2026-12-13",
+"published": "2026-12-12T22:48:46Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "The extended Riemann hypothesis",
+"url": "https://math.mit.edu/~drew/erh/",
+"weight": 3
+},
 "ebaa0c32d0d04fa0bc6a6a164cbb7c00b2fae5d3b7d6fbc0dd42ca036fd88d71": {
 "category": "security",
 "coverage_count": 1,
@@ -241366,12 +241232,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"CVSS 7.5",
-"unauthenticated",
-"matches Fortinet FortiManager (Tier 1)"
-],
 "route": "alert",
 "score": 8,
 "source": "Fortinet PSIRT",
@@ -241379,8 +241239,6 @@
 "sources": [
 "Fortinet PSIRT"
 ],
-"title": "Concurrent execution using shared resource with improper synchronization in httpd",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
 "vendor_matches": [
 {
 "points": 3,
@@ -242105,10 +241963,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "edd4b5393488ef32c6b31c2f30063be3611aec584d1980d733f84bb4656b9a35",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T06:50:32Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -242116,8 +241970,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Cyberattacks against Australia’s retailers expand",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
 "weight": 1
 },
 "ede6e0af109ef08e71a79aeee527decd00f80aa457fa293861672073770a3b54": {
@@ -242173,15 +242025,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "edf743008d79907989db38fc9a99dce68c53e4b48787d7c32146a6f1ee62288a",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T23:05:10Z",
 "route": "drop",
 "source": "BleepingComputer",
 "source_type": "rss",
 "sources": [
 "BleepingComputer"
-],
-"title": "HashiCorp confirms Terraform cloud breach, suspends services",
-"url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+]
 },
 "ee0cd1438e82e7cdf88c41394812015820f1b86ce4652be92cfd25bea8356722": {
 "category": "tech",
@@ -242287,15 +242136,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "ee459b4d1fad8881981fb07c162a49c8914e0040d137d833183ae69007a9b87b",
 "last_seen": "2026-12-11",
-"published": "2026-12-09T23:04:03Z",
 "route": "drop",
 "source": "Ars Technica",
 "source_type": "rss",
 "sources": [
 "Ars Technica"
-],
-"title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
-"url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
+]
 },
 "ee5946f9681f79a8ca9e4dcaada050eb880eb6d0023a91c1581222afc43f9366": {
 "category": "world",
@@ -242935,10 +242781,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "f035f519707f4eb4f8b8f34b161f59d403c3a59f32bbc86337d863d3d84a18e4",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T02:36:28Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -242946,8 +242788,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Iraq bans Grand Theft Auto VI over ‘harmful’ content",
-"url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
 "weight": 1
 },
 "f05163f5805e82fda959909c33842b46d748bfdbc9ab5c2ee22bf2ea26344b3e": {
@@ -242971,10 +242811,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "f05533bbc01149ae51f71ed37a7edc504c410a0e2bfefb84c42d983f33023cc6",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T10:29:58Z",
-"reasons": [
-"source weight +3"
-],
 "route": "digest",
 "score": 3,
 "source": "Hacker News",
@@ -242985,8 +242821,6 @@
 "tags": [
 "hn"
 ],
-"title": "Ask HN: What are the best resources/examples for writing well?",
-"url": "https://news.ycombinator.com/item?id=50820868",
 "weight": 3
 },
 "f057dec329ba59e5e0c8475ca6d8e16c9903b94995bb5776b29aaf6c858bbf55": {
@@ -243278,10 +243112,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "f18081cc94f8809cce8b99dedfe3b05d0cf91607796c0eaa5a3bef3f9000b6fa",
 "last_seen": "2026-12-11",
-"published": "2026-12-10T00:27:23Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -243289,8 +243119,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Why this super El Niño is raising new questions about our changing climate",
-"url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po",
 "weight": 1
 },
 "f18c458594b526a49609335122f52f9faa5edf1fb010301cbc15fd6270691d90": {
@@ -244149,12 +243977,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"CVSS 9.8",
-"unauthenticated",
-"matches Fortinet FortiManager (Tier 1)"
-],
 "route": "alert",
 "score": 10,
 "source": "Fortinet PSIRT",
@@ -244162,8 +243984,6 @@
 "sources": [
 "Fortinet PSIRT"
 ],
-"title": "Improper limitation of a pathname to a restricted directory in clusterd",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-295",
 "vendor_matches": [
 {
 "points": 3,
@@ -245879,15 +245699,12 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "f94b683f5a3cdc6c73856793847c70c7a1dbfa72a1b61858fde5828ad4c52729",
 "last_seen": "2026-12-10",
-"published": "2026-12-09T23:00:00Z",
 "route": "drop",
 "source": "SecurityWeek",
 "source_type": "rss",
 "sources": [
 "SecurityWeek"
-],
-"title": "The Hidden Cost of Bias in Cybersecurity",
-"url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/"
+]
 },
 "f975fe495212c03aa1d3191f4811a07a0b999a85d8d3cf04066fd9e7703fe497": {
 "category": "security",
@@ -246152,11 +245969,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "fa41776ac734d50274c80500128055f11a19a32534706846e3d63a8b59bd9f40",
 "last_seen": "2026-12-13",
-"published": "2026-12-09T07:00:00Z",
-"reasons": [
-"CVSS 8.2",
-"matches Fortinet FortiSIEM (Tier 1)"
-],
 "route": "digest",
 "score": 5,
 "source": "Fortinet PSIRT",
@@ -246164,8 +245976,6 @@
 "sources": [
 "Fortinet PSIRT"
 ],
-"title": "OS command injection in SNMP Trap",
-"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-284",
 "vendor_matches": [
 {
 "points": 3,
@@ -246557,6 +246367,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"fb8f15c89ac24d2e22051f797ab69714268fccf4df41136c6700c36b8f5a8d37": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-13T13:55:37Z",
+"id": "fb8f15c89ac24d2e22051f797ab69714268fccf4df41136c6700c36b8f5a8d37",
+"last_seen": "2026-12-13",
+"published": "2026-12-13T08:24:53Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "US’s Vance tells CEOs that ‘era of globalism is over’",
+"url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
 "weight": 1
 },
 "fbaa647dd365915140c87081f6c55c6726d3d2929785c6293cd8850a8188f680": {
@@ -247287,10 +247118,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "fdf1b957e377695f40340d3e6afb245c04eb6241dc8cffb94ced416bcb2c6355",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T01:01:13Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -247298,8 +247125,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Fifth round of US-backed talks begin in Venezuela but no elections in sight",
-"url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight?traffic_source=rss",
 "weight": 1
 },
 "fdf3e1dcf84b255282d31285a3d6183d4abad0ef7ffd5074bfb7190984378599": {
@@ -247811,10 +247636,6 @@
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "ffad13a6e936a03b2d6c9ef1a5ebd50b0ca31cdfc600c7205d8d659480eee936",
 "last_seen": "2026-12-10",
-"published": "2026-12-10T08:05:01Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -247822,8 +247643,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
-"url": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
 "weight": 1
 },
 "ffb600adb90504cd48158f1785abec3c96709684e0fb425168d3069d19cfd052": {
