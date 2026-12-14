@@ -1,1 +1,1846 @@
-[]
+[
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-122617"
+],
+"cvss": 7.6,
+"epss": 0.00515,
+"first_seen": "2026-12-08T20:55:41Z",
+"id": "CVE-2026-122617",
+"last_seen": "2026-12-14",
+"published": "2026-12-08T18:19:17Z",
+"reasons": [
+"CVSS 7.6",
+"matches Microsoft SharePoint (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"Microsoft MSRC",
+"NVD"
+],
+"summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.",
+"title": "CVE-2026-122617: Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122617",
+"vendor_matches": [
+{
+"points": 2,
+"term": "SharePoint",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-129202"
+],
+"cvss": 7.6,
+"epss": 0.00552,
+"first_seen": "2026-12-08T20:55:41Z",
+"id": "CVE-2026-129202",
+"last_seen": "2026-12-14",
+"published": "2026-12-08T18:21:13Z",
+"reasons": [
+"CVSS 7.6",
+"matches Microsoft SharePoint (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"Microsoft MSRC",
+"NVD"
+],
+"summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.",
+"title": "CVE-2026-129202: Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129202",
+"vendor_matches": [
+{
+"points": 2,
+"term": "SharePoint",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-130200"
+],
+"cvss": 8.8,
+"epss": 0.00636,
+"first_seen": "2026-12-08T20:55:41Z",
+"id": "CVE-2026-130200",
+"last_seen": "2026-12-14",
+"published": "2026-12-08T18:21:40Z",
+"reasons": [
+"CVSS 8.8",
+"matches Microsoft SharePoint (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"Microsoft MSRC",
+"NVD"
+],
+"summary": "Incorrect privilege assignment in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
+"title": "CVE-2026-130200: Incorrect privilege assignment in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130200",
+"vendor_matches": [
+{
+"points": 2,
+"term": "SharePoint",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-145281"
+],
+"cvss": 7.0,
+"epss": 0.00213,
+"first_seen": "2026-12-08T20:55:41Z",
+"id": "CVE-2026-145281",
+"last_seen": "2026-12-14",
+"published": "2026-12-08T18:23:49Z",
+"reasons": [
+"CVSS 7.0",
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"Microsoft MSRC",
+"NVD"
+],
+"summary": "Use after free in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.",
+"title": "CVE-2026-145281: Use after free in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145281",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-135912"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-135912",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T12:17:43Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Apache CXF’s JMS transport refuses inbound ObjectMessages unless allowObjectMessages is enabled, but it always read inbound StreamMessages with StreamMessage.readObject(). With JMS providers whose StreamMessage implementation can decode serialized Java objects, such as the RabbitMQ JMS client in…",
+"title": "CVE-2026-135912: Apache CXF’s JMS transport refuses inbound ObjectMessages unless allowObjectMessages is enabled, but it always read inbound StreamMessages…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135912",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-148997"
+],
+"cvss": 8.3,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-148997",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T12:17:45Z",
+"reasons": [
+"CVSS 8.3",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing Authentication for Critical Function in tika-grpc in Apache Tika 3.0.0-BETA2 through 3.3.2, 4.0.0-alpha-1 and 4.0.0-beta-1 on all platforms allows a client with network access to call the gRPC service without a client certificate via a server started with --client-auth-required but without…",
+"title": "CVE-2026-148997: Missing Authentication for Critical Function in tika-grpc in Apache Tika 3.0.0-BETA2 through 3.3.2, 4.0.0-alpha-1 and 4.0.0-beta-1 on…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148997",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-105940"
+],
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-105940",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-14",
+"published": "2026-12-14T13:17:45Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Deserialization of untrusted data vulnerability in Apache StreamPipes. With OAuth login enabled, unauthenticated attackers can trigger Java deserialization of a crafted cookie, leading to denial of service and server-side request forgery. This issue affects Apache StreamPipes: from 0.97.0 before…",
+"title": "CVE-2026-105940: Deserialization of untrusted data vulnerability in Apache StreamPipes. With OAuth login enabled, unauthenticated attackers can trigger…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105940",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-130013"
+],
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-130013",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-14",
+"published": "2026-12-14T13:17:47Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In Apache CXF, the Aegis databinding created SOAP-encoded arrays at the size declared in the message’s arrayType attribute, regardless of how many elements the message actually contained. An unauthenticated attacker could send a small request declaring a very large array, causing the server to…",
+"title": "CVE-2026-130013: In Apache CXF, the Aegis databinding created SOAP-encoded arrays at the size declared in the message’s arrayType attribute, regardless of…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130013",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150272"
+],
+"cvss": 7.3,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-150272",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T18:20:03Z",
+"reasons": [
+"CVSS 7.3",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing authentication for a critical function in the AWS-ApplyChefRecipes document in AWS Systems Manager with Chef Client 11, and with Chef Client 12 before 2026-11-03, might allow a local user to execute arbitrary code as root via the Chef local mode server during an active document run. Chef…",
+"title": "CVE-2026-150272: Missing authentication for a critical function in the AWS-ApplyChefRecipes document in AWS Systems Manager with Chef Client 11, and with…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150272",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-151781"
+],
+"cvss": 7.0,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-151781",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T19:18:35Z",
+"reasons": [
+"CVSS 7.0",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains Bazel plugin before 2026.3.2 arbitrary file creation outside the project was possible via a symlink before project trust was confirmed.",
+"title": "CVE-2026-151781: In JetBrains Bazel plugin before 2026.3.2 arbitrary file creation outside the project was possible via a symlink before project trust was…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151781",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-151783"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-151783",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T19:18:35Z",
+"reasons": [
+"CVSS 7.8",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains Bazel plugin before 2026.3.2 code execution was possible in untrusted projects via a repository-configured Buildifier executable.",
+"title": "CVE-2026-151783: In JetBrains Bazel plugin before 2026.3.2 code execution was possible in untrusted projects via a repository-configured Buildifier…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151783",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-151785"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-151785",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T19:18:36Z",
+"reasons": [
+"CVSS 8.8",
+"matches Microsoft Entra ID (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains Hub before 2026.3.2121 account takeover was possible via automatic account linking because the Jira, Entra ID, LDAP and OIDC auth modules always trusted email addresses from the identity provider.",
+"title": "CVE-2026-151785: In JetBrains Hub before 2026.3.2121 account takeover was possible via automatic account linking because the Jira, Entra ID, LDAP and OIDC…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151785",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Entra ID",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-151788"
+],
+"cvss": 8.1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-151788",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T19:18:36Z",
+"reasons": [
+"CVSS 8.1",
+"matches Microsoft Entra ID (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains Hub before 2026.3.2121 cross-organization account takeover was possible in multi-tenant Microsoft Entra ID configurations.",
+"title": "CVE-2026-151788: In JetBrains Hub before 2026.3.2121 cross-organization account takeover was possible in multi-tenant Microsoft Entra ID configurations.",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151788",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Entra ID",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-151790"
+],
+"cvss": 7.2,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-151790",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T19:18:36Z",
+"reasons": [
+"CVSS 7.2",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains Hub before 2026.3.2121 permanent tokens for trusted services allowed users with the Manage Service permission to escalate to full administrator access.",
+"title": "CVE-2026-151790: In JetBrains Hub before 2026.3.2121 permanent tokens for trusted services allowed users with the Manage Service permission to escalate to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151790",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-142150"
+],
+"cvss": 9.2,
+"epss": 0.00561,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-142150",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.2",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "codeigniter codeigniter. CodeIgniter4 before 4.7.6 contains an SQL injection vulnerability in Query::matchNamedBinds(), which substitutes named :name: bind placeholders across the entire SQL text, including values already escaped into string literals. Remote attackers who can inject a :name…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-142150: codeigniter codeigniter Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142150"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-100721"
+],
+"cvss": 9.5,
+"epss": 0.00591,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-100721",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.5",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "vm2_project vm2. vm2 before 3.12.2 contains an authorization bypass in the NodeVM external-module resolver. When an embedder configures `require.external` with a custom resolver (and `context: 'host'`), `LegacyResolver.customResolve` in lib/resolver-compat.js records the resolved module directory…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-100721: vm2_project vm2 Incorrect Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100721"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138438"
+],
+"cvss": 7.3,
+"epss": 0.0055,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-138438",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.3",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "racktables RackTables. A weakness has been identified in RackTables up to 0.22.0. This vulnerability affects the function init_config of the file wwwroot/inc/install.php of the component Installer. This manipulation of the argument mysql_username causes code injection. The attack can be initiated…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-138438: racktables racktables Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138438"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138125"
+],
+"epss": 0.00402,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-138125",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "LuckyWP LuckyWP Table of Contents. Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in LuckyWP LuckyWP Table of Contents luckywp-table-of-contents allows Stored XSS.This issue affects LuckyWP Table of Contents: from n/a before 2.1.15.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-138125: theluckywp luckywp_table_of_contents Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138125"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-52718"
+],
+"epss": 0.0024,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2025-52718",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Beplusthemes Alone. Improper Control of Generation of Code ('Code Injection') vulnerability in Beplusthemes Alone alone allows Remote Code Inclusion.This issue affects Alone: from n/a through <= 7.8.2.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-52718: beplusthemes alone Improper Control of Generation of Code",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-52718"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-133966"
+],
+"epss": 0.00725,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-133966",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "NasaTheme Elessi. The Elessi - WooCommerce AJAX WordPress Theme - RTL support theme for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 6.6.4.2 via the 'ns_image_upload' parameter parameter. This is due to the 'elessi_check_ico_ext' filter reclassifying any…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-133966: nasatheme elessi Unrestricted Upload of File with Dangerous Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133966"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-3424"
+],
+"epss": 0.00538,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-3424",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "properfraction kk Star Ratings. The The kk Star Ratings – Rate Post & Collect User Feedbacks plugin for WordPress is vulnerable to arbitrary shortcode execution in all versions up to, and including, 5.4.10.3. This is due to the software allowing users to execute an action that does not properly…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-3424: feedbackwp kk_star_ratings Improper Control of Generation of Code",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-3424"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-115809"
+],
+"epss": 0.00659,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-115809",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "LuckyWP LuckyWP Table of Contents. The LuckyWP Table of Contents plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.1.14 due to insufficient input sanitization and output escaping. This makes it possible for…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-115809: theluckywp luckywp_table_of_contents Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115809"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-123158"
+],
+"cvss": 8.1,
+"epss": 0.89631,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "CVE-2026-123158",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T07:00:00Z",
+"reasons": [
+"CVSS 8.1",
+"EPSS 0.90",
+"matches Linux kernel OpenSSH (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "Fortinet PSIRT",
+"source_type": "rss",
+"sources": [
+"Fortinet PSIRT"
+],
+"summary": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any…",
+"title": "SSHole password authentication bypass (CVE-2026-123158)",
+"url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
+"vendor_matches": [
+{
+"points": 2,
+"term": "OpenSSH",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "bcfba74312f44106a1cec38617817cba56f9b39c509bea0088fec6334626fc46",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-14",
+"published": "2026-12-14T16:36:17Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+"title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+"url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "2fa00c08972feda933916e0b656e39cc3dad78f51551d873bd23fc3e7f19b64b",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-14",
+"published": "2026-12-14T15:01:11Z",
+"reasons": [
+"ransomware",
+"matches Kaseya (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
+"title": "Backup is now a security control: Building the 2027 MSP stack",
+"url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Kaseya",
+"tier": 3,
+"vendor": "Kaseya"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "94869a535a8bed08c64f494e159c011a412a9559d166b891b1939183321419d9",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-14",
+"published": "2026-12-14T10:40:07Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+"title": "Deloitte discloses data breach affecting employee payroll info",
+"url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "41e9234851882c01350e4d40ad0b0ef8fd8abbc8f1670096d3a2b05929eeff5f",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T17:01:55Z",
+"reasons": [
+"matches Cisco (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been…",
+"title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+"url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Cisco",
+"tier": 1,
+"vendor": "Cisco"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "9464897fd29ad697559ffc7621fc9d4fe115a32b9ad2d2451059cc3c3fcfc6d4",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-14",
+"published": "2026-12-14T16:52:05Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026…",
+"title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+"url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "91594af783e4244a7bdc1e504cf2cd51d2f559a8b4b9f61550f8eec70758bd9f",
+"keyword_hits": [
+"0-day"
+],
+"last_seen": "2026-12-14",
+"published": "2026-12-14T15:37:39Z",
+"reasons": [
+"0-day",
+"matches Microsoft (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had…",
+"title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+"url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "5dbf2dd130126872624c9d4d7380a3c057dd138dc7fb054b1776506147288954",
+"keyword_hits": [
+"zero-day"
+],
+"last_seen": "2026-12-14",
+"published": "2026-12-14T13:16:33Z",
+"reasons": [
+"zero-day"
+],
+"route": "digest",
+"score": 3,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with…",
+"title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+"url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "f4725f2040b70332bb6f82287b18f778b8518094d16a8f4a05bc36db23991faa",
+"keyword_hits": [
+"actively exploited"
+],
+"last_seen": "2026-12-14",
+"published": "2026-12-14T07:48:35Z",
+"reasons": [
+"actively exploited"
+],
+"route": "digest",
+"score": 3,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with…",
+"title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+"url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "1a5a49af89cf3c79ee94e28959f8a753409a101b7ca33734eaa5f9a8e8e532ad",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-14",
+"published": "2026-12-14T14:27:10Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
+"title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+"url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "f7448db03bfeed7d645e98d3ace677188334ae116450f3187371bd5e8f64ca1b",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-14",
+"published": "2026-12-14T12:19:01Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .",
+"title": "MedCom Solutions Data Breach Affects 500,000 People",
+"url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "2375be69ea4aae0f25836af312a78d1a91b17e40ece7630fe722385bffda9c81",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-14",
+"published": "2026-12-14T12:06:52Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek .",
+"title": "Deloitte Notifies US Employees of Payroll Data Breach",
+"url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "00b7ff930f88c020e520a9a1b7afccd2345d9b2f9745907e035854a741463f01",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-14",
+"published": "2026-12-14T11:03:06Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
+"title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+"url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "83255008ed02a4ec776727266b3805318b7abab9c46014eda263e7eb6aef128e",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-14",
+"published": "2026-12-14T20:00:00Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "The Record",
+"source_type": "rss",
+"sources": [
+"The Record"
+],
+"summary": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
+"title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+"url": "https://therecord.media/ransomware-kazu-morocco-arrest"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "cfce4b984f4b0cb8125ae83907a1910fa369f9a35e9fba95f5efccee25ecd239",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-14",
+"published": "2026-12-14T17:09:00Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "The Record",
+"source_type": "rss",
+"sources": [
+"The Record"
+],
+"summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+"title": "International law enforcement maneuver takes down Akira ransomware gang",
+"url": "https://therecord.media/akira-ransomware-takedown"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "276cb3732a09e32542583afe287c25ed2777b3f61ae1180b63686437c0db4a41",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T19:02:44Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Skydive",
+"url": "https://openai.com/index/meet-skydive/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "2da16ca4bc5982f1f443a49708393b648b377df0254ef59fbdda0dda401dd6c8",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T12:40:17Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "DeepSeek-v4.1-Flash-1214",
+"url": "https://api-docs.deepseek.com/zh-cn/updates/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "257d91e5c7c549816602f3556cc95a37998d51908c741b61b1b36cdcb0a89e9d",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T17:12:31Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Gemini Agent",
+"url": "https://gemini.google/overview/agent/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "d8c6bed37fbd687f3bc0f2791cbc8836666eb049b8d3882c76a67d75a9c5b958",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T18:28:49Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Permission received from Arm to keep running this site",
+"url": "https://arm.jonpalmisc.com/?date=20261214",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "f56a3f644a2497f7702cc0a53afa4ceea17f9c448a585b56a521b7ab526763dd",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T12:58:59Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "HashiCorp HCP Terraform is still down after the weekend",
+"url": "https://status.hashicorp.com",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "5e51e9614d97540d25f355f7e33702e089a5ac6eaf7519fc8c471bcb1a0874a2",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T10:40:24Z",
+"reasons": [
+"matches Google (Tier 2)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+"url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+],
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "67b1a293b9ff24c6eef27bf1f5b9d2b89ad53d085c1fcd8eb83097ba44751f02",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T16:32:17Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Tell Congress: No ID Checks for Open Models",
+"url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "f6bb2e0f1c1178f609fe2ce2e65f307bc136cdbc48d85516dd62af3116c7669c",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T11:52:31Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+"url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+"weight": 3
+},
+{
+"big_story_hits": [
+"invasion"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "62fc7bcabe90e5f9fd77a698a4476720b0be683411a72aa13d0872fc776328a5",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T19:35:45Z",
+"reasons": [
+"big story: invasion",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+"title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+"url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
+"weight": 1
+},
+{
+"big_story_hits": [
+"earthquake"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "88502e7e4e6af556d6903b82b1844d1c834be8db1aaf82474c9582b8bffa6fd5",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T15:03:43Z",
+"reasons": [
+"big story: earthquake",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+"title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+"url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+"weight": 1
+},
+{
+"big_story_hits": [
+"earthquake"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "6e18b06df5d337e82549247b4426425ecdc43b60de64c3b023b244bec68c47d8",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T09:19:52Z",
+"reasons": [
+"big story: earthquake",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
+"title": "Scores killed as earthquake strikes mountainous Chinese region",
+"url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "0cfc2d5b3f99de04488cdf304f5562602262c81a041e7d27cd2f31ad2a1a26ef",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T14:56:59Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+"title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "1a9201ea25b7a23a6214c2fe9898c5e4da97039d3a41ece66489db1d0c79696c",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T09:54:09Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Nigeria's David \"Django\" Samuel has set his sights on becoming a PFL world champion after claiming the PFL Africa welterweight title with a victory over Angola's Shido \"Machine\" Esperança at BK Arena in Kigali on Saturday, December 12.",
+"title": "Samuel Targets Pfl World Title After Conquering Africa",
+"topic_hits": [
+"Kigali",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612140234.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "c258485a79a164fb4e591bce141a7b2dfcd65e3480ec9e4e522d675073d31016",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T04:50:32Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] The government is pursuing three initiatives to ensure reliable electricity supply to its mining sector as the country seeks to expand mineral processing, promote value addition and attract new investment, according to Rwanda Energy Group (REG).",
+"title": "Inside Rwanda's Push to Power Its Mining Ambitions",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612140021.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "c741cae5c47e634556533c2e5d923e07165b9b373f0a20a1616629012f7dcaf5",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T11:57:15Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[Leadership] Nigeria's mixed martial arts fighters dominated the 2026 Professional Fighters League (PFL) Africa Finals in Kigali, Rwanda, winning all three available championship belts and securing a combined prize purse of $300,000.",
+"title": "Nigeria Sweep All Titles At Pfl Africa Finals in Kigali",
+"topic_hits": [
+"Rwanda",
+"Kigali",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612140388.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "f125d98c1a546052df8b2767766decf2a10aa37190124ff8ebb3953aef993a98",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T10:37:11Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda Energy Group (REG) Women's Basketball Club maintained their impressive start to the 2026 FIBA Women's Basketball League Africa (WBLA) after cruising to a commanding 103-55 victory over Guinea's FireBall on Sunday, December 13.",
+"title": "Reg Cruise Past Fireball to Extend Unbeaten Start to Wbla",
+"topic_hits": [
+"Rwanda",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612140288.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "18efdf4400354e4c0b9b2a788ec4b686e1226ce5bac0e0785b2699bd7977bd8d",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T10:36:52Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] The Mastercard Foundation Scholars Program at the University of Rwanda has celebrated its second cohort of graduates, marking another milestone in efforts to expand access to higher education for young Africans who face socio-economic barriers.",
+"title": "Mastercard Foundation Scholars Program At University of Rwanda Celebrates Second Cohort of Graduates",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612140287.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "f771a37bd0800787a5e9368485497540bfa9bf44738bd9210432041f966b33e8",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T10:36:29Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] In 1994 and the months that followed, more than two million Rwandans fled to neighbouring countries. Rwanda knows from its own history what it means to stand at a border where no one is waiting to welcome you. That memory helps explain the country's refugee policy and should inform how…",
+"title": "Immigration Policy for People Forced to Flee",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612140286.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "0e7ab1947dbcd91adc9382b8f85447f822d38da4847b5e315b6e3eb4862bc65e",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T10:36:03Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] For generations, coffee farmers along the shores of Lake Kivu have relied on the crop to support their families and improve their livelihoods. Now, Rwanda is seeking to turn the coffee's geographical identity into an economic asset by securing special protection that could strengthen…",
+"title": "New Initiative to Unlock Niche Markets for Coffee",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612140285.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "2097ce28df59ff5abdc6589fe7fe70d5e3d03e507c650305b25d36f3d7948e60",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T09:53:14Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Found throughout Africa, these amazing primates come in up to 200 different species, varying in shape, colour, pattern and size. They inhabit forests, savannas, woodlands and even areas near towns and cities. Mostly tailed, these animals are very clever, well-groomed and have great…",
+"title": "There Is No Monkeying Around When It Comes to Extinction",
+"topic_hits": [
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612140233.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "a3a71163809c30951f6355beaf5cac4b53bd18f732b4ff7e4e866786a6df0d9b",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T09:52:30Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] D'Amour Munyamahoro and Kelly Shema were crowned men's champions in the opening round of the 2026/27 National Beach Volleyball Tour after defeating Burundi's Jordi Ishimwe and Brave Ndayishimiye in a thrilling three-set final at Kigali Eco-Park.",
+"title": "Munyamahoro, Shema Win First National Beach Volleyball Tour Title",
+"topic_hits": [
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612140232.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "654979fae9e4e00879e9425ad2cb94ca7a8963b0b186dbcb9c11043c435b429e",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T22:01:54Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Nigeria's David \"Django\" Samuel claimed the PFL Africa welterweight title after defeating Angola's Shido \"Machine\" Esperança by technical knockout (TKO) in the opening round of their final at BK Arena in Kigali on Saturday, December 12.",
+"title": "Samuel Stops Esperança to Claim Pfl Africa Title in Kigali",
+"topic_hits": [
+"Kigali",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612140816.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "8fafb605ab3983846b809008908dad449c02974179f63b5addee86d06a5e8eb1",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T07:27:43Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda U-17 national team head coach Jimmy Mulisa has started a series of weekend training camps as part of early preparations for the 2027 CAF U-17 Africa Cup of Nations (AFCON) finals in Morocco from April 17 to May 7, 2027.",
+"title": "Rwanda Begins Preps for Afcon U-17 Finals",
+"topic_hits": [
+"Rwanda",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612140143.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "0d9c0830a6539df4696d3a3310bc8d95f6e0d8de3d77c7c6fa9c421483102387",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T05:19:30Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] As Rwanda seeks to expand mineral processing and attract investment in value addition, the power utility has described three initiatives could improve reliable electricity supply to mining companies.",
+"title": "Three Initiatives That Could Improve Electricity Supply to Mining Companies",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612140087.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "3351c83f880deeb28f3e303fda56d60597769120150ef6e40deca7f9c1dfe1a2",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T05:19:27Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda has maintained its position among Africa's most visa-open countries, ranking jointly first in 2026 alongside The Gambia, Benin and Togo, all of which allow citizens of every African country to enter without a visa.",
+"title": "Rwanda Retains Top Spot in Africa Visa Openness",
+"topic_hits": [
+"Rwanda",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612140082.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "4e109e668d6b95b71a57e1aa27370a66e780cba64e5221ea4dc3d259fc82cc9c",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T05:19:25Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Ugandan singer Eddy Kenzo has been added to the lineup of the 2027 New Year Groove concert, replacing the late Jose Chameleone at the event scheduled for January 1 at BK Arena in Kigali.",
+"title": "Eddy Kenzo Replaces Chameleone On the Ben's Nu Year Groove Lineup",
+"topic_hits": [
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612140080.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "901114ca1de066125a9f3b8c1e9a2e4b35e7f13dfe350ef9f9779398250d2ac9",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T04:50:31Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Masaka Hospital, which serves as Kicukiro District Hospital, will relocate to another site as the existing premises are set to be taken over by the University Teaching Hospital of Kigali (CHUK).",
+"title": "Kicukiro to Get New District Hospital As CHUK Takes Over Masaka Facilities",
+"topic_hits": [
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612140020.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-14T22:16:47Z",
+"id": "ab8c2cd889cc069983b0eb1b22a5541c4cadd277a344514c4eaa34716408e525",
+"last_seen": "2026-12-14",
+"published": "2026-12-14T21:47:11Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Burundian midfielder Elie \"Eldinho\" Mokono scored the decisive goal as Rayon Sports FC defeated Kigali FC 1-0 at Kigali Pelé Stadium on Saturday, to keep pressure on level leaders Al Merrikh SC in the battle of the top of the BK Pro League",
+"title": "Eldinho Strikes As Rayon Sports Edge Kigali FC",
+"topic_hits": [
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612140814.html",
+"weight": 1
+}
+]
