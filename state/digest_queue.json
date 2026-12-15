@@ -1842,5 +1842,1219 @@
 ],
 "url": "https://allafrica.com/stories/202612140814.html",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-147899"
+],
+"cvss": 8.1,
+"epss": 0.00476,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2026-147899",
+"last_seen": "2026-12-15",
+"published": "2026-12-09T07:22:57Z",
+"reasons": [
+"CVSS 8.1",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect authorization in Glic in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to bypass system access restrictions into a privileged page via a crafted HTML page. (Chromium security severity: Medium)",
+"title": "CVE-2026-147899: Incorrect authorization in Glic in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147899",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150126"
+],
+"cvss": 9.6,
+"epss": 0.0047,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2026-150126",
+"last_seen": "2026-12-15",
+"published": "2026-12-14T22:19:16Z",
+"reasons": [
+"CVSS 9.6",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Authorization bypass through a user-controlled bucket name in the Edge CV Portal in AWS Defect Detection Application before commit d02a182b might allow an authenticated remote user to read and write objects in Amazon S3 buckets outside their use case, via a crafted S3 location. To remediate this…",
+"title": "CVE-2026-150126: Authorization bypass through a user-controlled bucket name in the Edge CV Portal in AWS Defect Detection Application before commit d02a182b…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150126",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150291"
+],
+"cvss": 9.9,
+"epss": 0.00606,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2026-150291",
+"last_seen": "2026-12-15",
+"published": "2026-12-14T22:19:17Z",
+"reasons": [
+"CVSS 9.9",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Reliance on a user-modifiable identity attribute in a security decision in the Edge CV Portal in AWS Defect Detection Application, on deployments where portal role registry enforcement is not enabled, might allow an authenticated remote user to obtain the portal administrator role across all use…",
+"title": "CVE-2026-150291: Reliance on a user-modifiable identity attribute in a security decision in the Edge CV Portal in AWS Defect Detection Application, on…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150291",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-124634"
+],
+"cvss": 8.8,
+"epss": 0.00361,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2026-124634",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T03:17:50Z",
+"reasons": [
+"CVSS 8.8",
+"matches Zyxel (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A buffer overflow vulnerability in the ZDP attribute processing function of Zyxel GS1900-8 switch firmware versions through 2.90(AAHH.3)C0 could allow an adjacent, LAN-based attacker to escalate privileges and potentially execute arbitrary commands on an affected device.",
+"title": "CVE-2026-124634: A buffer overflow vulnerability in the ZDP attribute processing function of Zyxel GS1900-8 switch firmware versions through 2.90(AAHH.3)C0…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124634",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Zyxel",
+"tier": 1,
+"vendor": "Zyxel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-135702"
+],
+"cvss": 9.1,
+"epss": 0.00282,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2026-135702",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T06:20:21Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apple (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Use of Less Trusted Source vulnerability in Ueberauth.Strategy.Apple in ueberauth ueberauth_apple allows an attacker with any Apple account to sign in under another user's email address via a forged user callback parameter. handle_callback!/1 in lib/ueberauth/strategy/apple.ex merges the user JSON…",
+"title": "CVE-2026-135702: Use of Less Trusted Source vulnerability in Ueberauth.Strategy.Apple in ueberauth ueberauth_apple allows an attacker with any Apple account…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135702",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apple",
+"tier": 2,
+"vendor": "Apple"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-118031"
+],
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2026-118031",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-15",
+"published": "2026-12-15T12:19:44Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing Authorization vulnerability in the security filter chain initialization in Apache Grails Spring Security from 7.0.0-M4 before 7.0.18, from 7.1.0 before 7.1.8, from 7.2.0 before 7.2.5, and from 8.0.0-M1 before 8.0.1 on embedded servlet containers allows an unauthenticated remote attacker to…",
+"title": "CVE-2026-118031: Missing Authorization vulnerability in the security filter chain initialization in Apache Grails Spring Security from 7.0.0-M4 before…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118031",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-129701"
+],
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2026-129701",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-15",
+"published": "2026-12-15T12:19:46Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper Verification of Cryptographic Signature vulnerability in the encrypted JWT support of Apache Grails Spring Security REST from 7.0.0-M4 through 7.0.17, from 7.1.0 through 7.1.7, from 7.2.0 through 7.2.4, and from 8.0.0-M1 through 8.0.0 allows an unauthenticated remote attacker who has the…",
+"title": "CVE-2026-129701: Improper Verification of Cryptographic Signature vulnerability in the encrypted JWT support of Apache Grails Spring Security REST from…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129701",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150196"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2026-150196",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T12:20:13Z",
+"reasons": [
+"CVSS 7.5",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains Exposed before 1.6.2 an SQL injection via string literals was possible on MySQL and MariaDB",
+"title": "CVE-2026-150196: In JetBrains Exposed before 1.6.2 an SQL injection via string literals was possible on MySQL and MariaDB",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150196",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150197"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2026-150197",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T12:20:13Z",
+"reasons": [
+"CVSS 7.5",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains Exposed before 1.6.2 an SQL injection was possible via query comment content",
+"title": "CVE-2026-150197: In JetBrains Exposed before 1.6.2 an SQL injection was possible via query comment content",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150197",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-151699"
+],
+"cvss": 8.9,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2026-151699",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T12:20:20Z",
+"reasons": [
+"CVSS 8.9",
+"matches N-able N-central (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A vulnerability in N-central that could allow an attacker to remotely execute commands on managed Windows devices when legacy API protections are not enabled.",
+"title": "CVE-2026-151699: A vulnerability in N-central that could allow an attacker to remotely execute commands on managed Windows devices when legacy API…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151699",
+"vendor_matches": [
+{
+"points": 2,
+"term": "N-central",
+"tier": 3,
+"vendor": "N-able"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-149121"
+],
+"cvss": 7.5,
+"epss": 0.01038,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2026-149121",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.5",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "rubengc GamiPress. The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to generic SQL Injection via the 'filter[date_query][before][relation]' parameter in all versions up to, and including, 8.2.3 due to insufficient…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-149121: gamipress gamipress Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149121"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2021-44971"
+],
+"cvss": 9.8,
+"epss": 0.0214,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2021-44971",
+"keyword_hits": [
+"RCE"
+],
+"last_seen": "2026-12-15",
+"published": "2026-12-15T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"RCE",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Tenda ac15_firmware. Multiple Tenda devices are affected by authentication bypass, such as AC15V1.0 Firmware V15.03.05.20_multi?AC5V1.0 Firmware V15.03.06.48_multi and so on. an attacker can obtain sensitive information, and even combine it with authenticated command injection to implement RCE.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2021-44971: Tenda ac15_firmware Incorrect Comparison",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2021-44971"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-143965"
+],
+"epss": 0.00427,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2026-143965",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-15",
+"published": "2026-12-15T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Track The Click Track The Click. Track The Click before 0.4.2 contains an unauthenticated stored cross-site scripting vulnerability that allows anonymous attackers to inject scripts by recording clicks with crafted target values. Attackers can submit a malicious URL to the public…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-143965: tracktheclick track_the_click Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143965"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-120523"
+],
+"cvss": 9.8,
+"epss": 0.00644,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2026-120523",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "userproplugin UserPro. The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.1.17 via the `form_role` parameter of the `wp_ajax_nopriv_userpro_fbconnect` AJAX action. This is due to missing…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-120523: userproplugin UserPro Improper Privilege Management",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120523"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-63645"
+],
+"epss": 0.01315,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2026-63645",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "openobserve openobserve. OpenObserve is a cloud-native observability platform. Prior to 0.90.3, OpenObserve registers the /config/runtime endpoint without authentication and serializes the complete server configuration after applying the hide_sensitive_fields keyword filter. The filter does not…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-63645: openobserve openobserve Exposure of Sensitive Information to an Unauthorized Actor",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63645"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-34065"
+],
+"epss": 0.02074,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "CVE-2025-34065",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-15",
+"published": "2026-12-14T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": ". An authentication bypass vulnerability exists in AVTECH IP camera, DVR, and NVR devices’ streamd web server. The strstr() function allows unauthenticated access to any request containing \"/nobody\" in the URL, bypassing login controls.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-34065: Authentication Bypass by Spoofing",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-34065"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "2e927337e3b29cfb36a8f26947cfd59b4975fdf303b6c09c6595be8fe7d8a63d",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-15",
+"published": "2026-12-15T16:00:30Z",
+"reasons": [
+"data breach",
+"matches Microsoft (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+"title": "Trend Micro discloses data breach after NemesIIS attacks",
+"url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "38dc9478f1aef5ea9e266232eb109bb5820286e931a1726e076f675c21f7d947",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-15",
+"published": "2026-12-15T07:29:12Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+"title": "Barnes & Noble discloses data breach exposing customer info",
+"url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "42cc723ec040cd5b592dac44b78a951c9bad5717b79218ab6df7cb0b68b71558",
+"keyword_hits": [
+"supply chain attack"
+],
+"last_seen": "2026-12-15",
+"published": "2026-12-15T12:54:33Z",
+"reasons": [
+"supply chain attack"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
+"title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+"url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "4a76176d86a7537f48b1cd55f956074763fe6fec0eec475a4911a6493d77622d",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-15",
+"published": "2026-12-15T12:28:46Z",
+"reasons": [
+"remote code execution",
+"matches Apple macOS (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
+"title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+"url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "macOS",
+"tier": 2,
+"vendor": "Apple"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "4c1d36aea44087c20d61ff57f8614c6a00bcf323c044613d7181dd1a7949be0a",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-15",
+"published": "2026-12-15T11:29:22Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
+"title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+"url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "a06abf8c6389a9e2ad62d60bf1a126e7e06f63216201e91fd974f8ebb7f98d6b",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T11:35:41Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Principles of Loop Engineering",
+"url": "https://jonathannen.com/principles-of-loop-engineering/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "0b68dce379ded6a0e65b7dfe8e79aacae6d33b93bb16cb2375e0d26744b97030",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T00:41:50Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+"url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "5550d3df23d46a72f07c5b429342e73605e94cdd2c383d7d1737e5c7aea98d66",
+"last_seen": "2026-12-15",
+"published": "2026-12-14T19:25:33Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Technical Review at Oxide",
+"url": "https://rfd.shared.oxide.computer/rfd/0801",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "323a56f964641aec423f52ed8b90c9dd5a39ed700ddbeb847997947dfd70de8f",
+"last_seen": "2026-12-15",
+"published": "2026-12-14T20:43:21Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+"url": "https://github.com/ds-kimi/keytremor",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "5cac950d6ff24757520f8db2f77191fe0255c8f2a24161550df7d927b1361892",
+"last_seen": "2026-12-15",
+"published": "2026-12-14T18:15:13Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "No home",
+"url": "https://ethanmarcotte.com/wrote/no-home/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "7162c934357252783bb23cca7ac8773da6424a52e9fb4b4b9cc1bb4c3d67e175",
+"last_seen": "2026-12-15",
+"published": "2026-12-14T19:14:50Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "I got hacked and now treat local security with more care",
+"url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "b94e607a52166daa103208cd46c337a5b887be675a4897b5ba4996028027cd1c",
+"last_seen": "2026-12-15",
+"published": "2026-12-14T18:00:33Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "I cut GTA Online loading times by 70% (2021)",
+"url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "9354d8889e9b53e59565c897f2a507a11f05c70c21a4e1ba8a4a36c3cde927e4",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T11:32:52Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+"title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "0306f000eacff58ae6c43f0aebd8ce1dd1b11cf123cc28df0e539894b14a1339",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T07:53:08Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
+"title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "d1f289d2996b59c68bace8c9663372d09bf94b0fc8189738d9093d1d85107e4d",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T11:19:06Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
+"title": "South Africa's poet laureate Wally Serote dies aged 82",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "590f9f83610a755d9634d87cbda2e034f9c78574ec099690bd363a8a74ab7e2c",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T10:23:00Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] The Paris Assize Court in France sentenced Safari Madjaliwa to 18 years in prison after finding him guilty of complicity in genocide and crimes against humanity committed during the 1994 Genocide against the Tutsi in Rwanda.",
+"title": "Safari Madjaliwa Handed 18-Year Sentence for Complicity in Genocide",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612150322.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "3047fd1b8e0209d71fe478670cc35664e1b8bedf0ddeba3b8ffac9fc8c78b1a9",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T10:22:24Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Last week, Rwanda walked into the United Nations Security Council with a file. Not a grievance, not a slogan, but a file: the names of FDLR commanders and their aliases, the numbers of the Congolese army regiments they operate beside, the operational area in Walikale where they do it…",
+"title": "A Peace Priced in Cobalt",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612150321.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "b5f2a6d19d8aa3585216773fe97565e10812b1df677f04fc835d3a25317869b3",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T10:19:51Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] The Congolese President Félix Tshisekedi's assertion that his country \"habours no hostile ambitions towards its neighbours\" has been challenged by the Rwandan government, which cited a record of inflammatory statements he made against Rwanda and its leadership, and the continued…",
+"title": "Tshisekedi's Claim DR Congo Has 'No Hostile Ambitions Towards Neighbours' Gets Fact-Checked",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612150317.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "b8541a54905733ffc58a6ce03a7f0b011e847de8788380be6a56cf5983531aa3",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T10:19:50Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda has renewed its appeal to the United Nations to make Kigali the permanent home of the archives of the International Criminal Tribunal for Rwanda (ICTR), pledging to cover the costs of transferring, preserving and managing the records.",
+"title": "Rwanda Makes Fresh Appeal for Transfer of ICTR Archives",
+"topic_hits": [
+"Rwanda",
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612150316.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "92eea2d0c46abc2eb56a2c73593caf29d64303683b6c5994f02b050f9d8a65fe",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T10:19:49Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] The International Monetary Fund (IMF) has approved the release of SDR26.433 million (about $35.7 million or Rwf52.6 billion) to Rwanda after completing the first review of the country's economic programme under the Extended Credit Facility (ECF).",
+"title": "Rwanda Secures $35.7 Million After IMF Review",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612150315.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "01803cc589f1f8a5bdc5196bb3dadcc34dc134334d43b1023427545de3dde274",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T05:17:17Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] The $61 million Kigali Eco-Park, comprising five restored wetlands covering 491 hectares across the city, has secured a management firm to oversee its operations and maintenance, Eugene Mutangana, Executive Secretary of the Rwanda Nature Foundation (RNF), has said.",
+"title": "$61 Million Kigali Eco-Park Gets Management",
+"topic_hits": [
+"Rwanda",
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612150081.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "2c440d9569b9c9f3c2af446c1ac90e9a490d496450992d675f4ba84a85b1d647",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T05:17:16Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda is set to benefit from up to $250 million in financing from the African Development Bank Group to accelerate green mobility and catalyse private investment.",
+"title": "Rwanda to Benefit From $250m AfDB Green Mobility Financing",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612150080.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "1ccd8187df89bc8f74a4df33aacc230d844d5dc951166aaa3a0601e09e845591",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T05:16:32Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda has called for stronger international cooperation to trace and recover assets illicitly acquired through corruption and other financial crimes, particularly those transferred abroad to conceal their origins.",
+"title": "Rwanda Seeks Tighter Regional Efforts to Recover Ill-Gotten Assets",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612150073.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "39f0e40d720037202a8e936893172afe74c293c956b548e4d82861769eda20fe",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T14:29:38Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[Capital FM] The Professional Fighters League (PFL) brought the PFL Africa 2026 Season Finals to Kigali's BK Arena, delivering a thrilling night of world-class MMA action as Africa's top fighters competed for championship titles (12 December 2026). The landmark event celebrated the growth and…",
+"title": "Nigeria Sweeps All Three Titles At Pfl Africa 2026 Finals in Kigali",
+"topic_hits": [
+"Kigali",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612150529.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "70ca3f9b1e7aad6142a103c018e25a2ae5c7767aa20570387eb212cfb0f81fd8",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T09:41:51Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Asman Ndikumana's second-half strike earned Police FC a crucial 1-0 victory over Gasogi United in the BK Pro League on Monday at Kigali Pelé Stadium.",
+"title": "Ndikumana Seals It for Police FC in Win Over Gasogi United",
+"topic_hits": [
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612150258.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-15T16:04:02Z",
+"id": "d80fda6359b40c8525c76eda11b6486d2f557d1e40d78f7577135f815f2d79ea",
+"last_seen": "2026-12-15",
+"published": "2026-12-15T09:42:24Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] When Lisa Ineza Umubyeyi boarded her flight to Germany this July, she expected to spend a few months in a classroom. She came home with a new language, a network of friends from around the world and a first-hand understanding of how international supply chains really work.",
+"title": "University of Kigali's Global Partnerships Open New Doors for Students, Strengthen International Academic Ties",
+"topic_hits": [
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612150259.html",
+"weight": 1
 }
 ]
