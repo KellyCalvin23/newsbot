@@ -4446,7 +4446,7 @@
 },
 {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-149559"
 ],
@@ -4464,7 +4464,8 @@
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
-"NVD"
+"NVD",
+"Zero Day Initiative"
 ],
 "summary": "VMware Workstation for Windows contains a reparse point abuse vulnerability in the HGFS shared folders feature. A malicious actor with non-administrative access to a virtual machine with a writable shared folder may be able to read, write, create or delete files on the host outside the shared…",
 "title": "CVE-2026-149559: VMware Workstation for Windows contains a reparse point abuse vulnerability in the HGFS shared folders feature",
@@ -4480,7 +4481,7 @@
 },
 {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-149560"
 ],
@@ -4498,7 +4499,8 @@
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
-"NVD"
+"NVD",
+"Zero Day Initiative"
 ],
 "summary": "VMware Workstation for Windows contains a local privilege escalation vulnerability in the VMware Authorization Service. A malicious actor with non-administrative local access to a Windows host may be able to escalate privileges to SYSTEM. VMware Workstation 26H1: fixed in 26H2",
 "title": "CVE-2026-149560: VMware Workstation for Windows contains a local privilege escalation vulnerability in the VMware Authorization Service",
@@ -4514,7 +4516,7 @@
 },
 {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-149561"
 ],
@@ -4532,7 +4534,8 @@
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
-"NVD"
+"NVD",
+"Zero Day Initiative"
 ],
 "summary": "VMware Workstation for Windows contains a local privilege escalation vulnerability in the VMware Authorization Service caused by the use of untrusted environment variables. A malicious actor with non-administrative local access to a Windows host may be able to escalate privileges to SYSTEM. VMware…",
 "title": "CVE-2026-149561: VMware Workstation for Windows contains a local privilege escalation vulnerability in the VMware Authorization Service caused by the use of…",
@@ -6001,10 +6004,11 @@
 },
 {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-73689"
 ],
+"cvss": 9.3,
 "epss": 0.00869,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-73689",
@@ -6015,6 +6019,7 @@
 "published": "2026-12-17T00:00:00Z",
 "reasons": [
 "new VulnCheck KEV",
+"CVSS 9.3",
 "unauthenticated",
 "capped: not on watchlist"
 ],
@@ -6023,6 +6028,7 @@
 "source": "VulnCheck KEV",
 "source_type": "vulncheck_kev",
 "sources": [
+"NVD",
 "VulnCheck KEV"
 ],
 "summary": "ICT Innovations ICTBroadcast. ICTBroadcast before 7.3.01 contains an unauthenticated SQL injection vulnerability in the response.php delivery and inbound webhook that allows remote attackers to read and modify the application database. The webhook requires no authentication and is protected only by…",
@@ -6615,6 +6621,2474 @@
 "Rwanda"
 ],
 "url": "https://allafrica.com/stories/202612170535.html",
+"weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-153135"
+],
+"cvss": 8.1,
+"epss": 0.00238,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-153135",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:23:37Z",
+"reasons": [
+"CVSS 8.1",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper privilege management in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium security severity: High)",
+"title": "CVE-2026-153135: Improper privilege management in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass web origin policy via…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153135",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-153155"
+],
+"cvss": 8.1,
+"epss": 0.00189,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-153155",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:23:39Z",
+"reasons": [
+"CVSS 8.1",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing authorization in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass site isolation via a crafted HTML page. (Chromium security severity: High)",
+"title": "CVE-2026-153155: Missing authorization in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153155",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-153272"
+],
+"cvss": 8.1,
+"epss": 0.00333,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-153272",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:23:53Z",
+"reasons": [
+"CVSS 8.1",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect authorization in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass system access restrictions via a crafted HTML page. (Chromium security severity: High)",
+"title": "CVE-2026-153272: Incorrect authorization in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153272",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-153277"
+],
+"cvss": 7.7,
+"epss": 0.00203,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-153277",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:23:54Z",
+"reasons": [
+"CVSS 7.7",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect authorization in TrustedWebActivities in Google Chrome on on Android prior to 159.0.8154.107 allowed a local attacker to bypass system access restrictions via a co-installed app. (Chromium security severity: High)",
+"title": "CVE-2026-153277: Incorrect authorization in TrustedWebActivities in Google Chrome on on Android prior to 159.0.8154.107 allowed a local attacker to bypass…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153277",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-153304"
+],
+"cvss": 8.1,
+"epss": 0.00346,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-153304",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:23:57Z",
+"reasons": [
+"CVSS 8.1",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper input validation in CustomTabs in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass site isolation via a crafted HTML page. (Chromium security severity: High)",
+"title": "CVE-2026-153304: Improper input validation in CustomTabs in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker who had…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153304",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-153319"
+],
+"cvss": 8.1,
+"epss": 0.0031,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-153319",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:23:59Z",
+"reasons": [
+"CVSS 8.1",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing authorization in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass site isolation via a crafted HTML page. (Chromium security severity: High)",
+"title": "CVE-2026-153319: Missing authorization in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153319",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-153324"
+],
+"cvss": 8.1,
+"epss": 0.00367,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-153324",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:24:00Z",
+"reasons": [
+"CVSS 8.1",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Type confusion in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to read memory outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+"title": "CVE-2026-153324: Type confusion in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to read memory outside the sandbox…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153324",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-115944"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-115944",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T16:18:14Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header fields. This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-115944: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115944",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-118362"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-118362",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T16:18:15Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header fields. This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-118362: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118362",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134653"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-134653",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T16:18:21Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive memory and CPU consumption in SpamAssassin, ending scans, stopping spamd and bypassing spam scanning, by sending a message with a To header field that SpamAssassin uses as a regular expression. This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3…",
+"title": "CVE-2026-134653: A remote attacker can cause excessive memory and CPU consumption in SpamAssassin, ending scans, stopping spamd and bypassing spam scanning…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134653",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134724"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-134724",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T16:18:21Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive memory and CPU consumption in SpamAssassin's learning and markup removal tools, stopping learning runs, by sending a message with an X-Spam-Prev- header field whose name SpamAssassin uses as a regular expression. This issue affects Apache SpamAssassin: from…",
+"title": "CVE-2026-134724: A remote attacker can cause excessive memory and CPU consumption in SpamAssassin's learning and markup removal tools, stopping learning…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134724",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134736"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-134736",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T16:18:21Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can tie up SpamAssassin's scanning processes and bypass spam scoring by sending a message with crafted header fields. This issue affects Apache SpamAssassin: from 3.3.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-134736: A remote attacker can tie up SpamAssassin's scanning processes and bypass spam scoring by sending a message with crafted header fields. …",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134736",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138548"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-138548",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T16:18:22Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker who can connect to spamd from a host that --allowed-ips does not allow can cause a denial of service in SpamAssassin's spamd daemon by opening connections to it. This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3…",
+"title": "CVE-2026-138548: A remote attacker who can connect to spamd from a host that --allowed-ips does not allow can cause a denial of service in SpamAssassin's…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138548",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-145765"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-145765",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T16:18:23Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can get DKIM author signature and welcomelist passes for forged mail in SpamAssassin by sending a message with a crafted DKIM signature. This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-145765: A remote attacker can get DKIM author signature and welcomelist passes for forged mail in SpamAssassin by sending a message with a crafted…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145765",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150048"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-150048",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T16:18:31Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin's spamd by sending a message with crafted Message-ID header fields. This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the…",
+"title": "CVE-2026-150048: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin's spamd by sending a message with crafted…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150048",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-115939"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-115939",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:19:16Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted body or headers. This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-115939: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted body…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115939",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-118416"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-118416",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:19:31Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted Received header field. This issue affects Apache SpamAssassin: from 3.0.2 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-118416: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118416",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-118473"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-118473",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:19:31Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted address header field. This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-118473: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118473",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-118980"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-118980",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:19:36Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin, when the ExtractText plugin is enabled, by sending a message with a crafted attachment. This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3. Users are recommended to upgrade to version…",
+"title": "CVE-2026-118980: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin, when the ExtractText plugin is enabled…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118980",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-119454"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-119454",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:19:40Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header field. This issue affects Apache SpamAssassin: from 3.1.2 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-119454: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119454",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-119455"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-119455",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:19:40Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption in SpamAssassin by sending a message with crafted header fields. This issue affects Apache SpamAssassin: from 3.1.2 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-119455: A remote attacker can cause excessive CPU consumption in SpamAssassin by sending a message with crafted header fields. This issue affects…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119455",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-119456"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-119456",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:19:40Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header. This issue affects Apache SpamAssassin: from 3.1.2 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-119456: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119456",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-119464"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-119464",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:19:40Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted HTML attribute. This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-119464: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted HTML…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119464",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120137"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-120137",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:06Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted HTML style. This issue affects Apache SpamAssassin: from 3.2.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-120137: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted HTML…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120137",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120181"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-120181",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:07Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption in SpamAssassin by sending a message with a crafted MIME part header. This issue affects Apache SpamAssassin: from 4.0.2 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-120181: A remote attacker can cause excessive CPU consumption in SpamAssassin by sending a message with a crafted MIME part header. This issue…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120181",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120183"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-120183",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:07Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted quoted-printable content. This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-120183: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120183",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134621"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-134621",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:25Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header field. This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-134621: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134621",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134723"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-134723",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:25Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header field. This issue affects Apache SpamAssassin: from 3.3.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-134723: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134723",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134737"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-134737",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:25Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU and memory consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted links. This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-134737: A remote attacker can cause excessive CPU and memory consumption and bypass of spam scoring in SpamAssassin by sending a message with…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134737",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137282"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-137282",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:25Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive memory consumption and bypass of spam scanning in SpamAssassin by sending a message with a crafted HTML part. This issue affects Apache SpamAssassin: from 3.2.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-137282: A remote attacker can cause excessive memory consumption and bypass of spam scanning in SpamAssassin by sending a message with a crafted…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137282",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137332"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-137332",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:25Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted MIME part header. This issue affects Apache SpamAssassin: from 3.1.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-137332: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted MIME…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137332",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137712"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-137712",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:25Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header fields. This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-137712: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137712",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137808"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-137808",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:25Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive memory consumption in SpamAssassin by sending crafted messages. This issue affects Apache SpamAssassin: from 3.4.2 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-137808: A remote attacker can cause excessive memory consumption in SpamAssassin by sending crafted messages. This issue affects Apache…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137808",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138116"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-138116",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:25Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header fields. This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-138116: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138116",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138228"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-138228",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:25Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can use SpamAssassin to flood DNS blocklists and other name servers with queries by sending a crafted message. This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-138228: A remote attacker can use SpamAssassin to flood DNS blocklists and other name servers with queries by sending a crafted message. This…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138228",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138233"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-138233",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:25Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive memory consumption in SpamAssassin by sending a message with crafted address header fields, where Bayes is in use. This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-138233: A remote attacker can cause excessive memory consumption in SpamAssassin by sending a message with crafted address header fields, where…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138233",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138234"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-138234",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:26Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive memory consumption in SpamAssassin by sending a message with crafted From header fields. This issue affects Apache SpamAssassin: from 4.0.2 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-138234: A remote attacker can cause excessive memory consumption in SpamAssassin by sending a message with crafted From header fields. This issue…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138234",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138260"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-138260",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:26Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU and memory consumption in SpamAssassin by sending a message with crafted MIME parts. This issue affects Apache SpamAssassin: from 3.4.3 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-138260: A remote attacker can cause excessive CPU and memory consumption in SpamAssassin by sending a message with crafted MIME parts. This issue…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138260",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138587"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-138587",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:26Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted HTML meta refresh tag. This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-138587: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted HTML…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138587",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138601"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-138601",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:26Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted address headers. This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-138601: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted address…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138601",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138680"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-138680",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:20:26Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted headers. This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-138680: A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138680",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152654"
+],
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-152654",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-17T20:18:28Z",
+"reasons": [
+"unauthenticated",
+"matches SonicWall (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant…",
+"title": "CVE-2026-152654: The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+"vendor_matches": [
+{
+"points": 3,
+"term": "SonicWall",
+"tier": 1,
+"vendor": "SonicWall"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155242"
+],
+"cvss": 9.6,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-155242",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T20:18:34Z",
+"reasons": [
+"CVSS 9.6",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+"title": "CVE-2026-155242: Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code outside the sandbox…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155242",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155243"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-155243",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T20:18:35Z",
+"reasons": [
+"CVSS 8.8",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Use after free in XML in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+"title": "CVE-2026-155243: Use after free in XML in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code inside the sandbox via a…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155243",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155247"
+],
+"cvss": 8.3,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-155247",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T20:18:35Z",
+"reasons": [
+"CVSS 8.3",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Use after free in Prerender in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+"title": "CVE-2026-155247: Use after free in Prerender in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the renderer process to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155247",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155248"
+],
+"cvss": 8.3,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-155248",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T20:18:35Z",
+"reasons": [
+"CVSS 8.3",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Use after free in FileSystem in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+"title": "CVE-2026-155248: Use after free in FileSystem in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the renderer process to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155248",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155249"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-155249",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T20:18:35Z",
+"reasons": [
+"CVSS 8.8",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Buffer overflow in Media in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+"title": "CVE-2026-155249: Buffer overflow in Media in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code inside the sandbox…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155249",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155253"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-155253",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T20:18:36Z",
+"reasons": [
+"CVSS 8.8",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Use after free in Browser in Google Chrome prior to 159.0.8154.112 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: High)",
+"title": "CVE-2026-155253: Use after free in Browser in Google Chrome prior to 159.0.8154.112 allowed a remote attacker leveraging social engineering to execute…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155253",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155254"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-155254",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T20:18:36Z",
+"reasons": [
+"CVSS 8.8",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Use after free in Layout in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+"title": "CVE-2026-155254: Use after free in Layout in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to potentially execute arbitrary code inside…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155254",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155255"
+],
+"cvss": 7.4,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-155255",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T20:18:36Z",
+"reasons": [
+"CVSS 7.4",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android prior to 159.0.8154.112 allowed a local attacker to potentially execute arbitrary code outside the sandbox via a co-installed app. (Chromium security severity: High)",
+"title": "CVE-2026-155255: Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android prior to 159.0.8154.112 allowed a local attacker…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155255",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152674"
+],
+"cvss": 8.6,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-152674",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T21:18:03Z",
+"reasons": [
+"CVSS 8.6",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect authorization in the identity provider group mapping feature of Loom for AWS before version 1.8.2 might allow an authenticated user with security administrator permissions to gain super administrator permissions for the deployment by creating or updating an identity provider…",
+"title": "CVE-2026-152674: Incorrect authorization in the identity provider group mapping feature of Loom for AWS before version 1.8.2 might allow an authenticated…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152674",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152992"
+],
+"cvss": 8.6,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-152992",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T21:18:03Z",
+"reasons": [
+"CVSS 8.6",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Authorization bypass through a user-controlled key in the resource group isolation feature of Loom for AWS before version 1.8.5 might allow an authenticated user to access resources that belong to other resource groups. Routes for group-scoped resources did not check whether the caller belonged to…",
+"title": "CVE-2026-152992: Authorization bypass through a user-controlled key in the resource group isolation feature of Loom for AWS before version 1.8.5 might allow…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152992",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152993"
+],
+"cvss": 8.3,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-152993",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T21:18:03Z",
+"reasons": [
+"CVSS 8.3",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Authorization bypass through a user-controlled key in the tool server credential storage feature of Loom for AWS before version 1.10.5 might allow an authenticated user with tool server write permissions to obtain, overwrite or delete the administrator API key of a tool server in another resource…",
+"title": "CVE-2026-152993: Authorization bypass through a user-controlled key in the tool server credential storage feature of Loom for AWS before version 1.10.5…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152993",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152994"
+],
+"cvss": 8.3,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-152994",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T21:18:03Z",
+"reasons": [
+"CVSS 8.3",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect authorization in multiple features of Loom for AWS before version 1.10.6 might allow an authenticated user to exceed their intended permissions. The affected features are identity providers, authorizers, tool server credentials, session logs, the skill registry, tool-call approvals and…",
+"title": "CVE-2026-152994: Incorrect authorization in multiple features of Loom for AWS before version 1.10.6 might allow an authenticated user to exceed their…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152994",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152996"
+],
+"cvss": 8.3,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-152996",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T21:18:04Z",
+"reasons": [
+"CVSS 8.3",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Cross-site scripting in the OAuth authorization endpoint handling of Loom for AWS before version 1.9.0 might allow a third party to run script in another user's browser session and obtain that user's Loom session tokens. This could occur if the third party controls the discovery document of a…",
+"title": "CVE-2026-152996: Cross-site scripting in the OAuth authorization endpoint handling of Loom for AWS before version 1.9.0 might allow a third party to run…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152996",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-154223"
+],
+"cvss": 8.2,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-154223",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T21:18:06Z",
+"reasons": [
+"CVSS 8.2",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Access of resource using incompatible type in the MQTT5 client in AWS aws-c-mqtt before 1.1.2 might allow a remote actor controlling an MQTT broker to crash the client application via a crafted acknowledgement packet. To remediate this issue, users should upgrade to aws-c-mqtt 1.1.2 or later, or to…",
+"title": "CVE-2026-154223: Access of resource using incompatible type in the MQTT5 client in AWS aws-c-mqtt before 1.1.2 might allow a remote actor controlling an…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154223",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-124075"
+],
+"cvss": 7.2,
+"epss": 0.00405,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-124075",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.2",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "coder426 Country and State Selection Addon for Gravity Forms. The Country and State Selection Addon for Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'input_.1 and input_.2' parameter in all versions up to, and including, 1.3 due to insufficient input…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-124075: coder426 gforms_addon_for_country_and_state_selection Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124075"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-66710"
+],
+"cvss": 8.1,
+"epss": 0.00294,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-66710",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "E2Pdf.com e2pdf. Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in E2Pdf.com e2pdf e2pdf allows PHP Local File Inclusion.This issue affects e2pdf: from n/a through 1.32.40.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-66710: e2pdf e2pdf Improper Control of Filename for Include/Require Statement in PHP Program",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66710"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-73690"
+],
+"cvss": 8.6,
+"epss": 0.00948,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-73690",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.6",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "ICT Innovations ICTBroadcast. ICTBroadcast before 7.3.01 contains a PHP code injection vulnerability in node.php and trunk.php that allows authenticated administrators to execute arbitrary PHP code. The multi-select flag fields gateway_flag and server_flag in node.php and service_flag in trunk.php…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-73690: Improper Control of Generation of Code",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73690"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-73691"
+],
+"cvss": 8.6,
+"epss": 0.03275,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-73691",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.6",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "ICT Innovations ICTBroadcast. ICTBroadcast before 7.3.01 contains an OS command injection vulnerability that allows authenticated administrators to execute arbitrary operating system commands. The campaign_id parameter of the campaign log viewer in log.php (action campaign_view) is placed without…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-73691: Improper Neutralization of Special Elements used in an OS Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73691"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-12934"
+],
+"epss": 0.00396,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2025-12934",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "beaverbuilder Beaver Builder Page Builder – Drag and Drop Website Builder. The Beaver Builder – WordPress Page Builder plugin for WordPress is vulnerable to unauthorized access and modification of data due to a missing capability check on the 'duplicate_wpml_layout' function in all versions up to…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-12934: fastlinemedia beaver_builder Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-12934"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-151070"
+],
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-151070",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "PHP PHP. MySQL string escaping bypass with the gb18030 charset can lead to SQL injection. The MySQL native driver (mysqlnd) does not escape a gb18030 lead byte that is not followed by a valid continuation, so the MySQL server can combine it with the backslash that PHP adds in front of a following…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-151070: PHP PHP Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151070"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2022-51036"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2022-51036",
+"keyword_hits": [
+"remote code execution",
+"unauthenticated"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-17T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"remote code execution",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Shenzhen Landray Software Co., Ltd. Landray Office Automation (OA). Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2022-51036: Landray landray_office_automation Improper Control of Generation of Code",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-51036"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-51936"
+],
+"epss": 0.0018,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-51936",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Zetetic SQLCipher. Zetetic SQLCipher before 4.15.0 allows SQL injection. The sqlcipher_export convenience function can be used to copy the contents of one attached database into another. It is most often used to convert between plaintext and encrypted databases. It needs to do dynamic schema…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-51936: zetetic sqlcipher Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-51936"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-132553"
+],
+"epss": 0.00279,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-132553",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-17T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Apple macOS (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following…",
+"title": "ZDI-26-1280: Apple macOS USD File Parsing Integer Overflow Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1280/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "macOS",
+"tier": 2,
+"vendor": "Apple"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-132552"
+],
+"epss": 0.01473,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-132552",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-17T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Apple macOS (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following…",
+"title": "ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "macOS",
+"tier": 2,
+"vendor": "Apple"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-132551"
+],
+"epss": 0.0127,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-132551",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-17T06:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Apple macOS (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following…",
+"title": "ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "macOS",
+"tier": 2,
+"vendor": "Apple"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-76430"
+],
+"epss": 0.00587,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-76430",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-17T06:00:00Z",
+"reasons": [
+"remote code execution"
+],
+"route": "digest",
+"score": 3,
+"source": "Zero Day Initiative",
+"source_type": "rss",
+"sources": [
+"Zero Day Initiative"
+],
+"summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The…",
+"title": "ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+"url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "acc652489f3aaf876406bb36e0e0ad2f08c15ddf2313682416b02e2d601b826b",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-17T20:19:23Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+"title": "Booking.com warns of third-party breach exposing ID verification data",
+"url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "79a745b8e4c37bbd8ec5af3afbdcee0e7e8d49fc665aee556531a680f94302ab",
+"keyword_hits": [
+"remote code execution",
+"unauthenticated"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-17T19:48:21Z",
+"reasons": [
+"remote code execution"
+],
+"route": "digest",
+"score": 3,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed…",
+"title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+"url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "493257218537c747ccba343b09b787ab89ce2718c93db4de0688874203111dbd",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T18:33:57Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Mistral 5 Nano and Flash",
+"url": "https://mistral.ai/news/mistral-5/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "74071a05ba873aa46612fd981562a6c7393ffee136fef6f079f56511f613379c",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T17:05:34Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Claude Conjectures",
+"url": "https://www.anthropic.com/conjectures",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "b7af7684939ce0692fcda65e20d32b7af0d3bb2d62b05c9eee15ee2f7bd28843",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T18:53:47Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Internet Friends",
+"url": "https://xkcd.com/3338/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "b6fec29eeabad95d27d27b3533fb23360bc69d643b0fe8df68f2101b07ced587",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T05:55:27Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Reflections on xkcd's “Internet Friends”",
+"url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "6b0b1ce1377eb69e8f60b1db85241e72de9ba6d550ed74ec974916abcacfffff",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T20:20:31Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Sahel region countries are changing their alliances with Western powers.",
+"title": "Iranian FM visits western Africa to build trade and security relations",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
 "weight": 1
 }
 ]
