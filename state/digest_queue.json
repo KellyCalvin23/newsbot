@@ -1,1 +1,392 @@
-[]
+[
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-107101"
+],
+"cvss": 9.2,
+"epss": 0.00699,
+"first_seen": "2026-12-17T13:41:17Z",
+"id": "CVE-2026-107101",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.2",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": ". An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-107101: Authentication Bypass by Spoofing",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-13403"
+],
+"cvss": 10.0,
+"epss": 0.00679,
+"first_seen": "2026-12-17T13:41:17Z",
+"id": "CVE-2026-13403",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 10.0",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": ". An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-13403: Server-Side Request Forgery",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+},
+{
+"category": "security",
+"coverage_count": 2,
+"first_seen": "2026-12-17T13:41:17Z",
+"id": "449da64ddc5d9935fe23343509ef12c9dc993d6011b7e0f203d177d05dca9b60",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T08:47:35Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"Hacker News",
+"The Hacker News"
+],
+"summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week…",
+"tags": [
+"hn"
+],
+"title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+"url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+"weight": 3
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-17T13:41:17Z",
+"id": "fbda13eea6a1550076d2df577c31f9979dd4e0c8b096bc8a1979411629eafef4",
+"keyword_hits": [
+"actively exploited"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-17T07:14:15Z",
+"reasons": [
+"actively exploited"
+],
+"route": "digest",
+"score": 3,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were…",
+"title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+"url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-17T13:41:17Z",
+"id": "b38b6bbeff1e2a9a426281a50e9e66af84c072598741e5ecbd66b6112cefdf59",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-17T10:54:33Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
+"title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+"url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T13:41:17Z",
+"id": "1e46136f87c24c23f1951c22fac3a97ed813d1582180193bd4899af4f3fe8be9",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T09:18:12Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+"url": "https://news.ycombinator.com/item?id=50933107",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T13:41:17Z",
+"id": "3870013fcff7b3f5d6d388453c8e72ba49a4a2f7ee6ed4a4cb2900b9e94e9d5d",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T22:05:48Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Windscribe Is Leaving Canada",
+"url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T13:41:17Z",
+"id": "b0c137da1fa3290bef825d5c7262eeee151552c7b7fad7de49360a15c66b51b4",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T00:04:32Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Linux privilege escalation on every kernel from v4.20",
+"url": "https://seclists.org/oss-sec/2026/q4/1214",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T13:41:17Z",
+"id": "78a46a3b49b6cdc81eeeeed074bbfa958e23b3d773fc9fddbf0e573d824112de",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T23:02:25Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Show HN: I'm 80 and built a wisdom playground with AI",
+"url": "https://wisdomtable.ai/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T13:41:17Z",
+"id": "d477553fbd663e8933341592ea4e9f6617270fe294ef09f9204ebba6123489fb",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T20:07:25Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Gemini Live 1 and Gemini Live Duplex 1",
+"url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-17T13:41:17Z",
+"id": "4c9d81c1b6a4a648dd85c63bb6ef20d9b7bc09f788e432d35da27bdad7d67a8a",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T10:55:00Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+"title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-17T13:41:17Z",
+"id": "1339e346c860a86a650bb52d0e5552cba4642b20e8d5afc56d10bf7b1c8bfe65",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T11:58:59Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] As Rwanda pursues its target of creating 1.25 million productive and decent jobs by 2029, greater coordination between government, financial institutions, businesses and development partners could help address persistent barriers to enterprise growth and employment creation.",
+"title": "Swisscontact Convenes Industry Leaders to Address Barriers to Business Growth in Rwanda",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612170363.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-17T13:41:17Z",
+"id": "59bf089f5080afe74a547ea038b137cee52081f8fa56deaf56f0acacf44da4c2",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T11:05:27Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rayon Sports striker Junior Herman Kameni has played down talk of a personal rivalry with APR FC captain Djibril Ouattara, insisting that the two West African forwards maintain a close relationship despite representing Rwanda's fiercest football rivals.",
+"title": "Kameni Plays Down Rivalry With 'Good Friend' Ouattara",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612170280.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-17T13:41:17Z",
+"id": "401f6f428f6079c4d79fe3c5bdc581ed2bde86bce671d2839a057b852ff9ca36",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T11:03:15Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] A wildlife conservation organisation has proposed extending its conservation activities to the flooded Masaka wetland in Kicukiro District, according to the Rwanda Nature Foundation (RNF).",
+"title": "Conservation, Ecotourism Plans Emerge for Flooded Masaka Wetland",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612170278.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-17T13:41:17Z",
+"id": "bd7b9423b67020210dc2041ab691ab61897c38ec3227251e47deb65e005e5a8b",
+"last_seen": "2026-12-17",
+"published": "2026-12-17T11:02:43Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] The number of male victims of child defilement in Rwanda rose by nearly 12 per cent in the 2025/2026, despite a four per cent decline in the overall number of recorded victims, according to the National Public Prosecution Authority (NPPA).",
+"title": "Child Defilement Declines, but More Boys Affected",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612170277.html",
+"weight": 1
+}
+]
