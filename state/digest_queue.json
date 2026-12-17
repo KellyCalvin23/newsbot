@@ -7202,12 +7202,13 @@
 "cve_ids": [
 "CVE-2026-152008"
 ],
+"cvss": 6.5,
 "first_seen": "2026-12-16T18:25:51Z",
 "id": "CVE-2026-152008",
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "published": "2026-12-16T17:17:57Z",
 "reasons": [
 "unauthenticated",
@@ -7238,12 +7239,13 @@
 "cve_ids": [
 "CVE-2026-152014"
 ],
+"cvss": 6.5,
 "first_seen": "2026-12-16T18:25:51Z",
 "id": "CVE-2026-152014",
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-17",
 "published": "2026-12-16T17:17:57Z",
 "reasons": [
 "unauthenticated",
@@ -7998,5 +8000,2277 @@
 ],
 "url": "https://allafrica.com/stories/202612160334.html",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-130292"
+],
+"cvss": 7.5,
+"epss": 0.00942,
+"first_seen": "2026-12-08T20:55:41Z",
+"id": "CVE-2026-130292",
+"last_seen": "2026-12-17",
+"published": "2026-12-08T18:21:56Z",
+"reasons": [
+"CVSS 7.5",
+"matches Microsoft Office (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"Microsoft MSRC",
+"NVD"
+],
+"summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+"title": "CVE-2026-130292: Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130292",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Office",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-123794"
+],
+"cvss": 9.8,
+"epss": 0.004,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-123794",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T12:17:43Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In Apache CXF, OAuthScopesFilter stored @Scopes rules by method name only, so overloaded or overridden JAX-RS resource methods could share one rule. As a result, a method requiring a privileged scope could be invoked with a token holding only a weaker scope. Users are recommended to upgrade to…",
+"title": "CVE-2026-123794: In Apache CXF, OAuthScopesFilter stored @Scopes rules by method name only, so overloaded or overridden JAX-RS resource methods could share…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123794",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-102482"
+],
+"cvss": 9.8,
+"epss": 0.00354,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-102482",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T13:17:44Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "When OAuth login is enabled, accounts provisioned from identity provider claims were not checked for conflicts with existing accounts. A user of the configured identity provider could be authenticated as an existing account. This issue affects Apache StreamPipes: from 0.97.0 before 0.99.0. Users…",
+"title": "CVE-2026-102482: When OAuth login is enabled, accounts provisioned from identity provider claims were not checked for conflicts with existing accounts. A…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102482",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-103240"
+],
+"cvss": 8.8,
+"epss": 0.00354,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-103240",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T13:17:45Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing Authorization vulnerability in the compact adapter API of Apache StreamPipes. An authenticated user with the privilege to create adapters, but without the privilege to manage pipelines, can create and start a pipeline by requesting that the adapter's data be persisted. This issue affects…",
+"title": "CVE-2026-103240: Missing Authorization vulnerability in the compact adapter API of Apache StreamPipes. An authenticated user with the privilege to create…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103240",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-104987"
+],
+"cvss": 9.1,
+"epss": 0.00454,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-104987",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T13:17:45Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper Neutralization of Special Elements in Data Query Logic vulnerability in Apache StreamPipes. This issue affects Apache StreamPipes: from 0.90.0 before 0.99.0. Users are recommended to upgrade to version 0.99.0, which fixes the issue.",
+"title": "CVE-2026-104987: Improper Neutralization of Special Elements in Data Query Logic vulnerability in Apache StreamPipes. This issue affects Apache…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104987",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-111983"
+],
+"cvss": 9.1,
+"epss": 0.00344,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-111983",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T13:17:45Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Access Control List bypass in Default RSS Generator in Apache JSPWIKI 2.12.5 and earlier and 3.0.0 on all platforms allows access to information that may bypass page level access control lists via the RSS and ATOM feeds (if enabled). Users are recommended to upgrade to version 2.12.6 or 3.0.1 which…",
+"title": "CVE-2026-111983: Access Control List bypass in Default RSS Generator in Apache JSPWIKI 2.12.5 and earlier and 3.0.0 on all platforms allows access to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111983",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-123795"
+],
+"cvss": 9.1,
+"epss": 0.00476,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-123795",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T13:17:46Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In Apache CXF, ClaimsAuthorizingInterceptor stored @Claim rules by method name only, and recorded an empty rule for every method without a @Claim annotation. As a result, an unannotated overload could remove the claim requirements of an annotated method with the same name, and @Claim annotations…",
+"title": "CVE-2026-123795: In Apache CXF, ClaimsAuthorizingInterceptor stored @Claim rules by method name only, and recorded an empty rule for every method without a…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123795",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-126696"
+],
+"cvss": 7.5,
+"epss": 0.00455,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-126696",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T13:17:46Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "When Apache CXF reads a multipart message, such as a SOAP message with attachments or an MTOM message, it searches the body for the MIME boundary named in the message. The time this search takes grows with the length of the boundary multiplied by the size of the body. CXF did not limit the…",
+"title": "CVE-2026-126696: When Apache CXF reads a multipart message, such as a SOAP message with attachments or an MTOM message, it searches the body for the MIME…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126696",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140278"
+],
+"cvss": 7.5,
+"epss": 0.0031,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-140278",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T13:17:48Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In Apache Airflow, logout revoked only one of several same-named `_token` cookies set at different paths (for example after a deployment moved from / to a subpath). An attacker who already held the other token kept API access after the user logged out, until that token expired. This is an…",
+"title": "CVE-2026-140278: In Apache Airflow, logout revoked only one of several same-named `_token` cookies set at different paths (for example after a deployment…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140278",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140279"
+],
+"cvss": 7.5,
+"epss": 0.00378,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-140279",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T13:17:48Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In Apache Airflow, when the periodic revoked-token cleanup ran within `[api_auth] jwt_leeway` (default 10 seconds) of a logged-out token's expiry, the API accepted that token again. Anyone holding a copy of a user's token after logout could use it to get a new token without signing in. Users are…",
+"title": "CVE-2026-140279: In Apache Airflow, when the periodic revoked-token cleanup ran within `[api_auth] jwt_leeway` (default 10 seconds) of a logged-out token's…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140279",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-141273"
+],
+"cvss": 9.1,
+"epss": 0.00255,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-141273",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T13:17:48Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "When a SOAP endpoint’s WS-SecurityPolicy contains a SamlToken assertion but no Transport, Symmetric or Asymmetric binding, Apache CXF validates the SAML assertion without applying the configured audience restriction checks, the SAML OneTimeUse replay cache, or certificate revocation checking. As a…",
+"title": "CVE-2026-141273: When a SOAP endpoint’s WS-SecurityPolicy contains a SamlToken assertion but no Transport, Symmetric or Asymmetric binding, Apache CXF…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141273",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-145151"
+],
+"cvss": 9.8,
+"epss": 0.00395,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-145151",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T13:17:50Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In Apache CXF, the OAuth2 DefaultEncryptingOAuthDataProvider and DefaultEncryptingCodeDataProvider, and JoseSessionTokenProvider, serialize token, authorization code and session state using separator characters without escaping the values. A user whose login name contains one of these characters…",
+"title": "CVE-2026-145151: In Apache CXF, the OAuth2 DefaultEncryptingOAuthDataProvider and DefaultEncryptingCodeDataProvider, and JoseSessionTokenProvider, serialize…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145151",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146495"
+],
+"cvss": 9.8,
+"epss": 0.00395,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-146495",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T13:17:51Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Apache CXF's wsdl2java tool (and the cxf-codegen-plugin Maven plugin) did not escape several values taken from the input WSDL before writing them into Java string literals and annotation values in the generated source. A WSDL author could include a double quote, a \\u0022 unicode escape or a line…",
+"title": "CVE-2026-146495: Apache CXF's wsdl2java tool (and the cxf-codegen-plugin Maven plugin) did not escape several values taken from the input WSDL before…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146495",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-46742"
+],
+"cvss": 8.1,
+"epss": 0.00517,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-46742",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T13:17:55Z",
+"reasons": [
+"CVSS 8.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper Neutralization of Special Elements in Data Query Logic vulnerability. Authenticated users could exploit a query injection issue in the Apache StreamPipes data explorer, where untrusted REST query parameters were insufficiently neutralized before being incorporated into `GROUP BY` clauses…",
+"title": "CVE-2026-46742: Improper Neutralization of Special Elements in Data Query Logic vulnerability. Authenticated users could exploit a query injection issue…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-46742",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-53443"
+],
+"cvss": 9.1,
+"epss": 0.0036,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-53443",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T13:17:55Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Non-admin users can trigger system reset via the API. This issue affects Apache StreamPipes: from 0.69.0 through 0.98.0. Users are recommended to upgrade to version 0.99.0, which fixes the issue.",
+"title": "CVE-2026-53443: Non-admin users can trigger system reset via the API. This issue affects Apache StreamPipes: from 0.69.0 through 0.98.0. Users are…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53443",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-63049"
+],
+"cvss": 8.8,
+"epss": 0.00324,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-63049",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T13:17:56Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing object-level authorization vulnerability in Apache StreamPipes Data Lake measurement writes allows an authenticated user with dataset write privileges to write data into measurements they do not have access to. This issue affects Apache StreamPipes: from 0.98.0 before 0.99.0. Users are…",
+"title": "CVE-2026-63049: Missing object-level authorization vulnerability in Apache StreamPipes Data Lake measurement writes allows an authenticated user with…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63049",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137659"
+],
+"cvss": 7.2,
+"epss": 0.00391,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-137659",
+"last_seen": "2026-12-17",
+"published": "2026-12-14T18:19:48Z",
+"reasons": [
+"CVSS 7.2",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The fix for CVE-2026-40961 in Apache Airflow was incomplete. is_safe_url, which checks the post-login redirect target, still accepted scheme-prefixed triple-slash targets (http:///host) and double-encoded backslash targets, and the login endpoints then redirected to the original, unvalidated value…",
+"title": "CVE-2026-137659: The fix for CVE-2026-40961 in Apache Airflow was incomplete",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137659",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-113467"
+],
+"cvss": 7.5,
+"epss": 0.00592,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-113467",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T12:19:43Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect Authorization (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy (grails-datamapping-core, grails-data-hibernate5-core and grails-data-hibernate7-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through 7.2.4, and 8.0.0-M1 through 8.0.0 on all…",
+"title": "CVE-2026-113467: Incorrect Authorization (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy (grails-datamapping-core, grails-data-hibernate5-core…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113467",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-113634"
+],
+"cvss": 9.1,
+"epss": 0.00542,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-113634",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T12:19:43Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect Authorization (tenant isolation bypass) in GORM for Hibernate DISCRIMINATOR multi-tenancy (grails-data-hibernate5-core and grails-data-hibernate7-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through 7.2.4, and 8.0.0-M1 through 8.0.0 on all platforms allows a…",
+"title": "CVE-2026-113634: Incorrect Authorization (tenant isolation bypass) in GORM for Hibernate DISCRIMINATOR multi-tenancy (grails-data-hibernate5-core and…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113634",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-113635"
+],
+"cvss": 7.5,
+"epss": 0.00611,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-113635",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T12:19:43Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect Authorization (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy (grails-datamapping-core, grails-data-hibernate5-core and grails-data-hibernate7-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through 7.2.4, and 8.0.0-M1 through 8.0.0 on all…",
+"title": "CVE-2026-113635: Incorrect Authorization (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy (grails-datamapping-core, grails-data-hibernate5-core…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113635",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-113636"
+],
+"cvss": 9.1,
+"epss": 0.00542,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-113636",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T12:19:43Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Authorization Bypass Through User-Controlled Key (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy lookups by id (grails-datamapping-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through 7.2.4, and 8.0.0-M1 through 8.0.0 on all platforms allows a remote…",
+"title": "CVE-2026-113636: Authorization Bypass Through User-Controlled Key (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy lookups by id…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113636",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138230"
+],
+"cvss": 7.5,
+"epss": 0.00588,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-138230",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T12:19:51Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Inefficient Algorithmic Complexity vulnerability in the JSON parsing of Apache Grails Web Common, which request.JSON and JSON.parse use, from 7.0.0-M4 through 7.0.17, from 7.1.0-RC1 through 7.1.7, from 7.2.0 through 7.2.4, and from 8.0.0-M1 through 8.0.0 allows a remote attacker to hold a request…",
+"title": "CVE-2026-138230: Inefficient Algorithmic Complexity vulnerability in the JSON parsing of Apache Grails Web Common, which request.JSON and JSON.parse use…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138230",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138232"
+],
+"cvss": 7.5,
+"epss": 0.00588,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-138232",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T12:19:51Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Inefficient Algorithmic Complexity vulnerability in the data binding and validation of Apache Grails (grails-databinding-core, grails-web-databinding, grails-controllers and grails-datamapping-validation) from 7.0.0-M4 through 7.0.17, from 7.1.0-RC1 through 7.1.7, from 7.2.0 through 7.2.4, and from…",
+"title": "CVE-2026-138232: Inefficient Algorithmic Complexity vulnerability in the data binding and validation of Apache Grails (grails-databinding-core…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138232",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138316"
+],
+"cvss": 7.5,
+"epss": 0.00588,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-138316",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T12:19:51Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Inefficient Algorithmic Complexity vulnerability in the data binding of Apache Grails Databinding Core from 7.0.0-M4 through 7.0.17, from 7.1.0-RC1 through 7.1.7, from 7.2.0 through 7.2.4, and from 8.0.0-M1 through 8.0.0 allows a remote attacker to hold a request thread for seconds per request, and…",
+"title": "CVE-2026-138316: Inefficient Algorithmic Complexity vulnerability in the data binding of Apache Grails Databinding Core from 7.0.0-M4 through 7.0.17, from…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138316",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-93663"
+],
+"cvss": 9.1,
+"epss": 0.00848,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-93663",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T12:20:31Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper Neutralization of Special Elements in Data Query Logic (NoSQL operator injection) in GORM for MongoDB query handling (grails-data-mongodb-bson and grails-data-mongodb-core) in Apache Grails 7.0.0 through 7.0.16, 7.1.0-RC1 through 7.1.6, 7.2.0 through 7.2.3, and 8.0.0-M1 through 8.0.0-M6 on…",
+"title": "CVE-2026-93663: Improper Neutralization of Special Elements in Data Query Logic (NoSQL operator injection) in GORM for MongoDB query handling…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93663",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-118580"
+],
+"cvss": 9.1,
+"epss": 0.00392,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-118580",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T17:17:49Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper neutralization of whitespace vulnerability in Apache Tomcat allowed the LockoutRealm to be bypassed. This issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124. The following versions were EOL at the time the CVE was…",
+"title": "CVE-2026-118580: Improper neutralization of whitespace vulnerability in Apache Tomcat allowed the LockoutRealm to be bypassed. This issue affects Apache…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118580",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-132614"
+],
+"cvss": 7.5,
+"epss": 0.00399,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-132614",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T17:17:49Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing release of resource after effective lifetime vulnerability in Apache Tomcat enables DoS via connection exhaustion when HTTP/2 sendfile is used. This issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.19 through 9.0.124. Users are…",
+"title": "CVE-2026-132614: Missing release of resource after effective lifetime vulnerability in Apache Tomcat enables DoS via connection exhaustion when HTTP/2…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132614",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-133868"
+],
+"cvss": 7.5,
+"epss": 0.0038,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-133868",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T17:17:50Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing release of memory after effective lifetime vulnerability in Apache Tomcat. This issue affects Apache Tomcat: from 11.0.0-M26 through 11.0.29, from 10.1.30 through 10.1.62, 9.0.95 through 9.0.124. Users are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125 which fix the issue.",
+"title": "CVE-2026-133868: Missing release of memory after effective lifetime vulnerability in Apache Tomcat. This issue affects Apache Tomcat: from 11.0.0-M26…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133868",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-135281"
+],
+"cvss": 9.1,
+"epss": 0.00369,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-135281",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T17:17:51Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Buffer under-read vulnerability in Apache Tomcat meant that a large non-blocking write could result in the response body being split between the current request and the next request received on that connection leading most likely to failure of the second request and possibly leakage of data from…",
+"title": "CVE-2026-135281: Buffer under-read vulnerability in Apache Tomcat meant that a large non-blocking write could result in the response body being split…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135281",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-135329"
+],
+"cvss": 9.1,
+"epss": 0.00387,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-135329",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T17:17:51Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Inconsistent interpretation of HTTP requests ('HTTP Request/Response smuggling') vulnerability in Apache Tomcat's AJP connector. This issue affects Apache Tomcat: from 11.0.0-M1 through 11.2.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124. The following versions were EOL at the…",
+"title": "CVE-2026-135329: Inconsistent interpretation of HTTP requests ('HTTP Request/Response smuggling') vulnerability in Apache Tomcat's AJP connector. This…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135329",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-135902"
+],
+"cvss": 9.8,
+"epss": 0.00448,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-135902",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T17:17:51Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect implementation of authentication algorithm vulnerability in Apache Tomcat allowed authentication bypass when invalidAuthenticationWhenDeny was configured on a request filter valve. This issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M5 through 10.1.62, from…",
+"title": "CVE-2026-135902: Incorrect implementation of authentication algorithm vulnerability in Apache Tomcat allowed authentication bypass when…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135902",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-136767"
+],
+"cvss": 9.8,
+"epss": 0.0038,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-136767",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T17:17:51Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Inconsistent interpretation of HTTP requests ('HTTP Request/Response smuggling') vulnerability in Apache Tomcat due to processing a bare LF. This issue affects Apache Tomcat: from 11.0.0-M20 through 11.0.29, from 10.1.24 through 10.1.62, from 9.0.89 through 9.0.124. Users are recommended to upgrade…",
+"title": "CVE-2026-136767: Inconsistent interpretation of HTTP requests ('HTTP Request/Response smuggling') vulnerability in Apache Tomcat due to processing a bare…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136767",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-136989"
+],
+"cvss": 9.8,
+"epss": 0.00423,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-136989",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T17:17:52Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect object recycling and re-use vulnerability in Apache Tomcat when an HTTP/2 stream is closed during async processing can lead to request/response mix-up. This issue affects Apache Tomcat: from 11.0.0-M23 through 11.0.29, from 10.1.27 through 10.1.62, from 9.0.92 through 9.0.124. Users are…",
+"title": "CVE-2026-136989: Incorrect object recycling and re-use vulnerability in Apache Tomcat when an HTTP/2 stream is closed during async processing can lead to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136989",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-94232"
+],
+"cvss": 9.8,
+"epss": 0.00279,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-94232",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T17:17:59Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper input validation vulnerability in Apache Tomcat due to incomplete fix for CVE-2026-65637. This issue affects Apache Tomcat: from 11.0.25 through 11.0.29, from 10.1.58 through 10.1.62, from 9.0.121 through 9.0.124. Users are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125…",
+"title": "CVE-2026-94232: Improper input validation vulnerability in Apache Tomcat due to incomplete fix for CVE-2026-65637. This issue affects Apache Tomcat…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94232",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137115"
+],
+"cvss": 9.1,
+"epss": 0.00387,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-137115",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T18:17:52Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing release of memory after effective lifetime vulnerability in Apache Tomcat caused by incorrect processing of the request URL during an asynchronous dispatch. This issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M22 through 9.0.124. The…",
+"title": "CVE-2026-137115: Missing release of memory after effective lifetime vulnerability in Apache Tomcat caused by incorrect processing of the request URL during…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137115",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137599"
+],
+"cvss": 7.5,
+"epss": 0.00423,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-137599",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T18:17:52Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Inefficient Algorithmic Complexity vulnerability in Apache Tomact when normalizing the context path after a call to AsyncContext.dispatch() could trigger a DoS. This issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124,. The…",
+"title": "CVE-2026-137599: Inefficient Algorithmic Complexity vulnerability in Apache Tomact when normalizing the context path after a call to AsyncContext.dispatch()…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137599",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137918"
+],
+"cvss": 7.5,
+"epss": 0.00435,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-137918",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T18:17:52Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing release of memory after effective lifetime vulnerability in Apache Tomcat. This issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0-M14 through 9.0.124, from 8.5.9 through 8.5.100. Users are recommended to upgrade to version 11.0.30…",
+"title": "CVE-2026-137918: Missing release of memory after effective lifetime vulnerability in Apache Tomcat. This issue affects Apache Tomcat: from 11.0.0-M1…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137918",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138046"
+],
+"cvss": 9.8,
+"epss": 0.00507,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-138046",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T18:17:53Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Authentication bypass using an alternate path or channel vulnerability in Apache Tomcat processing requests with a trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses exact-path and extension constraints. This issue affects Apache Tomcat: from 11.0.1 through 11.0.29, from 10.1.32 through…",
+"title": "CVE-2026-138046: Authentication bypass using an alternate path or channel vulnerability in Apache Tomcat processing requests with a trailing slash on WebDAV…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138046",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140028"
+],
+"cvss": 9.1,
+"epss": 0.0021,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-140028",
+"last_seen": "2026-12-17",
+"published": "2026-12-15T18:17:53Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper enforcement of message integrity during transmission in a communication channel vulnerability in Apache Tomcat allowed unencrypted cluster messages to be processed when TLS encryption and multicast membership was configured. This issue affects Apache Tomcat: from 11.0.28 through 11.0.29…",
+"title": "CVE-2026-140028: Improper enforcement of message integrity during transmission in a communication channel vulnerability in Apache Tomcat allowed unencrypted…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140028",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-153185"
+],
+"cvss": 8.8,
+"epss": 0.00401,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-153185",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:23:43Z",
+"reasons": [
+"CVSS 8.8",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+"title": "CVE-2026-153185: Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153185",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-145930"
+],
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-145930",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T16:19:03Z",
+"reasons": [
+"matches Linux kernel (Tier 2)",
+"topic: Docker"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD",
+"The Hacker News"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked() copies into the open record by cloning space with tls_clone_plaintext_msg() and filling it with sk_msg_memcopy_from_iter(), which starts at sg.curr and…",
+"title": "CVE-2026-145930: In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning…",
+"topic_hits": [
+"Docker"
+],
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145930",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146799"
+],
+"cvss": 6.9,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-146799",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-16T21:21:38Z",
+"reasons": [
+"unauthenticated",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Joomla Extension - joomboost.com - Missing authorization and open redirect in clear cache task in Easy Local Google Fonts plugin 1.0.0-6.0.1 - The clear cache task lacked authorization and CSRF token checks and did not validate its return URL, allowing unauthenticated attackers to empty the font…",
+"title": "CVE-2026-146799: Joomla Extension - joomboost.com - Missing authorization and open redirect in clear cache task in Easy Local Google Fonts plugin…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146799",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-149393"
+],
+"cvss": 5.3,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-149393",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-16T21:21:41Z",
+"reasons": [
+"unauthenticated",
+"matches SonicWall (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Generation of Error Message Containing Sensitive Information Vulnerability in the SonicWall Email Security Capture ATP console allows a remote unauthenticated attacker to obtain Capture ATP component version information and backend error details.",
+"title": "CVE-2026-149393: Generation of Error Message Containing Sensitive Information Vulnerability in the SonicWall Email Security Capture ATP console allows a…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149393",
+"vendor_matches": [
+{
+"points": 3,
+"term": "SonicWall",
+"tier": 1,
+"vendor": "SonicWall"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-149930"
+],
+"cvss": 7.3,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-149930",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T21:21:41Z",
+"reasons": [
+"CVSS 7.3",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper neutralization of special elements used in an OS command in the external alias argument handling in AWS CLI before 1.46.3 and 2.x before 2.39.2 on Windows might allow a context-dependent actor to execute arbitrary commands with the privileges of the local user via a crafted alias argument…",
+"title": "CVE-2026-149930: Improper neutralization of special elements used in an OS command in the external alias argument handling in AWS CLI before 1.46.3 and 2.x…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149930",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-154431"
+],
+"cvss": 6.9,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-154431",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-16T21:22:28Z",
+"reasons": [
+"unauthenticated",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Hono before 4.13.26, and @hono/aws-lambda and @hono/lambda-edge before 1.0.3, contain a path confusion vulnerability that allows remote unauthenticated attackers to alter request routing by injecting characters into the Host header. Attackers can send a Host value like x/admin# through an…",
+"title": "CVE-2026-154431: Hono before 4.13.26, and @hono/aws-lambda and @hono/lambda-edge before 1.0.3, contain a path confusion vulnerability that allows remote…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154431",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-149325"
+],
+"cvss": 7.0,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-149325",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T22:22:13Z",
+"reasons": [
+"CVSS 7.0",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Joomla Extension - joomunited.com - CSRF in cloud connection through static nonce in Dropfiles extension 1.0.0-6.5.18 - The nonce protecting the Google Drive, Dropbox and OneDrive connection links was a static value identical on every site, allowing attackers to connect the cloud storage of a site…",
+"title": "CVE-2026-149325: Joomla Extension - joomunited.com - CSRF in cloud connection through static nonce in Dropfiles extension 1.0.0-6.5.18 - The nonce…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149325",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-153332"
+],
+"cvss": 6.7,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-153332",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T22:22:20Z",
+"reasons": [
+"matches Azure (Tier 3)",
+"topic: Kubernetes"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A security issue was discovered in @kubernetes/client-node version 2.0.2 where the legacy gcp and azure kubeconfig auth-provider authenticators bypass the opt-in, defense-in-depth ExecCredentialPluginPolicy (DenyAll or Allowlist). Kubeconfigs are normally trusted executable input, and default…",
+"title": "CVE-2026-153332: A security issue was discovered in @kubernetes/client-node version 2.0.2 where the legacy gcp and azure kubeconfig auth-provider…",
+"topic_hits": [
+"Kubernetes"
+],
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153332",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Azure",
+"tier": 3,
+"vendor": "Azure"
+},
+{
+"points": 2,
+"term": "Google Cloud",
+"tier": 3,
+"vendor": "Google Cloud"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-154639"
+],
+"cvss": 8.4,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-154639",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T22:22:28Z",
+"reasons": [
+"CVSS 8.4",
+"matches Apache ActiveMQ (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Source review identified potential unauthorized cross-namespace actions in ActiveMQ Artemis Operator's scaledown controller. Tenant-controlled annotations can select a StatefulSet in another namespace and cause RBAC writes or drain Pod creation there. Under additional cleanup conditions, the path…",
+"title": "CVE-2026-154639: Source review identified potential unauthorized cross-namespace actions in ActiveMQ Artemis Operator's scaledown controller",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154639",
+"vendor_matches": [
+{
+"points": 2,
+"term": "ActiveMQ",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-148886"
+],
+"cvss": 7.1,
+"epss": 0.00872,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-148886",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "open-emr openemr. OpenEMR before 8.6.0 contains a missing authorization vulnerability in portal/lib/download_template.php, which checks patients/docs access and pid equality but does not enforce the active patient's squad restriction before rendering document templates. Authenticated staff users…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-148886: open-emr openemr Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148886"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-10180"
+],
+"cvss": 6.3,
+"epss": 0.01155,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-10180",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "trendnet tew-432brp. A vulnerability has been found in TRENDnet TEW-432BRP 3.10B20. Impacted is the function formSysCmd of the file /goform/formSysCmd. Such manipulation of the argument sysCmd leads to command injection. It is possible to launch the attack remotely. The exploit has been disclosed…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-10180: trendnet tew-432brp Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-10180"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-154269"
+],
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-154269",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": ".",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-154269:",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-148854"
+],
+"epss": 0.00809,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-148854",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "open-emr openemr. OpenEMR before 8.6.0 contains a missing authorization vulnerability in the patient portal OnsiteDocument API that lets staff with only the patientportal/portal ACL access any patient's portal documents. Attackers can pass an arbitrary patientId or document id to read, create…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-148854: open-emr openemr Authorization Bypass Through User-Controlled Key",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148854"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-126437"
+],
+"epss": 0.00382,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-126437",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "open-emr openemr. OpenEMR before 8.5.0 contains an authorization bypass vulnerability in portal/lib/download_template.php that allows any authenticated core user to render documents for arbitrary patients by setting isModule. Attackers can submit arbitrary pid and template_id values to disclose…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-126437: open-emr openemr Authorization Bypass Through User-Controlled Key",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126437"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-148925"
+],
+"epss": 0.00893,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2026-148925",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "open-emr openemr. OpenEMR before 8.6.0 contains a missing authorization vulnerability in PortalPatientAccessGuard and portal document controllers that allows portal-enabled staff users to bypass patient squad restrictions. Attackers can request /portal/patient/api/onsitedocuments or patient…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-148925: open-emr openemr Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148925"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-14094"
+],
+"epss": 0.20479,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "CVE-2025-14094",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Edimax br-6478ac_v3_firmware. A flaw has been found in Edimax BR-6478AC V3 1.0.15. The affected element is the function sub_44CCE4 of the file /boafrm/formSysCmd. This manipulation of the argument sysCmd causes os command injection. The attack may be initiated remotely. The exploit has been…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-14094: Edimax br-6478ac_v3_firmware Improper Neutralization of Special Elements used in a Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14094"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "2d6de6c19721bd99ac82cc7fedfcb25ec3a958e0432f9e1bddc5001d03907493",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-16T22:32:21Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+"title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+"url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "e6f9399664137c678a75818a8f53cf64961137b498c86c4d89ae8dd2981c24fa",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-16T21:37:40Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+"title": "Hostelworld data breach exposes guest bookings, contact details",
+"url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "12db40fb3a6ec16760bb3261e1508524c8a54a960898cd22ae365e7305ca5f21",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T20:42:34Z",
+"reasons": [
+"matches Fortinet FortiWeb (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+"title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+"url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+"vendor_matches": [
+{
+"points": 3,
+"term": "FortiWeb",
+"tier": 1,
+"vendor": "Fortinet"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "eff02df488af6792a347e6b877cdfafa8096cf24feb8ede9181355611c100a08",
+"keyword_hits": [
+"actively exploited",
+"remote code execution"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-16T19:04:36Z",
+"reasons": [
+"actively exploited",
+"matches Cisco ASA (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+"title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+"url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+"vendor_matches": [
+{
+"points": 3,
+"term": "ASA",
+"tier": 1,
+"vendor": "Cisco"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "7d8e3dcf235398ec0bf4f1b3d5447d298726bd043bf8606fd3014c026ea6a120",
+"keyword_hits": [
+"RCE",
+"remote code execution"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-16T18:15:05Z",
+"reasons": [
+"RCE",
+"matches Oracle (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+"title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+"url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Oracle",
+"tier": 2,
+"vendor": "Oracle"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "4a1df620e31b185b202818717e7cf46432a010e0075fbc137cbd624da3590de2",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-17",
+"published": "2026-12-16T20:52:00Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "The Record",
+"source_type": "rss",
+"sources": [
+"The Record"
+],
+"summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+"title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+"url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "0da3ef1e30b6eac3ce72174aa2b40be46db429690ed75a90e50de97280ec5d40",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T18:58:40Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "The end of Anna's Archive",
+"url": "https://annas-archive.gl/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "7eb5ff7a1b461636b67cf3fa07d044e49bf5001495a1d1fe655038dd3691bd17",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T19:58:25Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Own Your Phone Initiative",
+"url": "https://www.ownyourphone.org/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "d386c93e5b03863771174155c3609368529266e79c5c76c472be3a0b988e59a6",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T23:28:40Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "I don't want your goddamn Claude output",
+"url": "https://news.ycombinator.com/item?id=50927814",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "4dcb2f4ffe32ebd23b548d2bac73470e23a1d9c2ee72a11c9e20a94796b3d68e",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T19:19:40Z",
+"reasons": [
+"matches Apple iOS (Tier 2)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+"url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "iOS",
+"tier": 2,
+"vendor": "Apple"
+}
+],
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "75fc8d4778f215f5fbc199b6c969aa8f00b79bac9d25f43831f9a28f840f4cd5",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T16:23:17Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "AI undermines decades of research on effective problem solving",
+"url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "7e5b7d801ee53ac56170c6bc4dfb679749970a61309ec30459ac3845bb11ea47",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T14:29:14Z",
+"reasons": [
+"matches Apple (Tier 2)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Micron and Apple expand partnership with American-made memory",
+"url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apple",
+"tier": 2,
+"vendor": "Apple"
+}
+],
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "91e0aa6bdfc8821e113fd1dd9edc11941220e983e1fde78d7c4eb69417e3795d",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T15:19:06Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Opensky – Open-source alternative to OpenAI Skydive",
+"url": "https://github.com/saadkamal/opensky",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-17T00:32:51Z",
+"id": "af941e437f6f8ed2479056c3632e69f1beb55d59bc97a8e0b050bd9d0b0f73af",
+"last_seen": "2026-12-17",
+"published": "2026-12-16T16:22:03Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Allstate has been attacked almost continuously by AI tools",
+"url": "https://www.allstate.com/serviceupdate",
+"weight": 3
 }
 ]
