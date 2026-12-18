@@ -465,5 +465,1173 @@
 ],
 "url": "https://allafrica.com/stories/202612180220.html",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-130190"
+],
+"cvss": 7.5,
+"epss": 0.00942,
+"first_seen": "2026-12-08T20:55:41Z",
+"id": "CVE-2026-130190",
+"last_seen": "2026-12-18",
+"published": "2026-12-08T18:21:27Z",
+"reasons": [
+"CVSS 7.5",
+"matches Microsoft Office (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"Microsoft MSRC",
+"NVD"
+],
+"summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+"title": "CVE-2026-130190: Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130190",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Office",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-130264"
+],
+"cvss": 7.5,
+"epss": 0.00688,
+"first_seen": "2026-12-08T20:55:41Z",
+"id": "CVE-2026-130264",
+"last_seen": "2026-12-18",
+"published": "2026-12-08T18:21:50Z",
+"reasons": [
+"CVSS 7.5",
+"matches Microsoft Office (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"Microsoft MSRC",
+"NVD"
+],
+"summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+"title": "CVE-2026-130264: Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130264",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Office",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-136824"
+],
+"cvss": 9.8,
+"epss": 0.00392,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-136824",
+"last_seen": "2026-12-18",
+"published": "2026-12-16T14:20:00Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "(Incomplete Internal State Distinction) vulnerability in Apache Tomcat when processing WebSocket messages using permessage-deflate and a message is received for which the application has not configured a handler. This issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1…",
+"title": "CVE-2026-136824: (Incomplete Internal State Distinction) vulnerability in Apache Tomcat when processing WebSocket messages using permessage-deflate and a…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136824",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152680"
+],
+"cvss": 8.3,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-152680",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T17:18:10Z",
+"reasons": [
+"CVSS 8.3",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains IntelliJ IDEA before 2025.2.6.6, 2025.3.6.4, 2026.1.5.3, 2026.2.7, 2026.3.2 code execution was possible in Safe Mode via Gradle JVM configuration",
+"title": "CVE-2026-152680: In JetBrains IntelliJ IDEA before 2025.2.6.6, 2025.3.6.4, 2026.1.5.3, 2026.2.7, 2026.3.2 code execution was possible in Safe Mode via…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152680",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152683"
+],
+"cvss": 8.3,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-152683",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T17:18:10Z",
+"reasons": [
+"CVSS 8.3",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains IntelliJ IDEA before 2026.2.7, 2026.3.2 code execution was possible in Safe Mode via Maven toolchains configuration",
+"title": "CVE-2026-152683: In JetBrains IntelliJ IDEA before 2026.2.7, 2026.3.2 code execution was possible in Safe Mode via Maven toolchains configuration",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152683",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152686"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-152686",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T17:18:10Z",
+"reasons": [
+"CVSS 7.8",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains PyCharm before 2026.3.2 code execution was possible via a crafted settings archive during settings import",
+"title": "CVE-2026-152686: In JetBrains PyCharm before 2026.3.2 code execution was possible via a crafted settings archive during settings import",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152686",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152687"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-152687",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T17:18:10Z",
+"reasons": [
+"CVSS 7.8",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains DataGrip before 2026.1.4.3, 2026.2.9, 2026.3.2 code execution was possible in untrusted projects via SQL data source settings",
+"title": "CVE-2026-152687: In JetBrains DataGrip before 2026.1.4.3, 2026.2.9, 2026.3.2 code execution was possible in untrusted projects via SQL data source settings",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152687",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152688"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-152688",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T17:18:10Z",
+"reasons": [
+"CVSS 7.8",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains PyCharm before 2026.3.2 code execution was possible in Safe Mode via the project interpreter during PEP 8 checks and Quick Documentation",
+"title": "CVE-2026-152688: In JetBrains PyCharm before 2026.3.2 code execution was possible in Safe Mode via the project interpreter during PEP 8 checks and Quick…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152688",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152690"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-152690",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T17:18:11Z",
+"reasons": [
+"CVSS 7.8",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains Rider before 2026.3.2 code execution was possible in untrusted projects via Claude Code hook migration",
+"title": "CVE-2026-152690: In JetBrains Rider before 2026.3.2 code execution was possible in untrusted projects via Claude Code hook migration",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152690",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152692"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-152692",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T17:18:11Z",
+"reasons": [
+"CVSS 7.8",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains IntelliJ Platform before 2026.1.5.3, 2026.2.7, 2026.3.2 code execution was possible in untrusted projects via MCP server debugger tools",
+"title": "CVE-2026-152692: In JetBrains IntelliJ Platform before 2026.1.5.3, 2026.2.7, 2026.3.2 code execution was possible in untrusted projects via MCP server…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152692",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+},
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152693"
+],
+"cvss": 7.0,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-152693",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T17:18:11Z",
+"reasons": [
+"CVSS 7.0",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains IntelliJ Platform before 2026.3.2 arbitrary file write was possible via backend IDE archive installation",
+"title": "CVE-2026-152693: In JetBrains IntelliJ Platform before 2026.3.2 arbitrary file write was possible via backend IDE archive installation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152693",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152702"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-152702",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T17:18:11Z",
+"reasons": [
+"CVSS 7.8",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains DataGrip before 2026.3.2 code execution was possible in Safe Mode via data source history",
+"title": "CVE-2026-152702: In JetBrains DataGrip before 2026.3.2 code execution was possible in Safe Mode via data source history",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152702",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152703"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-152703",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T17:18:11Z",
+"reasons": [
+"CVSS 7.1",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains PyCharm before 2026.3.2, 2026.2.7, 2026.1.5.3, 2025.3.6.4, 2025.2.6.5 arbitrary file read was possible via untrusted Jupyter notebooks",
+"title": "CVE-2026-152703: In JetBrains PyCharm before 2026.3.2, 2026.2.7, 2026.1.5.3, 2025.3.6.4, 2025.2.6.5 arbitrary file read was possible via untrusted Jupyter…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152703",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152705"
+],
+"cvss": 8.6,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-152705",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T17:18:12Z",
+"reasons": [
+"CVSS 8.6",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains PyCharm before 2026.3.2 code execution was possible in Safe Mode via a project virtual environment",
+"title": "CVE-2026-152705: In JetBrains PyCharm before 2026.3.2 code execution was possible in Safe Mode via a project virtual environment",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152705",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152748"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-152748",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T17:18:12Z",
+"reasons": [
+"CVSS 8.8",
+"matches JetBrains (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In JetBrains IntelliJ Platform before 2026.2.7, 2026.3.2 unauthorized plugin repository configuration was possible from a Remote Development backend",
+"title": "CVE-2026-152748: In JetBrains IntelliJ Platform before 2026.2.7, 2026.3.2 unauthorized plugin repository configuration was possible from a Remote…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152748",
+"vendor_matches": [
+{
+"points": 2,
+"term": "JetBrains",
+"tier": 3,
+"vendor": "JetBrains"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-132058"
+],
+"cvss": 10.0,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-132058",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-18",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 10.0",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "perfex perfex_crm. Perfex CRM is vulnerable to insecure deserialization of untrusted data at the /admin/authentication/ endpoint. The autologin (\"remember me\") cookie is passed to PHP's unserialize() before authentication, which allows an unauthenticated remote attacker to submit a crafted cookie…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-132058: perfex perfex_crm Deserialization of Untrusted Data",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132058"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-146868"
+],
+"cvss": 9.9,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-146868",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.9",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Mitel micollab. An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-146868: Mitel micollab Unrestricted Upload of File with Dangerous Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-146857"
+],
+"cvss": 7.2,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-146857",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.2",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Mitel MiCollab. A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-146857: Mitel micollab Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-146879"
+],
+"cvss": 6.5,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-146879",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-18",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Mitel MiCollab. A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-146879: Mitel micollab Use of Hard-coded Credentials",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 3,
+"cve_ids": [
+"CVE-2026-146888"
+],
+"cvss": 9.0,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-146888",
+"keyword_hits": [
+"unauthenticated",
+"RCE"
+],
+"last_seen": "2026-12-18",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.0",
+"unauthenticated",
+"3 sources",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"The Hacker News",
+"VulnCheck KEV"
+],
+"summary": "Mitel MiCollab. A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-146888: Mitel micollab Improper Neutralization of Special Elements used in an OS Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-155112"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-155112",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Mitel MiCollab. A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-155112: Mitel micollab Improper Neutralization of Special Elements used in an OS Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-152596"
+],
+"cvss": 7.5,
+"epss": 0.00503,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-152596",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.5",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Rocketgenius, Inc Gravity Forms. Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Rocketgenius, Inc Gravity Forms gravityforms allows Path Traversal.This issue affects Gravity Forms: from n/a before 3.1.0.3.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-152596: gravityforms gravity_forms Improper Limitation of a Pathname to a Restricted Directory",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152596"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-49764"
+],
+"cvss": 9.8,
+"epss": 0.00425,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-49764",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "metagauss registrationmagic. Authentication Bypass Using an Alternate Path or Channel vulnerability in Metagauss RegistrationMagic custom-registration-form-builder-with-submission-manager allows Authentication Bypass.This issue affects RegistrationMagic: from n/a through 6.0.8.6.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-49764: metagauss registrationmagic Authentication Bypass Using an Alternate Path or Channel",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49764"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-146859"
+],
+"cvss": 7.2,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-146859",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.2",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Mitel MiCollab. A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-146859: Mitel micollab Improper Neutralization of Special Elements used in an OS Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-155111"
+],
+"cvss": 8.1,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-155111",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-18",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.1",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Mitel MiCollab. A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-155111: Mitel micollab Initialization of a Resource with an Insecure Default",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-155117"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-155117",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.8",
+"topic: npm",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Mitel MiCollab. A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-155117: Mitel micollab Untrusted Search Path",
+"topic_hits": [
+"npm"
+],
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-138442"
+],
+"cvss": 9.3,
+"epss": 0.00624,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "CVE-2026-138442",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-18",
+"published": "2026-12-17T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.3",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "ServiceNow ServiceNow AI Platform. ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-138442: Use of Externally-Controlled Input to Select Classes or Code",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "c51f8942ae19f0b79b1d84042b8f81ace01aaf280c8a1de9e27949205bdcb87c",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T14:36:17Z",
+"reasons": [
+"matches VMware (Tier 2)",
+"topic: Kubernetes"
+],
+"route": "digest",
+"score": 4,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
+"title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+"topic_hits": [
+"Kubernetes"
+],
+"url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "VMware",
+"tier": 2,
+"vendor": "VMware"
+},
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 2,
+"first_seen": "2026-12-18T07:17:54Z",
+"id": "25e7ff5c7349fedd0e90f50bafb8b24fc4edba1dc74b36d7fe4b5ebdd013a1fb",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-18",
+"published": "2026-12-18T06:04:58Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"SecurityWeek",
+"The Hacker News"
+],
+"summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted…",
+"title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+"url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2017-10271"
+],
+"epss": 0.99994,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "2ccdd663b06c613d5b3f0f90d6a044ca997ff19ee3e26de609926febfe60434b",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T15:22:00Z",
+"reasons": [
+"EPSS 1.00",
+"matches Oracle WebLogic (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "The Record",
+"source_type": "rss",
+"sources": [
+"The Record"
+],
+"summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+"title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+"url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+"vendor_matches": [
+{
+"points": 2,
+"term": "WebLogic",
+"tier": 2,
+"vendor": "Oracle"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "abf5b8287a38db77abeaafe5e4ec25f165f7d1b723e5a6bd9481be0a1ceb182a",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-18",
+"published": "2026-12-18T15:21:00Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "The Record",
+"source_type": "rss",
+"sources": [
+"The Record"
+],
+"summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+"title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+"url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "6212d72aa3549314ae7d28f40c547390de5e0fc1d4c17082dbeb0fcfee3d3077",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T18:38:26Z",
+"reasons": [
+"matches Cisco (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+"title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+"url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Cisco",
+"tier": 1,
+"vendor": "Cisco"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "0b5a692b3c1f0605127805e06b7138314958b378e82cf55a183901042a4f1bcb",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T13:33:32Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Long Live Anna's Archive",
+"url": "https://murugappan.com/long-live-annas-archive/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "edc39669740582c9e42dc225e544972a953e7fddf2e62a549eaa894cdbdb87ba",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T16:33:12Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Gemini Helium",
+"url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "3439efa8700dd5c5859eca32f38c19584190f23bcdfcde64c6a8435fec2498ce",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T08:44:07Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Lies, Damned Lies, and AI Benchmarks",
+"url": "https://hamel.dev/blog/posts/benchmarks/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T18:45:08Z",
+"id": "6f69e2a2cf46658f5b665aed7638d0770c7885ba36a0aca6ea76d7fc8193c483",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T11:30:32Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "IP address retention by ISPs approved in Germany",
+"url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+"weight": 3
 }
 ]
