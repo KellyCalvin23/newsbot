@@ -1,1 +1,469 @@
-[]
+[
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-148715"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "CVE-2026-148715",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T11:17:51Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect Authorization vulnerability in Apache Camel Karavan. Incorrect Authorization vulnerability in Apache Camel Karavan. Setting a Karavan user to inactive, or deleting the user, from the access management page only changed the status recorded on the user. None of the authentication paths read…",
+"title": "CVE-2026-148715: Incorrect Authorization vulnerability in Apache Camel Karavan. Incorrect Authorization vulnerability in Apache Camel Karavan",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148715",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137925"
+],
+"cvss": 9.4,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "CVE-2026-137925",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T12:18:42Z",
+"reasons": [
+"CVSS 9.4",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An Execution with Unnecessary Privileges vulnerability in custom training jobs in Google Cloud Vertex AI prior to 2026-11-09 on Google Cloud allows an authenticated attacker permitted to create custom jobs to obtain the project's Vertex AI Service Agent credentials and act with elevated service…",
+"title": "CVE-2026-137925: An Execution with Unnecessary Privileges vulnerability in custom training jobs in Google Cloud Vertex AI prior to 2026-11-09 on Google…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137925",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-149366"
+],
+"cvss": 8.6,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "CVE-2026-149366",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T12:18:47Z",
+"reasons": [
+"CVSS 8.6",
+"matches Microsoft (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Joomla Extension - digital-peak.com - Reflected XSS and parameter injection in the Microsoft OAuth endpoint in DPMedia extension 1.0.0-1.22.0 - The public OAuth redirect endpoint of the Microsoft filesystem plugin printed a request parameter without escaping and built the redirect to the…",
+"title": "CVE-2026-149366: Joomla Extension - digital-peak.com - Reflected XSS and parameter injection in the Microsoft OAuth endpoint in DPMedia extension…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149366",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-151083"
+],
+"cvss": 6.9,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "CVE-2026-151083",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "PHP PHP. Mysqlnd over-reads in greeting and column definition packets. The MySQL native driver (mysqlnd), used by mysqli and PDO_MySQL, reads past the end of a server greeting packet that ends inside the authentication scramble, and of a result set column definition packet that is one byte short. A…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-151083: PHP PHP Out-of-bounds Read",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151083"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "7ae92980eef331f04ac912452c3e31f176c3e7d06c4ae9e1cf0ad77974f570c6",
+"keyword_hits": [
+"zero-day"
+],
+"last_seen": "2026-12-18",
+"published": "2026-12-18T11:24:48Z",
+"reasons": [
+"zero-day"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+"title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+"url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "85b2d37862dd35f7bcb9b312b94800e4e6de7a6acb5c55a262b5e9890d490318",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-18",
+"published": "2026-12-18T10:20:40Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+"title": "Deloitte data breach exposed info of nearly 390,000 employees",
+"url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "b1f82ded9e3b5160d341ea78b7c7a18707d723c6a99b05c762da12d9877b7ed0",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T09:16:32Z",
+"reasons": [
+"matches SonicWall (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+"title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+"url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+"vendor_matches": [
+{
+"points": 3,
+"term": "SonicWall",
+"tier": 1,
+"vendor": "SonicWall"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "a74b50a52e4963b209b360053c28320fdd7ada8c2330711db65303aecdf39f94",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-18",
+"published": "2026-12-18T09:06:31Z",
+"reasons": [
+"unauthenticated",
+"matches SonicWall (Tier 1)"
+],
+"route": "digest",
+"score": 6,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
+"title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+"url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+"vendor_matches": [
+{
+"points": 3,
+"term": "SonicWall",
+"tier": 1,
+"vendor": "SonicWall"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "2bbbaa3671f7d2e87d4393faa7bf007293ac883372ebe93c7860cc7c8d48d743",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T12:24:05Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Show HN: Everything Is Shit Now",
+"url": "https://enshittification.peng.ly/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "568e8b981209958ace5c8acdb545b93f87d601664adabbbe5e489ff314d823bf",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T04:55:30Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "The Hacker News community in your city",
+"url": "https://meet.hn",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "abcfa99ea74eb923363b58b2dab20f835a85f8bc3ea307982f3a0a29e18d7436",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T05:40:48Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+"url": "https://github.com/jonathanmuller/NoModem",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "12502765aed8cb376f0711226394c5f260d7592f5dad231299c3e7339e54be07",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T06:42:36Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Gmail \"Send as\" for third-party accounts is staying",
+"url": "https://support.google.com/mail/answer/17101213?hl=en",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "a378a06b8bb3530a3dceb510c8216066ecd0ef55a0acabf0562be9cc161139d8",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T20:30:57Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Magnolia, a free post-quantum CA operated in Europe",
+"url": "https://blog.magnolia-ca.eu/hello/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "732e9b4ee0a26c23165008bf9bf4cdd8a0c41fe762c516c18da0f65be02b7f17",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T12:00:00Z",
+"reasons": [
+"matches Palo Alto Networks (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one wondering. Rivian is a…",
+"title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+"url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Palo Alto Networks",
+"tier": 1,
+"vendor": "Palo Alto Networks"
+}
+]
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "1a3df58253974db4b4a4b8773f14b85529a47b81cf501d80fec6145ddb5910b5",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T12:05:38Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[RFI] Rwanda expects to receive the first group of rejected asylum seekers by mid-2027 under a deportation deal with five European countries. Germany, Denmark, Austria, Greece and the Netherlands announced the agreement in November.",
+"title": "First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612180397.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "12da2e1e36720658ce02523456c018c1f8e21aa596d256c54d27d66ad4356920",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T10:09:59Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Nearly 4,000 cooperatives that have stopped operating remain on Rwanda's official register, raising concerns about oversight, record-keeping and the handling of their assets and members' interests.",
+"title": "Over 4,000 Inactive Cooperatives Spark Asset Concerns",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612180218.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T13:59:41Z",
+"id": "bd8dbc35a43d38898aa5cb88747c6272b3fcc869904a2a29db45bd917829e80b",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T10:11:29Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] The health sector must build on gains in healthcare infrastructure and access to medical services by ensuring that scientific research translates into better treatment, improved quality of care and fewer preventable deaths, Rwanda Biomedical Centre (RBC) Director General Claude Mambo…",
+"title": "How Govt Plans to Turn Health Research Into Better Patient Care",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612180220.html",
+"weight": 1
+}
+]
