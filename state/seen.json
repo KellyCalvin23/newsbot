@@ -1664,11 +1664,21 @@
 "CVE-2026-145693",
 "CVE-2026-145705",
 "CVE-2026-145717",
+"CVE-2026-146857",
+"CVE-2026-146859",
+"CVE-2026-146868",
+"CVE-2026-146879",
+"CVE-2026-146888",
 "CVE-2026-147577",
 "CVE-2026-151754",
+"CVE-2026-152070",
+"CVE-2026-152079",
 "CVE-2026-15409",
 "CVE-2026-15410",
 "CVE-2026-154269",
+"CVE-2026-155111",
+"CVE-2026-155112",
+"CVE-2026-155117",
 "CVE-2026-1603",
 "CVE-2026-16232",
 "CVE-2026-16812",
@@ -1855,7 +1865,7 @@
 "CVE-2026-97229"
 ],
 "meta": {
-"nvd_cursor": "2026-12-18T18:45:08Z"
+"nvd_cursor": "2026-12-18T22:28:28Z"
 },
 "seeded_sources": [
 "Al Jazeera",
@@ -2237,6 +2247,29 @@
 "BBC World"
 ],
 "weight": 1
+},
+"00ef5a3115043e0bf7541c2fa49eefbda72720b03ef82ac3f91beff85d8594d5": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "00ef5a3115043e0bf7541c2fa49eefbda72720b03ef82ac3f91beff85d8594d5",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T21:36:22Z",
+"reasons": [
+"topic: critical infrastructure"
+],
+"route": "drop",
+"score": 2,
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+"topic_hits": [
+"critical infrastructure"
+],
+"url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"
 },
 "00fc8c22808e6bba58fd085ac5f7ae7d9e671efef479b4e7959a17be95421066": {
 "category": "tech",
@@ -3624,6 +3657,30 @@
 "sources": [
 "Ars Technica"
 ]
+},
+"05af3e46e842947557639cdca46ddad5c5a03ee42341d7bfba622b16165aa207": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "05af3e46e842947557639cdca46ddad5c5a03ee42341d7bfba622b16165aa207",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T16:04:39Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "GPT‑Live‑1.2 with full-duplex video",
+"url": "https://openai.com/index/introducing-gpt-live-1-2/",
+"weight": 3
 },
 "05b80600e792d6fc7b41ea118640c81ae65ffdfe7e9594edecb685430e45e38d": {
 "category": "world",
@@ -5572,6 +5629,34 @@
 "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
 "weight": 1
 },
+"0b12bf1627d03a596357ae694ad01a83b885a859e9ada64b5f292082a4f6c31c": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "0b12bf1627d03a596357ae694ad01a83b885a859e9ada64b5f292082a4f6c31c",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T21:59:31Z",
+"reasons": [
+"matches Google (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "Mom sues Google, says Gemini urged teen daughter to run away",
+"url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
 "0b138f9a3206c7d98cfe1b3f5fe2a49e1a1a8c043c7f53dcd762fd1d037dac8b": {
 "big_story_hits": [
 "invasion"
@@ -7162,6 +7247,27 @@
 "hn"
 ],
 "weight": 3
+},
+"1072e92f951b6df585f00a008db2cafc7fa70109f41ac9ee91a4ec048ff52820": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "1072e92f951b6df585f00a008db2cafc7fa70109f41ac9ee91a4ec048ff52820",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T21:38:49Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+"url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+"weight": 1
 },
 "109317c3b73181e24b704ecd74628b0419e2414069a27447acc282efbcbc7cdc": {
 "category": "world",
@@ -12038,6 +12144,27 @@
 "The Hacker News"
 ]
 },
+"1ea6c076211e5e4166329f23b042fdf0d594c58c4d77968be66d592058609d11": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "1ea6c076211e5e4166329f23b042fdf0d594c58c4d77968be66d592058609d11",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T19:57:35Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+"url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
+"weight": 1
+},
 "1ebe1da7eff9aa2ee542e485d2acf1a86d4303b8ff752bbc054552fae866d251": {
 "category": "security",
 "coverage_count": 1,
@@ -12353,6 +12480,27 @@
 "sources": [
 "The Verge"
 ]
+},
+"1fd0685f3d467c74f3a1e5aececf09744117a8a68edf70e5cacad27d57008719": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "1fd0685f3d467c74f3a1e5aececf09744117a8a68edf70e5cacad27d57008719",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T20:06:01Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+"url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+"weight": 1
 },
 "1fd6be952fbf60ab9cf4f0e1df2c3ac8a75e6b818e7775f3030a95ec949ec629": {
 "category": "world",
@@ -15660,6 +15808,27 @@
 }
 ]
 },
+"29c121e1c730765889921df172f04a3e3f845572f4ae32f19075606cabfaf590": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "29c121e1c730765889921df172f04a3e3f845572f4ae32f19075606cabfaf590",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T20:47:38Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+"url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+"weight": 1
+},
 "29d6895974ec684d7ac6527575e6235d9a204efae960c1f88365cce473fb655d": {
 "category": "tech",
 "coverage_count": 1,
@@ -18696,6 +18865,27 @@
 "Ars Technica"
 ]
 },
+"3334f54537f2cb34bf9dafe8b30dff4e46cc278ea95f2fc6d16e79cfefedafaa": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "3334f54537f2cb34bf9dafe8b30dff4e46cc278ea95f2fc6d16e79cfefedafaa",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T20:53:31Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+"url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+"weight": 1
+},
 "33398de696ab677ae2c6467813e67ceaa0812336986665304c76034b8052448a": {
 "category": "world",
 "coverage_count": 1,
@@ -19264,6 +19454,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"3508ea886ebb97d461a7ab0ef209728c4a2496f4d2275de72e4e07cd7253dba7": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "3508ea886ebb97d461a7ab0ef209728c4a2496f4d2275de72e4e07cd7253dba7",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T21:18:24Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+"url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
 "weight": 1
 },
 "35139d3224b9814adb54e0448008477179bace39d7f8a969ef8da41b5381eb0b": {
@@ -20212,6 +20423,22 @@
 "sources": [
 "The Hacker News"
 ]
+},
+"37c678ced0bb819756687ff37cab32eb3954942e129e72ecb81db7cbcb1e600e": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "37c678ced0bb819756687ff37cab32eb3954942e129e72ecb81db7cbcb1e600e",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T21:06:44Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+"url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
 },
 "37caec24d2cabbd9882dc9a352430585986f4c96785b053a85270be5d7cf5e8f": {
 "category": "security",
@@ -26247,6 +26474,27 @@
 }
 ]
 },
+"490c9f94e704b6b8edd4326d6bc5a31db09e08999a13680b83b82b84f8164185": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "490c9f94e704b6b8edd4326d6bc5a31db09e08999a13680b83b82b84f8164185",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T18:46:43Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Protesters rally outside Israeli Embassy in Kathmandu",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+"weight": 1
+},
 "4911e7c4dbadfc02e7fd95eabe022970cf0791e78d4f0dadfd19d401b0004e12": {
 "category": "tech",
 "coverage_count": 1,
@@ -28234,6 +28482,27 @@
 "The Verge"
 ]
 },
+"4e6f49853426dd70acd812f770d90b4ae5fdf14f1ae6641f5734cdc8d7b832d0": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "4e6f49853426dd70acd812f770d90b4ae5fdf14f1ae6641f5734cdc8d7b832d0",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T20:06:49Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+"weight": 1
+},
 "4e75e6e2874cb29b606376c4f40e2a1f18f42446c1748209e0c4b8cd53225890": {
 "category": "tech",
 "coverage_count": 1,
@@ -29941,6 +30210,27 @@
 "sources": [
 "BBC World"
 ],
+"weight": 1
+},
+"54297daf7e773d5ecdb266e283bf82f0d99fee8c4aef3d8626fe3bcc9ecb8193": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "54297daf7e773d5ecdb266e283bf82f0d99fee8c4aef3d8626fe3bcc9ecb8193",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T22:02:14Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "China launches new remote sensing satellite",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
 "weight": 1
 },
 "54408e31f99743b54ffc7d4b8f554faff88a01c4b57ebdc413e7cacc3194186b": {
@@ -33783,6 +34073,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"60241b45322d7b700296c1aa282370b2aaff5bd3de3b8ea7ac343b587931359c": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "60241b45322d7b700296c1aa282370b2aaff5bd3de3b8ea7ac343b587931359c",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T19:55:02Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+"url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
 "weight": 1
 },
 "602458d76afa7fe9490771de31100afbf72dd25b51de4a875b3cd4c83c045fdc": {
@@ -38955,6 +39266,22 @@
 }
 ]
 },
+"7029236ddbb750b1a4f4e2f6059f18ae291a7fcf694bfa55f25c469d3c173c38": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "7029236ddbb750b1a4f4e2f6059f18ae291a7fcf694bfa55f25c469d3c173c38",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T19:40:03Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "Foxfire is the key to this wooden necklace's green glow",
+"url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/"
+},
 "702b5f7e6352cc0a0c74ba9c023ce0916469cacfdaf6603801a2f4fee4c87d43": {
 "category": "world",
 "coverage_count": 1,
@@ -43678,6 +44005,34 @@
 ],
 "weight": 1
 },
+"7dee4cf092efdbb69817750b54028640acf9733f5ccfc4d868b4cb619207d2a4": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "7dee4cf092efdbb69817750b54028640acf9733f5ccfc4d868b4cb619207d2a4",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T20:48:59Z",
+"reasons": [
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "State Department takes systems offline amid cybersecurity investigation",
+"url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
 "7df731cb662ea7aed02dc31bc3103a45c79974e9796c7d647bff5fd734b9346c": {
 "category": "tech",
 "coverage_count": 1,
@@ -46629,6 +46984,27 @@
 ],
 "weight": 1
 },
+"87ef020cb44665728d66a7f718eacc65dd9323e43e3d030cf8c55e8c15ee67e5": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "87ef020cb44665728d66a7f718eacc65dd9323e43e3d030cf8c55e8c15ee67e5",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T18:50:52Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+"url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
+"weight": 1
+},
 "87fa9fdb8bbe2e6bec88644212d3be7c96de1f89a0edfa49d7368e3774967afa": {
 "category": "world",
 "coverage_count": 1,
@@ -48384,6 +48760,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"8cc55b6e4e2596701226f5a1f2fd9fe92c5ce2fadeaddb1d090c9657b3e8c0c0": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "8cc55b6e4e2596701226f5a1f2fd9fe92c5ce2fadeaddb1d090c9657b3e8c0c0",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T20:23:54Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+"url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
 "weight": 1
 },
 "8cc9e739f8ad62b99465f6fa0e6bbc46159ee9584b19b16eeb1e0519959c5b2a": {
@@ -51134,6 +51531,27 @@
 ],
 "weight": 1
 },
+"94fab1a67a8fe22217815b6f1c15ba4d4b04ce2414f30210c37c7a7f55979c99": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "94fab1a67a8fe22217815b6f1c15ba4d4b04ce2414f30210c37c7a7f55979c99",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T21:29:35Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+"url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+"weight": 1
+},
 "94fe0f2945ebdc2ad605713a27011bb75f985ddc216d9516d6bcf6afb0f75c0f": {
 "category": "security",
 "coverage_count": 1,
@@ -52839,6 +53257,27 @@
 "topic_hits": [
 "Africa"
 ],
+"weight": 1
+},
+"9aeb99a1293fb5ea47beb19ec010c9f1e9e38b1495916c622daf79e7a6e96c52": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "9aeb99a1293fb5ea47beb19ec010c9f1e9e38b1495916c622daf79e7a6e96c52",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T21:34:12Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
 "weight": 1
 },
 "9af469c13bda31ec4ce436537a5d7a7ae8d898f8e9b414397027b905c1f264d7": {
@@ -60416,6 +60855,36 @@
 }
 ]
 },
+"CVE-2025-58963": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-58963"
+],
+"cvss": 10.0,
+"epss": 0.00456,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2025-58963",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 10.0",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-58963: 7oroof medcity Unrestricted Upload of File with Dangerous Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-58963"
+},
 "CVE-2025-59011": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -60544,6 +61013,35 @@
 "tags": [
 "vulncheck_kev"
 ]
+},
+"CVE-2025-60349": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-60349"
+],
+"epss": 0.00357,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2025-60349",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"known ransomware use"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev",
+"ransomware_known"
+],
+"title": "CVE-2025-60349: Uncontrolled Resource Consumption",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-60349"
 },
 "CVE-2025-61678": {
 "category": "vulnerabilities",
@@ -63008,7 +63506,7 @@
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-12-15",
+"last_seen": "2026-12-18",
 "route": "alert",
 "score": 7,
 "source": "NVD",
@@ -63706,7 +64204,7 @@
 "cvss": 7.5,
 "first_seen": "2026-12-07T23:44:27Z",
 "id": "CVE-2026-104819",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-18",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -67398,7 +67896,7 @@
 "cvss": 8.7,
 "first_seen": "2026-12-07T23:44:27Z",
 "id": "CVE-2026-108391",
-"last_seen": "2026-12-10",
+"last_seen": "2026-12-18",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -96809,6 +97307,40 @@
 }
 ]
 },
+"CVE-2026-120193": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120193"
+],
+"cvss": 7.5,
+"epss": 0.00178,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-120193",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T16:18:15Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-120193: A remote attacker can make SpamAssassin take much longer than its configured time limits to scan a message, tying up its processes, by…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120193",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
 "CVE-2026-120352": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -96865,6 +97397,40 @@
 "topic_hits": [
 "Kubernetes"
 ],
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-120396": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120396"
+],
+"cvss": 7.5,
+"epss": 0.00147,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-120396",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T16:18:16Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-120396: A user who can set their own preferences for spamd can make other users' scans lock shared databases in a way that does not exclude other…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120396",
 "vendor_matches": [
 {
 "points": 2,
@@ -130478,7 +131044,8 @@
 "cve_ids": [
 "CVE-2026-129213"
 ],
-"cvss": 8.1,
+"cvss": 9.8,
+"epss": 0.00723,
 "first_seen": "2026-12-08T20:55:41Z",
 "id": "CVE-2026-129213",
 "keyword_hits": [
@@ -130486,7 +131053,7 @@
 ],
 "last_seen": "2026-12-18",
 "route": "alert",
-"score": 7,
+"score": 9,
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
@@ -134033,7 +134600,8 @@
 "cve_ids": [
 "CVE-2026-130209"
 ],
-"cvss": 7.5,
+"cvss": 8.1,
+"epss": 0.00621,
 "first_seen": "2026-12-08T20:55:41Z",
 "id": "CVE-2026-130209",
 "keyword_hits": [
@@ -134064,7 +134632,8 @@
 "cve_ids": [
 "CVE-2026-130210"
 ],
-"cvss": 7.5,
+"cvss": 8.1,
+"epss": 0.00621,
 "first_seen": "2026-12-08T20:55:41Z",
 "id": "CVE-2026-130210",
 "keyword_hits": [
@@ -134180,7 +134749,8 @@
 "cve_ids": [
 "CVE-2026-130214"
 ],
-"cvss": 7.5,
+"cvss": 8.1,
+"epss": 0.00621,
 "first_seen": "2026-12-08T20:55:41Z",
 "id": "CVE-2026-130214",
 "keyword_hits": [
@@ -145651,14 +146221,15 @@
 "cve_ids": [
 "CVE-2026-133146"
 ],
-"cvss": 9.5,
+"cvss": 9.8,
+"epss": 0.0085,
 "first_seen": "2026-12-17T22:32:40Z",
 "id": "CVE-2026-133146",
 "last_seen": "2026-12-18",
 "published": "2026-12-17T00:00:00Z",
 "reasons": [
 "new CISA KEV",
-"CVSS 9.5",
+"CVSS 9.8",
 "3 sources"
 ],
 "route": "alert",
@@ -150627,6 +151198,40 @@
 }
 ]
 },
+"CVE-2026-134726": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134726"
+],
+"cvss": 8.1,
+"epss": 0.0023,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-134726",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T16:18:21Z",
+"reasons": [
+"CVSS 8.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-134726: A remote attacker can make SpamAssassin pass a message unscored, on systems with a version of Perl's Encode module before 2.77 (the version…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134726",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
 "CVE-2026-134736": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -153443,6 +154048,40 @@
 {
 "points": 2,
 "term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-136456": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-136456"
+],
+"cvss": 9.8,
+"epss": 0.00463,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-136456",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T15:23:11Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-136456: Apache Pinot versions 1.0.0 through 1.6.0 have an authentication bypass affecting broker administration when ZooKeeper-backed Basic Auth is…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136456",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
 "tier": 2,
 "vendor": "Apache"
 }
@@ -158085,16 +158724,91 @@
 ]
 },
 "CVE-2026-138348": {
+"alerted": true,
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-138348"
 ],
 "cvss": 8.8,
+"epss": 0.0123,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-138348",
-"last_seen": "2026-12-17",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-18",
 "published": "2026-12-17T15:23:13Z",
+"reasons": [
+"CVSS 8.8",
+"remote code execution",
+"matches Apache (Tier 2)"
+],
+"route": "alert",
+"score": 7,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD",
+"Zero Day Initiative"
+],
+"title": "CVE-2026-138348: Apache Pinot 1.3.0 through 1.6.0 accepts unregistered plan-node types during time-series worker plan deserialization and allows Groovy…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138348",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-138349": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138349"
+],
+"cvss": 7.2,
+"epss": 0.00354,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-138349",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T15:23:14Z",
+"reasons": [
+"CVSS 7.2",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-138349: In Apache Pinot 0.12.0 through 1.6.0, controllers configured with ZooKeeper-backed Basic Auth did not consistently require administrator…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138349",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-138350": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138350"
+],
+"cvss": 8.8,
+"epss": 0.00432,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-138350",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T15:23:14Z",
 "reasons": [
 "CVSS 8.8",
 "matches Apache (Tier 2)"
@@ -158106,8 +158820,42 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-138348: Apache Pinot 1.3.0 through 1.6.0 accepts unregistered plan-node types during time-series worker plan deserialization and allows Groovy…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138348",
+"title": "CVE-2026-138350: Apache Pinot 0.10.0 through 1.6.0 inclusive does not enforce the ingestion Groovy setting on transforms defined in schema fields",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138350",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-138351": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138351"
+],
+"cvss": 9.8,
+"epss": 0.00437,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-138351",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T15:23:14Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-138351: Apache Pinot 0.11.0 through 1.6.0 uses a fixed bootstrap password when a controller configured for ZooKeeper Basic Auth initializes an…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138351",
 "vendor_matches": [
 {
 "points": 2,
@@ -163732,6 +164480,74 @@
 }
 ]
 },
+"CVE-2026-140173": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140173"
+],
+"cvss": 8.1,
+"epss": 0.00391,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-140173",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T15:23:17Z",
+"reasons": [
+"CVSS 8.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-140173: Apache Pinot 0.11.0 through 1.6.0 insufficiently validates copy sources for segment metadata uploads",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140173",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-140174": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140174"
+],
+"cvss": 8.1,
+"epss": 0.0033,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-140174",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T15:23:17Z",
+"reasons": [
+"CVSS 8.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-140174: The Apache Pinot controller omits the table-scoped DeleteSegment authorization check for time-window segment deletion",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140174",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
 "CVE-2026-140178": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -163755,6 +164571,40 @@
 "term": "Acrobat",
 "tier": 2,
 "vendor": "Adobe"
+}
+]
+},
+"CVE-2026-140183": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140183"
+],
+"cvss": 9.1,
+"epss": 0.00364,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-140183",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T15:23:17Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-140183: Apache Pinot 0.5.0 through 1.6.0 can spend excessive controller worker time processing deeply nested archive paths during segment uploads",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140183",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
 }
 ]
 },
@@ -163810,6 +164660,40 @@
 "term": "Acrobat",
 "tier": 2,
 "vendor": "Adobe"
+}
+]
+},
+"CVE-2026-140191": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140191"
+],
+"cvss": 8.8,
+"epss": 0.00349,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-140191",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T15:23:18Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-140191: Apache Pinot's controller did not adequately restrict the storage locations supplied with segment metadata uploads",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140191",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
 }
 ]
 },
@@ -164512,6 +165396,40 @@
 "term": "NetScaler",
 "tier": 1,
 "vendor": "Citrix"
+}
+]
+},
+"CVE-2026-141153": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-141153"
+],
+"cvss": 7.5,
+"epss": 0.00158,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-141153",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T16:18:22Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-141153: A remote attacker can bypass DNS blocklist checks and get SPF, DMARC, and welcomelist passes for forged mail in SpamAssassin by sending a…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141153",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
 }
 ]
 },
@@ -166621,7 +167539,7 @@
 "epss": 0.00438,
 "first_seen": "2026-12-09T19:20:14Z",
 "id": "CVE-2026-141691",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-18",
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -182537,6 +183455,40 @@
 }
 ]
 },
+"CVE-2026-144415": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-144415"
+],
+"cvss": 9.1,
+"epss": 0.0033,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-144415",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T15:23:27Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-144415: Apache Pinot Controller validates submitted schemas against stored table configuration before enforcing controller authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144415",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
 "CVE-2026-144427": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -185622,12 +186574,13 @@
 "cve_ids": [
 "CVE-2026-145708"
 ],
-"cvss": 5.9,
+"cvss": 7.5,
+"epss": 0.00873,
 "first_seen": "2026-12-08T20:55:41Z",
 "id": "CVE-2026-145708",
 "last_seen": "2026-12-18",
-"route": "drop",
-"score": 2,
+"route": "digest",
+"score": 4,
 "source": "NVD",
 "source_type": "nvd",
 "sources": [
@@ -185819,6 +186772,40 @@
 ],
 "title": "CVE-2026-145765: A remote attacker can get DKIM author signature and welcomelist passes for forged mail in SpamAssassin by sending a message with a crafted…",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145765",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-145774": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-145774"
+],
+"cvss": 9.8,
+"epss": 0.00218,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-145774",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T16:18:23Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-145774: A remote attacker can get SPF welcomelist and DMARC passes for forged mail in SpamAssassin by sending a message with a crafted HELO name or…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145774",
 "vendor_matches": [
 {
 "points": 2,
@@ -188977,6 +189964,39 @@
 }
 ]
 },
+"CVE-2026-146652": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146652"
+],
+"cvss": 7.0,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-146652",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T19:17:52Z",
+"reasons": [
+"CVSS 7.0",
+"matches ConnectWise (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-146652: In ConnectWise RMM™ scripting plugin versions prior to 1247, the plugin on Windows applied directory permissions that could allow an…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146652",
+"vendor_matches": [
+{
+"points": 2,
+"term": "ConnectWise",
+"tier": 3,
+"vendor": "ConnectWise"
+}
+]
+},
 "CVE-2026-146675": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -189141,8 +190161,13 @@
 ]
 },
 "CVE-2026-146857": {
+"alerted": true,
+"alerted_tags": [
+"cisa_kev",
+"vulncheck_kev"
+],
 "category": "vulnerabilities",
-"coverage_count": 2,
+"coverage_count": 3,
 "cve_ids": [
 "CVE-2026-146857"
 ],
@@ -189152,27 +190177,34 @@
 "last_seen": "2026-12-18",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
-"new VulnCheck KEV",
+"new CISA KEV",
 "CVSS 7.2",
-"capped: not on watchlist"
+"3 sources"
 ],
-"route": "digest",
-"score": 6,
+"route": "alert",
+"score": 10,
 "source": "VulnCheck KEV",
 "source_type": "vulncheck_kev",
 "sources": [
+"CISA KEV",
 "NVD",
 "VulnCheck KEV"
 ],
 "tags": [
+"cisa_kev",
 "vulncheck_kev"
 ],
 "title": "CVE-2026-146857: Mitel micollab Improper Neutralization of Special Elements used in an SQL Command",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
 },
 "CVE-2026-146859": {
+"alerted": true,
+"alerted_tags": [
+"cisa_kev",
+"vulncheck_kev"
+],
 "category": "vulnerabilities",
-"coverage_count": 2,
+"coverage_count": 3,
 "cve_ids": [
 "CVE-2026-146859"
 ],
@@ -189182,19 +190214,21 @@
 "last_seen": "2026-12-18",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
-"new VulnCheck KEV",
+"new CISA KEV",
 "CVSS 7.2",
-"capped: not on watchlist"
+"3 sources"
 ],
-"route": "digest",
-"score": 6,
+"route": "alert",
+"score": 10,
 "source": "VulnCheck KEV",
 "source_type": "vulncheck_kev",
 "sources": [
+"CISA KEV",
 "NVD",
 "VulnCheck KEV"
 ],
 "tags": [
+"cisa_kev",
 "vulncheck_kev"
 ],
 "title": "CVE-2026-146859: Mitel micollab Improper Neutralization of Special Elements used in an OS Command",
@@ -189235,8 +190269,13 @@
 ]
 },
 "CVE-2026-146868": {
+"alerted": true,
+"alerted_tags": [
+"cisa_kev",
+"vulncheck_kev"
+],
 "category": "vulnerabilities",
-"coverage_count": 2,
+"coverage_count": 3,
 "cve_ids": [
 "CVE-2026-146868"
 ],
@@ -189246,27 +190285,34 @@
 "last_seen": "2026-12-18",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
-"new VulnCheck KEV",
+"new CISA KEV",
 "CVSS 9.9",
-"capped: not on watchlist"
+"3 sources"
 ],
-"route": "digest",
-"score": 6,
+"route": "alert",
+"score": 10,
 "source": "VulnCheck KEV",
 "source_type": "vulncheck_kev",
 "sources": [
+"CISA KEV",
 "NVD",
 "VulnCheck KEV"
 ],
 "tags": [
+"cisa_kev",
 "vulncheck_kev"
 ],
 "title": "CVE-2026-146868: Mitel micollab Unrestricted Upload of File with Dangerous Type",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
 },
 "CVE-2026-146879": {
+"alerted": true,
+"alerted_tags": [
+"cisa_kev",
+"vulncheck_kev"
+],
 "category": "vulnerabilities",
-"coverage_count": 2,
+"coverage_count": 3,
 "cve_ids": [
 "CVE-2026-146879"
 ],
@@ -189279,27 +190325,34 @@
 "last_seen": "2026-12-18",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
-"new VulnCheck KEV",
+"new CISA KEV",
 "unauthenticated",
-"capped: not on watchlist"
+"3 sources"
 ],
-"route": "digest",
-"score": 6,
+"route": "alert",
+"score": 10,
 "source": "VulnCheck KEV",
 "source_type": "vulncheck_kev",
 "sources": [
+"CISA KEV",
 "NVD",
 "VulnCheck KEV"
 ],
 "tags": [
+"cisa_kev",
 "vulncheck_kev"
 ],
 "title": "CVE-2026-146879: Mitel micollab Use of Hard-coded Credentials",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
 },
 "CVE-2026-146888": {
+"alerted": true,
+"alerted_tags": [
+"cisa_kev",
+"vulncheck_kev"
+],
 "category": "vulnerabilities",
-"coverage_count": 3,
+"coverage_count": 4,
 "cve_ids": [
 "CVE-2026-146888"
 ],
@@ -189313,22 +190366,23 @@
 "last_seen": "2026-12-18",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
-"new VulnCheck KEV",
+"new CISA KEV",
 "CVSS 9.0",
 "unauthenticated",
-"3 sources",
-"capped: not on watchlist"
+"4 sources"
 ],
-"route": "digest",
-"score": 6,
+"route": "alert",
+"score": 10,
 "source": "VulnCheck KEV",
 "source_type": "vulncheck_kev",
 "sources": [
+"CISA KEV",
 "NVD",
 "The Hacker News",
 "VulnCheck KEV"
 ],
 "tags": [
+"cisa_kev",
 "vulncheck_kev"
 ],
 "title": "CVE-2026-146888: Mitel micollab Improper Neutralization of Special Elements used in an OS Command",
@@ -198238,6 +199292,74 @@
 }
 ]
 },
+"CVE-2026-148700": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-148700"
+],
+"cvss": 7.5,
+"epss": 0.00345,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-148700",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T15:23:53Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-148700: Incorrect authorization in the Apache Pinot single-stage query engine can disclose rows excluded by policies on physical tables behind a…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148700",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-148701": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-148701"
+],
+"cvss": 9.1,
+"epss": 0.00374,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-148701",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T15:23:53Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-148701: Apache Pinot 0.10.0 through 1.6.0 allows some direct single-stage server gRPC queries to invoke Groovy even when the broker or table query…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148701",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
 "CVE-2026-148703": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -198829,6 +199951,40 @@
 "term": "Fortinet",
 "tier": 1,
 "vendor": "Fortinet"
+}
+]
+},
+"CVE-2026-149217": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-149217"
+],
+"cvss": 9.1,
+"epss": 0.00345,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-149217",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T15:23:55Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-149217: Apache Pinot 1.6.0 is affected when the broker uses either built-in Basic Auth provider, whether backed by configured principals or…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149217",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
 }
 ]
 },
@@ -200846,7 +202002,7 @@
 "cvss": 9.3,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-150536",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-18",
 "published": "2026-12-17T15:24:23Z",
 "reasons": [
 "CVSS 9.3",
@@ -201011,7 +202167,7 @@
 "cvss": 10.0,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-150543",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-18",
 "published": "2026-12-17T15:24:25Z",
 "reasons": [
 "CVSS 10.0",
@@ -201247,7 +202403,7 @@
 "cvss": 10.0,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-150577",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-18",
 "published": "2026-12-17T15:24:28Z",
 "reasons": [
 "CVSS 10.0",
@@ -201346,7 +202502,7 @@
 "cvss": 8.6,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-150582",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-18",
 "published": "2026-12-17T15:24:29Z",
 "reasons": [
 "CVSS 8.6",
@@ -202016,60 +203172,76 @@
 ]
 },
 "CVE-2026-152070": {
+"alerted": true,
+"alerted_tags": [
+"cisa_kev",
+"vulncheck_kev"
+],
 "category": "vulnerabilities",
-"coverage_count": 2,
+"coverage_count": 3,
 "cve_ids": [
 "CVE-2026-152070"
 ],
 "cvss": 8.8,
+"epss": 0.0014,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-152070",
 "last_seen": "2026-12-18",
 "published": "2026-12-17T00:00:00Z",
 "reasons": [
-"new VulnCheck KEV",
+"new CISA KEV",
 "CVSS 8.8",
-"capped: not on watchlist"
+"3 sources"
 ],
-"route": "digest",
-"score": 6,
+"route": "alert",
+"score": 10,
 "source": "VulnCheck KEV",
 "source_type": "vulncheck_kev",
 "sources": [
+"CISA KEV",
 "NVD",
 "VulnCheck KEV"
 ],
 "tags": [
+"cisa_kev",
 "vulncheck_kev"
 ],
 "title": "CVE-2026-152070: Incorrect Authorization",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
 },
 "CVE-2026-152079": {
+"alerted": true,
+"alerted_tags": [
+"cisa_kev",
+"vulncheck_kev"
+],
 "category": "vulnerabilities",
-"coverage_count": 2,
+"coverage_count": 3,
 "cve_ids": [
 "CVE-2026-152079"
 ],
 "cvss": 8.8,
+"epss": 0.00818,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-152079",
 "last_seen": "2026-12-18",
 "published": "2026-12-17T00:00:00Z",
 "reasons": [
-"new VulnCheck KEV",
+"new CISA KEV",
 "CVSS 8.8",
-"capped: not on watchlist"
+"3 sources"
 ],
-"route": "digest",
-"score": 6,
+"route": "alert",
+"score": 10,
 "source": "VulnCheck KEV",
 "source_type": "vulncheck_kev",
 "sources": [
+"CISA KEV",
 "NVD",
 "VulnCheck KEV"
 ],
 "tags": [
+"cisa_kev",
 "vulncheck_kev"
 ],
 "title": "CVE-2026-152079: Improper Neutralization of Special Elements used in an OS Command",
@@ -203507,7 +204679,7 @@
 "cvss": 8.3,
 "first_seen": "2026-12-17T22:32:40Z",
 "id": "CVE-2026-152994",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-18",
 "published": "2026-12-17T21:18:03Z",
 "reasons": [
 "CVSS 8.3",
@@ -203540,7 +204712,7 @@
 "cvss": 8.3,
 "first_seen": "2026-12-17T22:32:40Z",
 "id": "CVE-2026-152996",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-18",
 "published": "2026-12-17T21:18:04Z",
 "reasons": [
 "CVSS 8.3",
@@ -210030,7 +211202,7 @@
 "cvss": 8.2,
 "first_seen": "2026-12-17T22:32:40Z",
 "id": "CVE-2026-154223",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-18",
 "published": "2026-12-17T21:18:06Z",
 "reasons": [
 "CVSS 8.2",
@@ -210269,8 +211441,13 @@
 ]
 },
 "CVE-2026-155111": {
+"alerted": true,
+"alerted_tags": [
+"cisa_kev",
+"vulncheck_kev"
+],
 "category": "vulnerabilities",
-"coverage_count": 2,
+"coverage_count": 3,
 "cve_ids": [
 "CVE-2026-155111"
 ],
@@ -210283,28 +211460,35 @@
 "last_seen": "2026-12-18",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
-"new VulnCheck KEV",
+"new CISA KEV",
 "CVSS 8.1",
 "unauthenticated",
-"capped: not on watchlist"
+"3 sources"
 ],
-"route": "digest",
-"score": 6,
+"route": "alert",
+"score": 10,
 "source": "VulnCheck KEV",
 "source_type": "vulncheck_kev",
 "sources": [
+"CISA KEV",
 "NVD",
 "VulnCheck KEV"
 ],
 "tags": [
+"cisa_kev",
 "vulncheck_kev"
 ],
 "title": "CVE-2026-155111: Mitel micollab Initialization of a Resource with an Insecure Default",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
 },
 "CVE-2026-155112": {
+"alerted": true,
+"alerted_tags": [
+"cisa_kev",
+"vulncheck_kev"
+],
 "category": "vulnerabilities",
-"coverage_count": 2,
+"coverage_count": 3,
 "cve_ids": [
 "CVE-2026-155112"
 ],
@@ -210314,27 +211498,34 @@
 "last_seen": "2026-12-18",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
-"new VulnCheck KEV",
+"new CISA KEV",
 "CVSS 8.8",
-"capped: not on watchlist"
+"3 sources"
 ],
-"route": "digest",
-"score": 6,
+"route": "alert",
+"score": 10,
 "source": "VulnCheck KEV",
 "source_type": "vulncheck_kev",
 "sources": [
+"CISA KEV",
 "NVD",
 "VulnCheck KEV"
 ],
 "tags": [
+"cisa_kev",
 "vulncheck_kev"
 ],
 "title": "CVE-2026-155112: Mitel micollab Improper Neutralization of Special Elements used in an OS Command",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
 },
 "CVE-2026-155117": {
+"alerted": true,
+"alerted_tags": [
+"cisa_kev",
+"vulncheck_kev"
+],
 "category": "vulnerabilities",
-"coverage_count": 2,
+"coverage_count": 3,
 "cve_ids": [
 "CVE-2026-155117"
 ],
@@ -210344,20 +211535,22 @@
 "last_seen": "2026-12-18",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
-"new VulnCheck KEV",
+"new CISA KEV",
 "CVSS 7.8",
 "topic: npm",
-"capped: not on watchlist"
+"3 sources"
 ],
-"route": "digest",
-"score": 6,
+"route": "alert",
+"score": 10,
 "source": "VulnCheck KEV",
 "source_type": "vulncheck_kev",
 "sources": [
+"CISA KEV",
 "NVD",
 "VulnCheck KEV"
 ],
 "tags": [
+"cisa_kev",
 "vulncheck_kev"
 ],
 "title": "CVE-2026-155117: Mitel micollab Untrusted Search Path",
@@ -210468,6 +211661,40 @@
 }
 ]
 },
+"CVE-2026-155245": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155245"
+],
+"cvss": 8.8,
+"epss": 0.00217,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-155245",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T20:18:35Z",
+"reasons": [
+"CVSS 8.8",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-155245: Use after free in Paint in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to read memory inside the sandbox via a crafted…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155245",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
 "CVE-2026-155247": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -210558,6 +211785,40 @@
 ],
 "title": "CVE-2026-155249: Buffer overflow in Media in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code inside the sandbox…",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155249",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+"CVE-2026-155252": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155252"
+],
+"cvss": 8.1,
+"epss": 0.0023,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-155252",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T20:18:36Z",
+"reasons": [
+"CVSS 8.1",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-155252: Integer overflow in Scroll in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to bypass web origin policy via a crafted…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155252",
 "vendor_matches": [
 {
 "points": 2,
@@ -210701,6 +211962,138 @@
 "term": "Google",
 "tier": 2,
 "vendor": "Google"
+}
+]
+},
+"CVE-2026-155687": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155687"
+],
+"cvss": 8.3,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-155687",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T21:18:20Z",
+"reasons": [
+"CVSS 8.3",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-155687: Improper link resolution before file access exists in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155687",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+"CVE-2026-155688": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155688"
+],
+"cvss": 7.0,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-155688",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T21:18:20Z",
+"reasons": [
+"CVSS 7.0",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-155688: Disclosure of version control metadata exists in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155688",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+"CVE-2026-155808": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155808"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-155808",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T20:19:16Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache Tomcat (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-155808: qcadoo MES before 3.2.3 contains a missing authorization vulnerability in the report development console of the qcadoo framework, where…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155808",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Tomcat",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-155918": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155918"
+],
+"cvss": 7.3,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-155918",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T21:18:28Z",
+"reasons": [
+"CVSS 7.3",
+"matches Linux kernel sudo (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-155918: Sudo 1.8.6 through 1.9.17p2 contains a privilege escalation vulnerability that allows local users to bypass site Defaults settings because…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155918",
+"vendor_matches": [
+{
+"points": 2,
+"term": "sudo",
+"tier": 2,
+"vendor": "Linux kernel"
 }
 ]
 },
@@ -212293,6 +213686,36 @@
 "vendor": "Microsoft"
 }
 ]
+},
+"CVE-2026-40762": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-40762"
+],
+"cvss": 7.5,
+"epss": 0.00251,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-40762",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.5",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-40762: wpengine wpgraphql Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40762"
 },
 "CVE-2026-41086": {
 "category": "vulnerabilities",
@@ -214897,7 +216320,7 @@
 "cvss": 8.6,
 "first_seen": "2026-12-07T23:44:27Z",
 "id": "CVE-2026-62970",
-"last_seen": "2026-12-10",
+"last_seen": "2026-12-18",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -219103,7 +220526,7 @@
 "cvss": 9.3,
 "first_seen": "2026-12-09T05:31:22Z",
 "id": "CVE-2026-77631",
-"last_seen": "2026-12-11",
+"last_seen": "2026-12-18",
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -220028,7 +221451,7 @@
 "cvss": 8.2,
 "first_seen": "2026-12-08T20:55:41Z",
 "id": "CVE-2026-81173",
-"last_seen": "2026-12-10",
+"last_seen": "2026-12-18",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -220060,7 +221483,7 @@
 "cvss": 7.5,
 "first_seen": "2026-12-07T23:44:27Z",
 "id": "CVE-2026-81193",
-"last_seen": "2026-12-07",
+"last_seen": "2026-12-18",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -220269,6 +221692,36 @@
 "vendor": "WatchGuard"
 }
 ]
+},
+"CVE-2026-81775": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-81775"
+],
+"cvss": 7.1,
+"epss": 0.0018,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "CVE-2026-81775",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-81775: estatik estatik Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81775"
 },
 "CVE-2026-81949": {
 "category": "vulnerabilities",
@@ -222347,7 +223800,7 @@
 "cvss": 7.7,
 "first_seen": "2026-12-11T01:41:57Z",
 "id": "CVE-2026-85276",
-"last_seen": "2026-12-16",
+"last_seen": "2026-12-18",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -222483,7 +223936,7 @@
 "cvss": 7.7,
 "first_seen": "2026-12-12T08:48:36Z",
 "id": "CVE-2026-85735",
-"last_seen": "2026-12-12",
+"last_seen": "2026-12-18",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -223254,7 +224707,7 @@
 "cvss": 7.5,
 "first_seen": "2026-12-11T01:41:57Z",
 "id": "CVE-2026-87007",
-"last_seen": "2026-12-11",
+"last_seen": "2026-12-18",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -228027,7 +229480,7 @@
 "cvss": 9.0,
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-95855",
-"last_seen": "2026-12-15",
+"last_seen": "2026-12-18",
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -228053,7 +229506,7 @@
 "cvss": 9.5,
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-95856",
-"last_seen": "2026-12-11",
+"last_seen": "2026-12-18",
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -228079,7 +229532,7 @@
 "cvss": 8.8,
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-95857",
-"last_seen": "2026-12-11",
+"last_seen": "2026-12-18",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -228105,7 +229558,7 @@
 "cvss": 9.0,
 "first_seen": "2026-12-10T08:21:33Z",
 "id": "CVE-2026-95858",
-"last_seen": "2026-12-11",
+"last_seen": "2026-12-18",
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -246836,6 +248289,22 @@
 ],
 "weight": 1
 },
+"b3f923148446584af548876a77e98a92c0c10d649379cda23016e72349f9895d": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "b3f923148446584af548876a77e98a92c0c10d649379cda23016e72349f9895d",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T20:12:09Z",
+"route": "drop",
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+"url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+},
 "b405e95fdbd20efd9d8a2ce0ad37d4d97927496604c49dd6f83a8fa25efa9a5b": {
 "category": "security",
 "coverage_count": 1,
@@ -251820,6 +253289,27 @@
 ],
 "weight": 1
 },
+"c2c17ea2ed9b2d7b9c2737ef1c9144dba66948f805cf3bd8a6348b6fbc24498d": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "c2c17ea2ed9b2d7b9c2737ef1c9144dba66948f805cf3bd8a6348b6fbc24498d",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T22:14:40Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "US government to extend Trump tariff refunds to small importers",
+"url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+"weight": 1
+},
 "c2e657b4d7fdd47c4472e3f97f5b83371097c418c41973ff6dd37951e8c05b0d": {
 "category": "tech",
 "coverage_count": 1,
@@ -253775,6 +255265,27 @@
 ],
 "weight": 1
 },
+"c8efcd682056b9f50d4dc3a77cebec301a2a694cb63bd9420ffc085b423a2587": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "c8efcd682056b9f50d4dc3a77cebec301a2a694cb63bd9420ffc085b423a2587",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T18:45:27Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
+"weight": 1
+},
 "c8fee74ccba3d6e4f0e2071fc2854b91f81ac223405c95ae7eb5a00a1978ebdc": {
 "category": "world",
 "coverage_count": 1,
@@ -255434,6 +256945,22 @@
 "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
 "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo",
 "weight": 1
+},
+"ce2b0a20b6c5487ea8cc995e94a5601dc0fe1924118a2dd79a501c4fea28525e": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "ce2b0a20b6c5487ea8cc995e94a5601dc0fe1924118a2dd79a501c4fea28525e",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T22:55:02Z",
+"route": "drop",
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+"url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean"
 },
 "ce374ac016f3fc0600b1f34988224a3d3705e7c30c821f531b0e71fd2b689139": {
 "category": "security",
@@ -259181,6 +260708,22 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"d86d23660c387c04297b1e358f7cdc983209c986dd2dc12836bd5841ffa97e71": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "d86d23660c387c04297b1e358f7cdc983209c986dd2dc12836bd5841ffa97e71",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T19:01:12Z",
+"route": "drop",
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+"url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"
 },
 "d88529954c3fe71d782283ebef1d62c3edea4f259ea6eeaf297eb5ef0efffc9b": {
 "category": "world",
@@ -263965,16 +265508,24 @@
 },
 "e755eeb5a58a7698eaed05f411f2db3c702b7f6f68620039c131fa3a766491df": {
 "category": "security",
-"coverage_count": 1,
+"coverage_count": 2,
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "e755eeb5a58a7698eaed05f411f2db3c702b7f6f68620039c131fa3a766491df",
+"keyword_hits": [
+"data breach"
+],
 "last_seen": "2026-12-18",
 "published": "2026-12-18T08:13:51Z",
-"route": "drop",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
 "source": "BleepingComputer",
 "source_type": "rss",
 "sources": [
-"BleepingComputer"
+"BleepingComputer",
+"SecurityWeek"
 ],
 "title": "1Password links November security breach to fake job interview",
 "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
@@ -264818,6 +266369,27 @@
 "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
 "weight": 1
 },
+"e9ed49915e62b37c718fd65b4000b7db546c84f079102f2ffe706ac9ede88404": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "e9ed49915e62b37c718fd65b4000b7db546c84f079102f2ffe706ac9ede88404",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T20:47:45Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+"url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+"weight": 1
+},
 "e9f11153634a621fa4d59e3f9fe5dbf952ba901aebd1a9fb48e3ac3e61294dff": {
 "category": "world",
 "coverage_count": 1,
@@ -264893,6 +266465,27 @@
 "sources": [
 "BleepingComputer"
 ]
+},
+"ea157d9b023f5128cfeceb6536ad414b6d5af2ca983df81826fd037e51b776d1": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "ea157d9b023f5128cfeceb6536ad414b6d5af2ca983df81826fd037e51b776d1",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T19:47:42Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Serbia raises death toll from arms factory explosions to 16 people",
+"url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+"weight": 1
 },
 "ea1c076c6d4831b570a8c1b502878825b8d7d91f701461c846f0c473c6af0df9": {
 "category": "world",
@@ -268467,6 +270060,30 @@
 }
 ]
 },
+"f3d38b86d87510844e64b87eb518c03d3b3631d7abc80323a964e21b17066bf9": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "f3d38b86d87510844e64b87eb518c03d3b3631d7abc80323a964e21b17066bf9",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T18:06:01Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Anna's Archive Torrent Swarm Triage",
+"url": "https://project-elyx.github.io/ATor/",
+"weight": 3
+},
 "f3e8e1f91c11c5bfed7afdffd8553ad87e22249cec5498bfe475b696e95762c7": {
 "category": "world",
 "coverage_count": 1,
@@ -268625,6 +270242,22 @@
 "sources": [
 "Zero Day Initiative"
 ]
+},
+"f4596ca4ef52d3edfa660970f4be2b1739bd2b8511a6371815e52120463ff43c": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "f4596ca4ef52d3edfa660970f4be2b1739bd2b8511a6371815e52120463ff43c",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T19:54:51Z",
+"route": "drop",
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"title": "Side-channel attack could leak 1Password vault data to any site",
+"url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
 },
 "f45b30d615229a1f312e6abf447d88172d4bd8fbca1fdf0d1fcae298caa8f7d3": {
 "category": "world",
@@ -269356,6 +270989,22 @@
 ],
 "weight": 1
 },
+"f64b5b92f4c05e8cd89cba2b04a8052cdf74d7e780f950dd50d3f4ef1917a404": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "f64b5b92f4c05e8cd89cba2b04a8052cdf74d7e780f950dd50d3f4ef1917a404",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T21:11:31Z",
+"route": "drop",
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"title": "FreshBooks takes accounting platform offline after security threat",
+"url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+},
 "f67bc7284458de0bdff557fbf540bb03772af8c079bcdf89a3d1cef4a4537e67": {
 "category": "world",
 "coverage_count": 1,
@@ -269751,6 +271400,30 @@
 "BBC World"
 ],
 "weight": 1
+},
+"f7b8543f1c79a241e4c733b86407ec6a49f42b0036b6bedff3841efad2367a08": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "f7b8543f1c79a241e4c733b86407ec6a49f42b0036b6bedff3841efad2367a08",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T16:15:01Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Anthropic's Rattle Language",
+"url": "https://github.com/anthropics/rattle",
+"weight": 3
 },
 "f7ba47fd6e8edb17fc47080b755e932c519d63ab06aab5a02e165b4e483520ec": {
 "category": "tech",
@@ -270864,6 +272537,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"fb92adebcedcdb2d76f43c2d2a2c0ae429ec89519fb75e5ef79a413471d1e1e5": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-18T22:28:28Z",
+"id": "fb92adebcedcdb2d76f43c2d2a2c0ae429ec89519fb75e5ef79a413471d1e1e5",
+"last_seen": "2026-12-18",
+"published": "2026-12-18T20:08:53Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "How tricky will it be to scrap the House of Lords?",
+"url": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
 "weight": 1
 },
 "fbaa647dd365915140c87081f6c55c6726d3d2929785c6293cd8850a8188f680": {
