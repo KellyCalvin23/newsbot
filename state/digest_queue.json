@@ -9090,5 +9090,382 @@
 ],
 "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-9387"
+],
+"cvss": 9.8,
+"epss": 0.0657,
+"first_seen": "2026-12-18T01:41:33Z",
+"id": "CVE-2025-9387",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "dcnetworks dcme-720_firmware. A vulnerability was found in DCN DCME-720 9.1.5.11. This affects an unknown function of the file /usr/local/www/function/audit/newstatistics/ip_block.php of the component Web Management Backend. Performing manipulation of the argument ip results in os command…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-9387: dcnetworks dcme-720_firmware Improper Neutralization of Special Elements used in a Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-9387"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2023-30135"
+],
+"cvss": 9.8,
+"epss": 0.02426,
+"first_seen": "2026-12-18T01:41:33Z",
+"id": "CVE-2023-30135",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Tenda ac18_firmware. Tenda AC18 v15.03.05.19(6318_)_cn was discovered to contain a command injection vulnerability via the deviceName parameter in the setUsbUnload function.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2023-30135: Tenda ac18_firmware Improper Neutralization of Special Elements used in a Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2023-30135"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-109489"
+],
+"cvss": 8.1,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-109489",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T16:00:00Z",
+"reasons": [
+"CVSS 8.1",
+"matches Microsoft Entra ID (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC",
+"NVD"
+],
+"summary": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
+"title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Entra ID",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-116716"
+],
+"cvss": 8.6,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-116716",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T16:00:00Z",
+"reasons": [
+"CVSS 8.6",
+"matches Azure (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC",
+"NVD"
+],
+"summary": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.",
+"title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Azure",
+"tier": 3,
+"vendor": "Azure"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-122186"
+],
+"cvss": 9.3,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-122186",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T16:00:00Z",
+"reasons": [
+"CVSS 9.3",
+"matches Microsoft (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC",
+"NVD"
+],
+"summary": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
+"title": "CVE-2026-122186 Microsoft Dataverse Elevation of Privilege Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-125148"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-125148",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T16:00:00Z",
+"reasons": [
+"CVSS 9.8",
+"matches Microsoft (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC",
+"NVD"
+],
+"summary": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
+"title": "CVE-2026-125148 Microsoft Purview Elevation of Privilege Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-136560"
+],
+"cvss": 7.4,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-136560",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T16:00:00Z",
+"reasons": [
+"CVSS 7.4",
+"matches Azure (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC",
+"NVD"
+],
+"summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.",
+"title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Azure",
+"tier": 3,
+"vendor": "Azure"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-139928"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-17T22:32:40Z",
+"id": "CVE-2026-139928",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T16:00:00Z",
+"reasons": [
+"CVSS 7.5",
+"matches Microsoft Exchange (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC",
+"NVD"
+],
+"summary": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.",
+"title": "CVE-2026-139928 Microsoft Exchange Online Spoofing Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Exchange",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-18T01:41:33Z",
+"id": "a8533ab2d5baa8be4fd0b1ee2252120a665d2aaa1972001dd13e9a55fbde8ce7",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-18",
+"published": "2026-12-17T22:35:32Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+"title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+"url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T01:41:33Z",
+"id": "b8cc10ea93e64d146154911f983c8b7b1b6b9a65291f33efbb714cfb080ed3fd",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T17:43:42Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "1Password autofill leaked name, email and partial card numbers",
+"url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T01:41:33Z",
+"id": "e8aab638df9c375e23aa78c477b12982adc50ce0927ed53a47a358bd23bb3ca8",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T04:44:07Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Unshredding the Epstein Files",
+"url": "https://thijs.net/posts/epstein-files-unshredded",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-18T01:41:33Z",
+"id": "7a42730d4fab3b47c941c9c694630c4d3962f8acd15add54392feee1f645f26a",
+"last_seen": "2026-12-18",
+"published": "2026-12-17T00:17:40Z",
+"reasons": [
+"matches Google (Tier 2)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Google Search now forcing login after 30 results",
+"url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+],
+"weight": 3
 }
 ]
