@@ -1188,40 +1188,6 @@
 {
 "category": "security",
 "coverage_count": 1,
-"cve_ids": [
-"CVE-2017-10271"
-],
-"epss": 0.99994,
-"first_seen": "2026-12-18T18:45:08Z",
-"id": "2ccdd663b06c613d5b3f0f90d6a044ca997ff19ee3e26de609926febfe60434b",
-"last_seen": "2026-12-18",
-"published": "2026-12-18T15:22:00Z",
-"reasons": [
-"EPSS 1.00",
-"matches Oracle WebLogic (Tier 2)"
-],
-"route": "digest",
-"score": 4,
-"source": "The Record",
-"source_type": "rss",
-"sources": [
-"The Record"
-],
-"summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
-"title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-"url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-"vendor_matches": [
-{
-"points": 2,
-"term": "WebLogic",
-"tier": 2,
-"vendor": "Oracle"
-}
-]
-},
-{
-"category": "security",
-"coverage_count": 1,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "abf5b8287a38db77abeaafe5e4ec25f165f7d1b723e5a6bd9481be0a1ceb182a",
 "keyword_hits": [
@@ -2457,6 +2423,113 @@
 ],
 "title": "Anthropic's Rattle Language",
 "url": "https://github.com/anthropics/rattle",
+"weight": 3
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-76790"
+],
+"cvss": 7.1,
+"epss": 0.00142,
+"first_seen": "2026-12-19T01:35:08Z",
+"id": "CVE-2026-76790",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-19",
+"published": "2026-12-18T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.1",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Estatik Estatik Real Estate Plugin. The Estatik Real Estate Plugin WordPress plugin before 4.3.5 does not sanitise and escape several values decoded from a request parameter before reflecting them back in an unauthenticated AJAX response, leading to Reflected Cross-Site Scripting.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-76790: estatik estatik Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76790"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-19T01:35:08Z",
+"id": "d84aaafabaa076415300907b01cbecc3ac8b382b5eb9de5f1bfed918abfdf6ec",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-19",
+"published": "2026-12-18T22:41:27Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+"title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+"url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-19T01:35:08Z",
+"id": "ac6d88e120818a214e0659cc8ede2601e8aa073acba1fa6f281f9782ac034b4f",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-19",
+"published": "2026-12-18T14:31:09Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
+"title": "Fake Job Interview Led to 1Password Data Breach",
+"url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-19T01:35:08Z",
+"id": "aa50c256b36672448dce647c6bd288fe11385dd6022c8bc19cf717079ea26c10",
+"last_seen": "2026-12-19",
+"published": "2026-12-18T12:25:18Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Ask HN: Should HN have its own /meet page?",
+"url": "https://news.ycombinator.com/item?id=50950472",
 "weight": 3
 }
 ]
