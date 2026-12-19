@@ -2531,5 +2531,276 @@
 "title": "Ask HN: Should HN have its own /meet page?",
 "url": "https://news.ycombinator.com/item?id=50950472",
 "weight": 3
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-55229"
+],
+"cvss": 7.5,
+"epss": 0.01357,
+"first_seen": "2026-12-19T06:54:00Z",
+"id": "CVE-2026-55229",
+"last_seen": "2026-12-19",
+"published": "2026-12-19T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.5",
+"topic: Docker",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "thecodingmachine gotenberg. Gotenberg is a Docker-powered stateless API for PDF files. Prior to 8.34.0, Gotenberg's /forms/libreoffice/convert endpoint allows a specially crafted document to cause LibreOffice to automatically retrieve external HTTP(S) resources and local file resources during…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-55229: thecodingmachine gotenberg Server-Side Request Forgery",
+"topic_hits": [
+"Docker"
+],
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55229"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2021-39141"
+],
+"epss": 0.16118,
+"first_seen": "2026-12-19T06:54:00Z",
+"id": "CVE-2021-39141",
+"last_seen": "2026-12-19",
+"published": "2026-12-19T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "XStream XStream. XStream is a simple library to serialize objects to XML and back again. In affected versions this vulnerability may allow a remote attacker to load and execute arbitrary code from a remote host only by manipulating the processed input stream. No user is affected, who followed the…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2021-39141: XStream XStream Unrestricted Upload of File with Dangerous Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2021-39141"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2021-39146"
+],
+"epss": 0.143,
+"first_seen": "2026-12-19T06:54:00Z",
+"id": "CVE-2021-39146",
+"last_seen": "2026-12-19",
+"published": "2026-12-19T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "XStream XStream. XStream is a simple library to serialize objects to XML and back again. In affected versions this vulnerability may allow a remote attacker to load and execute arbitrary code from a remote host only by manipulating the processed input stream. No user is affected, who followed the…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2021-39146: XStream XStream Unrestricted Upload of File with Dangerous Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2021-39146"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-110631"
+],
+"epss": 0.00868,
+"first_seen": "2026-12-19T06:54:00Z",
+"id": "CVE-2026-110631",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-19",
+"published": "2026-12-19T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": ". Komodo through 2.3.4 contains an authentication bypass vulnerability in the Periphery agent that allows unauthenticated attackers to connect as a trusted Core because empty core_public_keys and passkeys lists fail open by default. Attackers reaching port 8120 can present any generated keypair to…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-110631: Initialization of a Resource with an Insecure Default",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110631"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-53607"
+],
+"first_seen": "2026-12-19T06:54:00Z",
+"id": "CVE-2025-53607",
+"last_seen": "2026-12-19",
+"published": "2026-12-19T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": ".",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-53607:",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-53607"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-19T06:54:00Z",
+"id": "8bbaeb63610a6ccb107b34db207ad59e9be21b767511fea8c9e15ac59dc92abc",
+"last_seen": "2026-12-19",
+"published": "2026-12-19T01:45:19Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Expanding our safeguards on AI research",
+"url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-19T06:54:00Z",
+"id": "ac2cf4858ee863cbb1cecd4152d04cdfd334749c25410ab71fcaa93a490c015d",
+"last_seen": "2026-12-19",
+"published": "2026-12-18T21:24:54Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Muse Glimmer 1.5",
+"url": "https://dev.meta.ai/models/muse-glimmer",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-19T06:54:00Z",
+"id": "82c8cf4bf16006ec401e42a892deb3eb4aeb8302d7679760e48419bed9977fbd",
+"last_seen": "2026-12-19",
+"published": "2026-12-18T20:50:26Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "New versions of CockroachDB are going to be closed source",
+"url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-19T06:54:00Z",
+"id": "df59f74db93e05ce249b229a72dc475d09a3a4519b4c172a9d3e9d50a56fd5f1",
+"last_seen": "2026-12-19",
+"published": "2026-12-18T23:17:24Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Three bugs in Anthropic's verified Rattle parser",
+"url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-19T06:54:00Z",
+"id": "3260ad3c11903e666ae958880f1db0151284825fbad2b9931f65e912fd9237e6",
+"last_seen": "2026-12-19",
+"published": "2026-12-18T21:47:17Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "GTA VI Now Playable at 30 FPS on Linux",
+"url": "https://portwatch-vi.xyz/",
+"weight": 3
 }
 ]
