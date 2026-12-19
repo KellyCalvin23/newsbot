@@ -225,5 +225,134 @@
 "title": "The Future of Libjpeg-Turbo",
 "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
 "weight": 3
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-107811"
+],
+"cvss": 8.8,
+"epss": 0.00451,
+"first_seen": "2026-12-19T17:32:56Z",
+"id": "CVE-2026-107811",
+"last_seen": "2026-12-19",
+"published": "2026-12-19T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "nginxui nginx_ui. Nginx UI is a web user interface for the Nginx web server. From 2.0.0 until 2.5.0, ordinary authenticated users can access /api/nodes and /api/nodes/:id, whose responses serialize the node token field. The same token is accepted as X-Node-Secret by AuthRequired and maps the…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-107811: nginxui nginx_ui Exposure of Sensitive Information to an Unauthorized Actor",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107811"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-19T17:32:56Z",
+"id": "0ee841eb6f085572a321573d7efb1dfe7625d16b7518f62ac34909fb98d32451",
+"last_seen": "2026-12-19",
+"published": "2026-12-19T16:14:51Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Mitnc – MIT for everyone except Anthropic license",
+"url": "https://github.com/the-shop/mitnc",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-19T17:32:56Z",
+"id": "a63cdab709f0d490d5c23660899502019305b08089e0675a1edd6f5642d51ed9",
+"last_seen": "2026-12-19",
+"published": "2026-12-19T14:06:24Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+"url": "https://twitter.com/mark_k/status/2134189805395120497",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-19T17:32:56Z",
+"id": "ef905de6707d457af01d4461f634106400323f024467610b97c6756410e9c108",
+"last_seen": "2026-12-19",
+"published": "2026-12-19T03:07:18Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Ask HN: How can one help improve open models?",
+"url": "https://news.ycombinator.com/item?id=50960937",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-19T17:32:56Z",
+"id": "17ab59b400d17a6b829c124c9dc8c08862c8cc69497080ab14d5734a831ec9a6",
+"last_seen": "2026-12-19",
+"published": "2026-12-19T12:58:43Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "South Africa's Jansen announced his decision to quit the IPL late last month despite being retained by Punjab.",
+"title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+"weight": 1
 }
 ]
