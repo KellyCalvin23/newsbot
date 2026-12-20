@@ -130,5 +130,230 @@
 "title": "1Password to stop using Linux devices after fake job interview led to breach",
 "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
 "weight": 3
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-23537"
+],
+"cvss": 9.1,
+"epss": 0.00646,
+"first_seen": "2026-12-20T18:54:02Z",
+"id": "CVE-2026-23537",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-20",
+"published": "2026-12-20T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.1",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Feast Feast Feature Server. A vulnerability has been identified in the Feast Feature Server’s `/save-document` endpoint that allows an unauthenticated remote attacker to write arbitrary JSON files to the server's filesystem. Although the system attempts to restrict file locations, these protections…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-23537: Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23537"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-39363"
+],
+"cvss": 8.2,
+"epss": 0.03354,
+"first_seen": "2026-12-20T18:54:02Z",
+"id": "CVE-2026-39363",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.2",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "vitejs Vite. Vite is a frontend tooling framework for JavaScript. From 6.0.0 to before 6.4.2, 7.3.2, and 8.0.5, if it is possible to connect to the Vite dev server’s WebSocket without an Origin header, an attacker can invoke fetchModule via the custom WebSocket event vite:invoke and combine…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-39363: vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39363"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-20T18:54:02Z",
+"id": "97e787c25b97497c1bb3284fb0486f76cffdc6ff869e9086076383173519e8f2",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T09:50:06Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Show HN: A web browser for going down rabbit holes",
+"url": "https://news.ycombinator.com/item?id=50975131",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-20T18:54:02Z",
+"id": "328771f2898a4af61cca8db4e01871ca2d0e7b75a58a7c7b0b41cce3d9dd492a",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T16:41:00Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "It's already too late",
+"url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-20T18:54:02Z",
+"id": "6afb772c6011e1d3e3ab535b040f3b55de407eee882c11e5434356490e9803e5",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T11:13:15Z",
+"reasons": [
+"matches Cloudflare (Tier 3)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Cloudflare blocks users who try to avoid being fingerprinted",
+"url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Cloudflare",
+"tier": 3,
+"vendor": "Cloudflare"
+}
+],
+"weight": 3
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-20T18:54:02Z",
+"id": "deba891e0f07757276db00bd80457b5841fdf4c975531e6c625bdd4f1ab4102e",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T17:39:17Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+"title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-20T18:54:02Z",
+"id": "1fa99f848031450755d69d36e3bf30c13400ff40bbfdf8f57d86ecb6f8c10aa8",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T15:38:12Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
+"title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+"weight": 1
+},
+{
+"big_story_hits": [
+"invasion"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-20T18:54:02Z",
+"id": "11059b195c56ea793ebeb00678526fc98ff3ec11d249b45588f8ccd76a7060d9",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T15:29:28Z",
+"reasons": [
+"big story: invasion",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
+"title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+"url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+"weight": 1
 }
 ]
