@@ -355,5 +355,320 @@
 "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
 "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150035"
+],
+"cvss": 9.9,
+"epss": 0.00488,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-150035",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:11:34Z",
+"reasons": [
+"CVSS 9.9",
+"matches Azure (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A security issue was discovered in Cluster API Provider Azure (CAPZ) where AzureClusterIdentity.spec.allowedNamespaces was enforced only in the AzureCluster and AzureManagedControlPlane controllers. Other controllers that convert an AzureClusterIdentity into credentials did not check…",
+"title": "CVE-2026-150035: A security issue was discovered in Cluster API Provider Azure (CAPZ) where AzureClusterIdentity.spec.allowedNamespaces was enforced only in…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150035",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Azure",
+"tier": 3,
+"vendor": "Azure"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150191"
+],
+"cvss": 8.3,
+"epss": 0.00605,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-150191",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:11:37Z",
+"reasons": [
+"CVSS 8.3",
+"matches Linux kernel OpenSSL (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "`wolfSSL_X509_verify_cert()` loads each candidate issuer as a temporary CA and then checks the link against every CA still loaded. A stale temporary CA lets a forged leaf verify under a real intermediate and a trusted root. This is `OPENSSL_EXTRA` only (--enable-opensslextra, --enable-opensslall…",
+"title": "CVE-2026-150191: `wolfSSL_X509_verify_cert()` loads each candidate issuer as a temporary CA and then checks the link against every CA still loaded",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150191",
+"vendor_matches": [
+{
+"points": 2,
+"term": "OpenSSL",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-153059"
+],
+"cvss": 9.6,
+"epss": 0.00547,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-153059",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:14:28Z",
+"reasons": [
+"CVSS 9.6",
+"matches Azure (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A security issue was discovered in Cluster API Provider Azure (CAPZ) versions 1.18.0 and later where setting AzureClusterIdentity.spec.certPath causes the CAPZ controller manager to read an arbitrary file from its own pod filesystem, and the ASO credential controller copies the file contents into…",
+"title": "CVE-2026-153059: A security issue was discovered in Cluster API Provider Azure (CAPZ) versions 1.18.0 and later where setting…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153059",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Azure",
+"tier": 3,
+"vendor": "Azure"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-153060"
+],
+"cvss": 9.9,
+"epss": 0.00591,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-153060",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:14:29Z",
+"reasons": [
+"CVSS 9.9",
+"matches Azure (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A security issue was discovered in Cluster API Provider Azure (CAPZ) where the namespace field of AzureClusterIdentity.spec.clientSecret was not validated against the identity's own namespace. On management clusters where non-cluster-admin users can create or update AzureClusterIdentity objects, a…",
+"title": "CVE-2026-153060: A security issue was discovered in Cluster API Provider Azure (CAPZ) where the namespace field of AzureClusterIdentity.spec.clientSecret…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153060",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Azure",
+"tier": 3,
+"vendor": "Azure"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-153061"
+],
+"cvss": 8.5,
+"epss": 0.005,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-153061",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:14:29Z",
+"reasons": [
+"CVSS 8.5",
+"matches Azure (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Two flaws were discovered in Cluster API Provider Azure (CAPZ) versions 1.19.0 and later affecting AzureClusterIdentity objects of type UserAssignedIdentityCredential: (1) spec.userAssignedIdentityCredentialsPath was not restricted to operator-allowed directories, allowing a tenant to point at…",
+"title": "CVE-2026-153061: Two flaws were discovered in Cluster API Provider Azure (CAPZ) versions 1.19.0 and later affecting AzureClusterIdentity objects of type…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153061",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Azure",
+"tier": 3,
+"vendor": "Azure"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155377"
+],
+"cvss": 7.3,
+"epss": 0.00133,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-155377",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:16:05Z",
+"reasons": [
+"CVSS 7.3",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A flaw existed in the linuxkm (wolfSSL Linux kernel module) km_pkcs1_sign() and km_pkcs1pad_sign() implementations that could result in a kernel stack buffer overflow. The linuxkm pkcs1 sign implementations checked the input digest length was bounded by the RSA key size, but not that it matched…",
+"title": "CVE-2026-155377: A flaw existed in the linuxkm (wolfSSL Linux kernel module) km_pkcs1_sign() and km_pkcs1pad_sign() implementations that could result in a…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155377",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156181"
+],
+"cvss": 8.8,
+"epss": 0.00442,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-156181",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:17:18Z",
+"reasons": [
+"CVSS 8.8",
+"matches BerriAI LiteLLM (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "BerriAI LiteLLM 1.87.0 before 1.108.25, 1.109.0 before 1.112.2, and 1.113.0.dev1 before 1.113.0rc2 contains a server-side request forgery vulnerability because the Gemini managed agents /v1beta/agents routes do not restrict caller-supplied request fields such as the provider endpoint. Any API key…",
+"title": "CVE-2026-156181: BerriAI LiteLLM 1.87.0 before 1.108.25, 1.109.0 before 1.112.2, and 1.113.0.dev1 before 1.113.0rc2 contains a server-side request forgery…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156181",
+"vendor_matches": [
+{
+"points": 2,
+"term": "LiteLLM",
+"tier": 3,
+"vendor": "BerriAI"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156209"
+],
+"cvss": 8.5,
+"epss": 0.00238,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-156209",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:17:19Z",
+"reasons": [
+"CVSS 8.5",
+"matches N-able (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The N-able ProSpamFilter add-on for cPanel before v3.0.1797600620 does not reliably verify the calling process of a privileged helper binary. A local user with the ability to run commands on the server can bypass the check and obtain root-level access to the add-on's credentials.",
+"title": "CVE-2026-156209: The N-able ProSpamFilter add-on for cPanel before v3.0.1797600620 does not reliably verify the calling process of a privileged helper binary",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156209",
+"vendor_matches": [
+{
+"points": 2,
+"term": "N-able",
+"tier": 3,
+"vendor": "N-able"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156210"
+],
+"cvss": 8.5,
+"epss": 0.00238,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-156210",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:17:19Z",
+"reasons": [
+"CVSS 8.5",
+"matches N-able (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The N-able ProSpamFilter add-on for DirectAdmin before 4.0.1797661647 does not reliably verify the calling process of a privileged helper binary. A local user with the ability to run commands on the server can bypass the check and obtain root-level access to the add-on's credentials.",
+"title": "CVE-2026-156210: The N-able ProSpamFilter add-on for DirectAdmin before 4.0.1797661647 does not reliably verify the calling process of a privileged helper…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156210",
+"vendor_matches": [
+{
+"points": 2,
+"term": "N-able",
+"tier": 3,
+"vendor": "N-able"
+}
+]
 }
 ]

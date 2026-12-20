@@ -1865,7 +1865,7 @@
 "CVE-2026-97229"
 ],
 "meta": {
-"nvd_cursor": "2026-12-20T18:54:02Z"
+"nvd_cursor": "2026-12-20T22:14:56Z"
 },
 "seeded_sources": [
 "Al Jazeera",
@@ -3061,6 +3061,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"03a73ce63ff4ff38ce2a177c7976c8e6a7ba1b942a349cc812644d3e51084aa7": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "03a73ce63ff4ff38ce2a177c7976c8e6a7ba1b942a349cc812644d3e51084aa7",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T20:01:23Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+"url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
 "weight": 1
 },
 "03b69851ad33001f7bca499909150116f7b59694bc6eb6f32e384e1f75a65c59": {
@@ -21538,6 +21559,27 @@
 ],
 "weight": 1
 },
+"3e7bc384d8ee8d54b1301e7252ebf85c3b1a288baf5cfc75e6644021520e48a8": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "3e7bc384d8ee8d54b1301e7252ebf85c3b1a288baf5cfc75e6644021520e48a8",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T20:47:08Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+"weight": 1
+},
 "3e8591c389ab11f0584abb44bdd9cf9d1085874ce104abdd800b470fb0fc9cd5": {
 "category": "world",
 "coverage_count": 1,
@@ -28997,6 +29039,27 @@
 ],
 "title": "China launches new remote sensing satellite",
 "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
+"weight": 1
+},
+"54323e5255f3d4011d37a9e87f842f7b72425777680b7fc48a37b7e3bbf5db45": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "54323e5255f3d4011d37a9e87f842f7b72425777680b7fc48a37b7e3bbf5db45",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T20:19:08Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Who is Iran’s new oil minister, Hamid Bovard?",
+"url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
 "weight": 1
 },
 "54408e31f99743b54ffc7d4b8f554faff88a01c4b57ebdc413e7cacc3194186b": {
@@ -51147,6 +51210,27 @@
 ],
 "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
 "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+"weight": 1
+},
+"9984ee91787a731c33d8121b3fa41a62c78aa70a691ff195df3d22dab8dcfc59": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "9984ee91787a731c33d8121b3fa41a62c78aa70a691ff195df3d22dab8dcfc59",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T20:40:02Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Local New York governments sue Trump over Lake Ontario name change",
+"url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
 "weight": 1
 },
 "9985439e9d4cb4426b62ba71bc62d719864d3a450067f408f0fe032bd63ff991": {
@@ -113532,6 +113616,45 @@
 }
 ]
 },
+"CVE-2026-127465": {
+"alerted": true,
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-127465"
+],
+"cvss": 9.8,
+"epss": 0.00522,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-127465",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-20",
+"published": "2026-12-20T20:42:52Z",
+"reasons": [
+"CVSS 9.8",
+"unauthenticated",
+"matches Oracle (Tier 2)"
+],
+"route": "alert",
+"score": 9,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-127465: Vulnerability in the OpenGrok product of Oracle Open Source Projects",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Oracle",
+"tier": 2,
+"vendor": "Oracle"
+}
+]
+},
 "CVE-2026-127467": {
 "alerted": true,
 "category": "vulnerabilities",
@@ -114162,6 +114285,45 @@
 "sources": [
 "NVD"
 ],
+"vendor_matches": [
+{
+"points": 2,
+"term": "Oracle",
+"tier": 2,
+"vendor": "Oracle"
+}
+]
+},
+"CVE-2026-127503": {
+"alerted": true,
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-127503"
+],
+"cvss": 7.5,
+"epss": 0.00416,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-127503",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-20",
+"published": "2026-12-20T20:42:55Z",
+"reasons": [
+"CVSS 7.5",
+"unauthenticated",
+"matches Oracle (Tier 2)"
+],
+"route": "alert",
+"score": 7,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-127503: Vulnerability in the OpenGrok product of Oracle Open Source Projects",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127503",
 "vendor_matches": [
 {
 "points": 2,
@@ -115557,6 +115719,45 @@
 "sources": [
 "NVD"
 ],
+"vendor_matches": [
+{
+"points": 2,
+"term": "Oracle",
+"tier": 2,
+"vendor": "Oracle"
+}
+]
+},
+"CVE-2026-127586": {
+"alerted": true,
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-127586"
+],
+"cvss": 8.8,
+"epss": 0.00427,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-127586",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-20",
+"published": "2026-12-20T20:43:03Z",
+"reasons": [
+"CVSS 8.8",
+"unauthenticated",
+"matches Oracle (Tier 2)"
+],
+"route": "alert",
+"score": 7,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-127586: Vulnerability in the Oracle OCI CLI product of Oracle Open Source Projects",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127586",
 "vendor_matches": [
 {
 "points": 2,
@@ -118808,7 +119009,7 @@
 "cvss": 8.3,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-128873",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -128756,7 +128957,7 @@
 "cvss": 8.6,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-132164",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -128895,7 +129096,7 @@
 "cvss": 8.8,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-132171",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -129003,7 +129204,7 @@
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "alert",
 "score": 7,
 "source": "NVD",
@@ -139487,7 +139688,7 @@
 "cvss": 7.4,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-135900",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -139693,7 +139894,7 @@
 "cvss": 8.3,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-136239",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -141172,7 +141373,7 @@
 "cvss": 7.5,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-136646",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -141250,7 +141451,7 @@
 "cvss": 8.8,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-136664",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -173014,7 +173215,7 @@
 "epss": 0.00353,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-145931",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -173068,7 +173269,7 @@
 "epss": 0.00334,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-145952",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -173230,7 +173431,7 @@
 "epss": 0.0019,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146007",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -173311,7 +173512,7 @@
 "epss": 0.0019,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146023",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -173338,7 +173539,7 @@
 "epss": 0.00166,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146029",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -173365,7 +173566,7 @@
 "epss": 0.00156,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146036",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -173392,7 +173593,7 @@
 "epss": 0.00166,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146038",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -173473,7 +173674,7 @@
 "epss": 0.00156,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146061",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -173716,7 +173917,7 @@
 "epss": 0.00156,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146128",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -173905,7 +174106,7 @@
 "epss": 0.00366,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146151",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -173986,7 +174187,7 @@
 "epss": 0.00293,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146163",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -174040,7 +174241,7 @@
 "epss": 0.00293,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146168",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -174148,7 +174349,7 @@
 "epss": 0.00349,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146178",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -174175,7 +174376,7 @@
 "epss": 0.00349,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146180",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -174310,7 +174511,7 @@
 "epss": 0.00296,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146195",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -174337,7 +174538,7 @@
 "epss": 0.00353,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146197",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -174499,7 +174700,7 @@
 "epss": 0.00293,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146212",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -174607,7 +174808,7 @@
 "epss": 0.00305,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146224",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -174688,7 +174889,7 @@
 "epss": 0.00276,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146231",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -174715,7 +174916,7 @@
 "epss": 0.00276,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146232",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -174742,7 +174943,7 @@
 "epss": 0.00329,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146233",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -174823,7 +175024,7 @@
 "epss": 0.00319,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146237",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -174850,7 +175051,7 @@
 "epss": 0.00276,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-146238",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -175095,7 +175296,7 @@
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "alert",
 "score": 9,
 "source": "NVD",
@@ -175122,7 +175323,7 @@
 "epss": 0.00478,
 "first_seen": "2026-12-07T23:44:27Z",
 "id": "CVE-2026-146635",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -175153,7 +175354,7 @@
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-20",
 "route": "alert",
 "score": 9,
 "source": "NVD",
@@ -175425,7 +175626,7 @@
 "cvss": 7.2,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-146857",
-"last_seen": "2026-12-19",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
 "new CISA KEV",
@@ -175462,7 +175663,7 @@
 "cvss": 7.2,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-146859",
-"last_seen": "2026-12-19",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
 "new CISA KEV",
@@ -175526,7 +175727,7 @@
 "cvss": 9.9,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-146868",
-"last_seen": "2026-12-19",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
 "new CISA KEV",
@@ -175566,7 +175767,7 @@
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-12-19",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
 "new CISA KEV",
@@ -183909,7 +184110,7 @@
 "cvss": 8.8,
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "CVE-2026-148715",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T11:17:51Z",
 "reasons": [
 "CVSS 8.8",
@@ -185306,6 +185507,40 @@
 }
 ]
 },
+"CVE-2026-150035": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150035"
+],
+"cvss": 9.9,
+"epss": 0.00488,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-150035",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:11:34Z",
+"reasons": [
+"CVSS 9.9",
+"matches Azure (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-150035: A security issue was discovered in Cluster API Provider Azure (CAPZ) where AzureClusterIdentity.spec.allowedNamespaces was enforced only in…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150035",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Azure",
+"tier": 3,
+"vendor": "Azure"
+}
+]
+},
 "CVE-2026-150048": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -185421,6 +185656,40 @@
 {
 "points": 2,
 "term": "sudo",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+"CVE-2026-150191": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150191"
+],
+"cvss": 8.3,
+"epss": 0.00605,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-150191",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:11:37Z",
+"reasons": [
+"CVSS 8.3",
+"matches Linux kernel OpenSSL (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-150191: `wolfSSL_X509_verify_cert()` loads each candidate issuer as a temporary CA and then checks the link against every CA still loaded",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150191",
+"vendor_matches": [
+{
+"points": 2,
+"term": "OpenSSL",
 "tier": 2,
 "vendor": "Linux kernel"
 }
@@ -187086,7 +187355,7 @@
 "epss": 0.0014,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-152070",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-20",
 "route": "alert",
 "score": 10,
 "source": "VulnCheck KEV",
@@ -187116,7 +187385,7 @@
 "epss": 0.00818,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-152079",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-20",
 "route": "alert",
 "score": 10,
 "source": "VulnCheck KEV",
@@ -187280,7 +187549,7 @@
 "cvss": 8.3,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-152680",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T17:18:10Z",
 "reasons": [
 "CVSS 8.3",
@@ -187313,7 +187582,7 @@
 "cvss": 8.3,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-152683",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T17:18:10Z",
 "reasons": [
 "CVSS 8.3",
@@ -187346,7 +187615,7 @@
 "cvss": 7.8,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-152686",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T17:18:10Z",
 "reasons": [
 "CVSS 7.8",
@@ -187379,7 +187648,7 @@
 "cvss": 7.8,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-152687",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T17:18:10Z",
 "reasons": [
 "CVSS 7.8",
@@ -187412,7 +187681,7 @@
 "cvss": 7.8,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-152688",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T17:18:10Z",
 "reasons": [
 "CVSS 7.8",
@@ -187445,7 +187714,7 @@
 "cvss": 7.8,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-152690",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T17:18:11Z",
 "reasons": [
 "CVSS 7.8",
@@ -187478,7 +187747,7 @@
 "cvss": 7.8,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-152692",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T17:18:11Z",
 "reasons": [
 "CVSS 7.8",
@@ -187517,7 +187786,7 @@
 "cvss": 7.0,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-152693",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T17:18:11Z",
 "reasons": [
 "CVSS 7.0",
@@ -187550,7 +187819,7 @@
 "cvss": 7.8,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-152702",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T17:18:11Z",
 "reasons": [
 "CVSS 7.8",
@@ -187616,7 +187885,7 @@
 "cvss": 8.6,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-152705",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T17:18:12Z",
 "reasons": [
 "CVSS 8.6",
@@ -187649,7 +187918,7 @@
 "cvss": 8.8,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-152748",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T17:18:12Z",
 "reasons": [
 "CVSS 8.8",
@@ -188424,6 +188693,108 @@
 "term": "AWS",
 "tier": 3,
 "vendor": "AWS"
+}
+]
+},
+"CVE-2026-153059": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-153059"
+],
+"cvss": 9.6,
+"epss": 0.00547,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-153059",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:14:28Z",
+"reasons": [
+"CVSS 9.6",
+"matches Azure (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-153059: A security issue was discovered in Cluster API Provider Azure (CAPZ) versions 1.18.0 and later where setting…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153059",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Azure",
+"tier": 3,
+"vendor": "Azure"
+}
+]
+},
+"CVE-2026-153060": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-153060"
+],
+"cvss": 9.9,
+"epss": 0.00591,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-153060",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:14:29Z",
+"reasons": [
+"CVSS 9.9",
+"matches Azure (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-153060: A security issue was discovered in Cluster API Provider Azure (CAPZ) where the namespace field of AzureClusterIdentity.spec.clientSecret…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153060",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Azure",
+"tier": 3,
+"vendor": "Azure"
+}
+]
+},
+"CVE-2026-153061": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-153061"
+],
+"cvss": 8.5,
+"epss": 0.005,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-153061",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:14:29Z",
+"reasons": [
+"CVSS 8.5",
+"matches Azure (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-153061: Two flaws were discovered in Cluster API Provider Azure (CAPZ) versions 1.19.0 and later affecting AzureClusterIdentity objects of type…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153061",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Azure",
+"tier": 3,
+"vendor": "Azure"
 }
 ]
 },
@@ -195761,7 +196132,7 @@
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-12-19",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
 "new CISA KEV",
@@ -195799,7 +196170,7 @@
 "cvss": 8.8,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-155112",
-"last_seen": "2026-12-19",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
 "new CISA KEV",
@@ -195836,7 +196207,7 @@
 "cvss": 7.8,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-155117",
-"last_seen": "2026-12-19",
+"last_seen": "2026-12-20",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
 "new CISA KEV",
@@ -196224,6 +196595,40 @@
 }
 ]
 },
+"CVE-2026-155377": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155377"
+],
+"cvss": 7.3,
+"epss": 0.00133,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-155377",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:16:05Z",
+"reasons": [
+"CVSS 7.3",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-155377: A flaw existed in the linuxkm (wolfSSL Linux kernel module) km_pkcs1_sign() and km_pkcs1pad_sign() implementations that could result in a…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155377",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
 "CVE-2026-155638": {
 "alerted": true,
 "category": "vulnerabilities",
@@ -196417,6 +196822,147 @@
 ],
 "tags": [
 "vulncheck_kev"
+]
+},
+"CVE-2026-156015": {
+"alerted": true,
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156015"
+],
+"cvss": 9.3,
+"epss": 0.00623,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-156015",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:16:34Z",
+"reasons": [
+"CVSS 9.3",
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "alert",
+"score": 9,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-156015: Wallos before 5.11.3 contains an information disclosure vulnerability that allows unauthenticated attackers to download the SQLite database…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156015",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-156181": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156181"
+],
+"cvss": 8.8,
+"epss": 0.00442,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-156181",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:17:18Z",
+"reasons": [
+"CVSS 8.8",
+"matches BerriAI LiteLLM (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-156181: BerriAI LiteLLM 1.87.0 before 1.108.25, 1.109.0 before 1.112.2, and 1.113.0.dev1 before 1.113.0rc2 contains a server-side request forgery…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156181",
+"vendor_matches": [
+{
+"points": 2,
+"term": "LiteLLM",
+"tier": 3,
+"vendor": "BerriAI"
+}
+]
+},
+"CVE-2026-156209": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156209"
+],
+"cvss": 8.5,
+"epss": 0.00238,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-156209",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:17:19Z",
+"reasons": [
+"CVSS 8.5",
+"matches N-able (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-156209: The N-able ProSpamFilter add-on for cPanel before v3.0.1797600620 does not reliably verify the calling process of a privileged helper binary",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156209",
+"vendor_matches": [
+{
+"points": 2,
+"term": "N-able",
+"tier": 3,
+"vendor": "N-able"
+}
+]
+},
+"CVE-2026-156210": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156210"
+],
+"cvss": 8.5,
+"epss": 0.00238,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "CVE-2026-156210",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:17:19Z",
+"reasons": [
+"CVSS 8.5",
+"matches N-able (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-156210: The N-able ProSpamFilter add-on for DirectAdmin before 4.0.1797661647 does not reliably verify the calling process of a privileged helper…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156210",
+"vendor_matches": [
+{
+"points": 2,
+"term": "N-able",
+"tier": 3,
+"vendor": "N-able"
+}
 ]
 },
 "CVE-2026-15987": {
@@ -230586,6 +231132,27 @@
 "SecurityWeek"
 ]
 },
+"b6f84b9c36d0716c719eb8fbbc7e72f4843baa1c91dc60c2ba245a758df8cfd8": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "b6f84b9c36d0716c719eb8fbbc7e72f4843baa1c91dc60c2ba245a758df8cfd8",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T18:37:44Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+"url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+"weight": 1
+},
 "b6fec29eeabad95d27d27b3533fb23360bc69d643b0fe8df68f2101b07ced587": {
 "category": "tech",
 "coverage_count": 1,
@@ -237802,6 +238369,27 @@
 "sources": [
 "The Record"
 ]
+},
+"cdf6a91fef259a9426f6013829c1b0c1e68e518dce04022dae7e55b8bb487f49": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "cdf6a91fef259a9426f6013829c1b0c1e68e518dce04022dae7e55b8bb487f49",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T21:16:55Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "What will the end of the UN mission in Lebanon mean?",
+"url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+"weight": 1
 },
 "ce0419a90753383b510d2636e5e294e8a2167883760735d3448d1977df71fa93": {
 "category": "world",
@@ -245351,6 +245939,27 @@
 }
 ]
 },
+"e4e1f80e5a25eee5ed9048bba7587e84631d20dc141a0c639635ced28cb8c032": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "e4e1f80e5a25eee5ed9048bba7587e84631d20dc141a0c639635ced28cb8c032",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T18:33:17Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+"url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+"weight": 1
+},
 "e4e4800776d32adbadb3ab18269778bf33fe44fc7f2e2b1afd6d12e4f1c414c3": {
 "category": "world",
 "coverage_count": 1,
@@ -249217,6 +249826,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"f0a2496128141949ec9a5d0481e8c80c0b61a64d9eb0aa4e630ae8b847b28021": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-20T22:14:56Z",
+"id": "f0a2496128141949ec9a5d0481e8c80c0b61a64d9eb0aa4e630ae8b847b28021",
+"last_seen": "2026-12-20",
+"published": "2026-12-20T19:32:57Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Beirut shooting leaves one person dead after Hezbollah rally",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
 "weight": 1
 },
 "f0a61f0af70fd5f26755ccbd45a25856c917f0d0d156f010c5d318d4ddc638ee": {
