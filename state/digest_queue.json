@@ -1843,5 +1843,1231 @@
 ],
 "url": "https://allafrica.com/stories/202612210385.html",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-135325"
+],
+"cvss": 7.5,
+"epss": 0.00666,
+"first_seen": "2026-12-08T20:55:41Z",
+"id": "CVE-2026-135325",
+"last_seen": "2026-12-21",
+"published": "2026-12-08T18:22:31Z",
+"reasons": [
+"CVSS 7.5",
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"Microsoft MSRC",
+"NVD"
+],
+"summary": "Use of uninitialized resource in Windows SMB Client allows an unauthorized attacker to disclose information over a network.",
+"title": "CVE-2026-135325: Use of uninitialized resource in Windows SMB Client allows an unauthorized attacker to disclose information over a network.",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135325",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-140182"
+],
+"cvss": 7.5,
+"epss": 0.00367,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-140182",
+"last_seen": "2026-12-21",
+"published": "2026-12-17T15:23:17Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Apache Pinot 1.3.0 through 1.6.0 does not consistently confine broker filesystem response-store deletions to the configured response-store directory. The confirmed storage-layer defect can damage data accessible to the broker process or disrupt availability. Remote reachability through the broker…",
+"title": "CVE-2026-140182: Apache Pinot 1.3.0 through 1.6.0 does not consistently confine broker filesystem response-store deletions to the configured response-store…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140182",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150738"
+],
+"cvss": 7.5,
+"epss": 0.00347,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-150738",
+"last_seen": "2026-12-21",
+"published": "2026-12-17T15:24:31Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Server-Side request forgery (SSRF) vulnerability in Apache Jena Fuseki. This issue affects Apache Jena Fuseki, versions through 6.3.0. Users are recommended to upgrade to version 6.4.0, which fixes the issue.",
+"title": "CVE-2026-150738: Server-Side request forgery (SSRF) vulnerability in Apache Jena Fuseki. This issue affects Apache Jena Fuseki, versions through…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150738",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150752"
+],
+"cvss": 9.1,
+"epss": 0.00371,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-150752",
+"last_seen": "2026-12-21",
+"published": "2026-12-17T15:24:31Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A vulnerability in Apache Jena Fuseki allows SERVICE operations to bypass restrictions on administration operations. This issue affects Apache Jena Fuseki: through 6.3.0. Users are recommended to upgrade to version 6.4.0, which fixes the issue.",
+"title": "CVE-2026-150752: A vulnerability in Apache Jena Fuseki allows SERVICE operations to bypass restrictions on administration operations. This issue affects…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150752",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-154815"
+],
+"cvss": 9.8,
+"epss": 0.00349,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-154815",
+"last_seen": "2026-12-21",
+"published": "2026-12-17T15:25:59Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect Authorization vulnerability in Apache IoTDB MCP Server. This issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0. Users are recommended to upgrade to version 0.4.0, which fixes the issue.",
+"title": "CVE-2026-154815: Incorrect Authorization vulnerability in Apache IoTDB MCP Server. This issue affects Apache IoTDB MCP Server: from 0.3.0 before…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154815",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120392"
+],
+"cvss": 9.1,
+"epss": 0.00322,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-120392",
+"last_seen": "2026-12-21",
+"published": "2026-12-17T16:18:16Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A user who can set their own preferences for spamd can add senders to other users' welcomelists in SpamAssassin. This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-120392: A user who can set their own preferences for spamd can add senders to other users' welcomelists in SpamAssassin. This issue affects Apache…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120392",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120393"
+],
+"cvss": 9.1,
+"epss": 0.00322,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-120393",
+"last_seen": "2026-12-21",
+"published": "2026-12-17T16:18:16Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A user who can set their own preferences for spamd can control or disable the DNS-based tests applied to other users' mail in SpamAssassin. This issue affects Apache SpamAssassin: from 3.3.1 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-120393: A user who can set their own preferences for spamd can control or disable the DNS-based tests applied to other users' mail in…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120393",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120395"
+],
+"cvss": 7.5,
+"epss": 0.00322,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-120395",
+"last_seen": "2026-12-21",
+"published": "2026-12-17T16:18:16Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A user who can set their own preferences for spamd can change how other users' mail is scored in SpamAssassin. This issue affects Apache SpamAssassin: from 3.3.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-120395: A user who can set their own preferences for spamd can change how other users' mail is scored in SpamAssassin. This issue affects Apache…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120395",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-133485"
+],
+"cvss": 8.8,
+"epss": 0.00328,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-133485",
+"last_seen": "2026-12-21",
+"published": "2026-12-17T16:18:20Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A user who can set their own preferences for spamd can change the settings used to scan other users' mail in SpamAssassin from 3.4.2, and from 4.0.0 can run arbitrary code in spamd, as root when spamd is started as root. This issue affects Apache SpamAssassin: from 3.4.2 before 4.0.3. Users are…",
+"title": "CVE-2026-133485: A user who can set their own preferences for spamd can change the settings used to scan other users' mail in SpamAssassin from 3.4.2, and…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133485",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-133506"
+],
+"cvss": 9.1,
+"epss": 0.003,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-133506",
+"last_seen": "2026-12-21",
+"published": "2026-12-17T16:18:20Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An attacker who can tamper with the DNS answers that sa-update receives can make it install unsigned rule files in SpamAssassin. This issue affects Apache SpamAssassin: from 3.4.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-133506: An attacker who can tamper with the DNS answers that sa-update receives can make it install unsigned rule files in SpamAssassin. This…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133506",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-133529"
+],
+"cvss": 9.8,
+"epss": 0.003,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-133529",
+"last_seen": "2026-12-21",
+"published": "2026-12-17T16:18:20Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A rules update channel can make SpamAssassin load and run code from its update even when sa-update is run without the option that allows plugins. This issue affects Apache SpamAssassin: from 3.2.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-133529: A rules update channel can make SpamAssassin load and run code from its update even when sa-update is run without the option that allows…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133529",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-133550"
+],
+"cvss": 9.8,
+"epss": 0.00328,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-133550",
+"last_seen": "2026-12-21",
+"published": "2026-12-17T16:18:20Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Malicious rule configuration files can make sa-compile run arbitrary code in SpamAssassin. This issue affects Apache SpamAssassin: from 3.4.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-133550: Malicious rule configuration files can make sa-compile run arbitrary code in SpamAssassin. This issue affects Apache SpamAssassin: from…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133550",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-133962"
+],
+"cvss": 9.1,
+"epss": 0.00489,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-133962",
+"last_seen": "2026-12-21",
+"published": "2026-12-17T16:18:21Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A user who can set their own preferences for spamd can call internal functions of spamd, and so end scans of other users' mail, in SpamAssassin. This issue affects Apache SpamAssassin: from 3.4.0 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-133962: A user who can set their own preferences for spamd can call internal functions of spamd, and so end scans of other users' mail, in…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133962",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134738"
+],
+"cvss": 7.5,
+"epss": 0.00322,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-134738",
+"last_seen": "2026-12-21",
+"published": "2026-12-17T16:18:21Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A user who can set their own preferences for spamd can stop rules from running on other users' mail in SpamAssassin. This issue affects Apache SpamAssassin: from 3.4.3 before 4.0.3. Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+"title": "CVE-2026-134738: A user who can set their own preferences for spamd can stop rules from running on other users' mail in SpamAssassin. This issue affects…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134738",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134926"
+],
+"cvss": 7.1,
+"epss": 0.00291,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-134926",
+"last_seen": "2026-12-21",
+"published": "2026-12-17T16:18:21Z",
+"reasons": [
+"CVSS 7.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A local user whose mail is scanned by spamd started as root can write to and read files of other users' groups, and of root's group if spamd was started with it, in SpamAssassin. This issue affects Apache SpamAssassin: from 3.4.2 before 4.0.3. Users are recommended to upgrade to version 4.0.3…",
+"title": "CVE-2026-134926: A local user whose mail is scanned by spamd started as root can write to and read files of other users' groups, and of root's group if…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134926",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155412"
+],
+"cvss": 8.8,
+"epss": 0.0044,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-155412",
+"last_seen": "2026-12-21",
+"published": "2026-12-18T02:17:49Z",
+"reasons": [
+"CVSS 8.8",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Inappropriate implementation in Maglev in Google Chrome prior to 154.0.8037.57 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromium security severity: High)",
+"title": "CVE-2026-155412: Inappropriate implementation in Maglev in Google Chrome prior to 154.0.8037.57 allowed a remote attacker to potentially exploit heap…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155412",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155413"
+],
+"cvss": 8.8,
+"epss": 0.0044,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-155413",
+"last_seen": "2026-12-21",
+"published": "2026-12-18T02:17:49Z",
+"reasons": [
+"CVSS 8.8",
+"matches Google Chrome (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Inappropriate implementation in Maglev in Google Chrome prior to 156.0.8078.47 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromium security severity: Medium)",
+"title": "CVE-2026-155413: Inappropriate implementation in Maglev in Google Chrome prior to 156.0.8078.47 allowed a remote attacker to potentially exploit heap…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155413",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Chrome",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156489"
+],
+"cvss": 9.2,
+"epss": 0.0086,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-156489",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T19:18:58Z",
+"reasons": [
+"CVSS 9.2",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "When an application instrumented with logfire.instrument_mcp() from the Logfire Python SDK calls a tool of an MCP server, the name of the tool is used as part of the message template of the created span. As this name is provided by the MCP server, the message template used by Logfire can be…",
+"title": "CVE-2026-156489: When an application instrumented with logfire.instrument_mcp() from the Logfire Python SDK calls a tool of an MCP server, the name of the…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156489",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156816"
+],
+"cvss": 7.2,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-156816",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T19:19:04Z",
+"reasons": [
+"CVSS 7.2",
+"matches Ubiquiti UniFi (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile Routers to escalate privileges on the device.",
+"title": "CVE-2026-156816: A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156816",
+"vendor_matches": [
+{
+"points": 3,
+"term": "UniFi",
+"tier": 1,
+"vendor": "Ubiquiti"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156817"
+],
+"cvss": 7.2,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-156817",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T19:19:04Z",
+"reasons": [
+"CVSS 7.2",
+"matches Ubiquiti UniFi (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile Routers to escalate privileges on the device.",
+"title": "CVE-2026-156817: A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156817",
+"vendor_matches": [
+{
+"points": 3,
+"term": "UniFi",
+"tier": 1,
+"vendor": "Ubiquiti"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156818"
+],
+"cvss": 7.2,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-156818",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T19:19:04Z",
+"reasons": [
+"CVSS 7.2",
+"matches Ubiquiti UniFi (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile Routers to escalate privileges on the device.",
+"title": "CVE-2026-156818: A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156818",
+"vendor_matches": [
+{
+"points": 3,
+"term": "UniFi",
+"tier": 1,
+"vendor": "Ubiquiti"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156819"
+],
+"cvss": 7.2,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-156819",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T19:19:04Z",
+"reasons": [
+"CVSS 7.2",
+"matches Ubiquiti UniFi (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile Routers to escalate privileges on the device.",
+"title": "CVE-2026-156819: A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156819",
+"vendor_matches": [
+{
+"points": 3,
+"term": "UniFi",
+"tier": 1,
+"vendor": "Ubiquiti"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156820"
+],
+"cvss": 6.8,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-156820",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T19:19:05Z",
+"reasons": [
+"matches Ubiquiti UniFi (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A malicious actor with physical access to the device could exploit a Missing Authentication for Critical Functionality vulnerability found in UniFi Mobile Routers to escalate privileges on the device.",
+"title": "CVE-2026-156820: A malicious actor with physical access to the device could exploit a Missing Authentication for Critical Functionality vulnerability found…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156820",
+"vendor_matches": [
+{
+"points": 3,
+"term": "UniFi",
+"tier": 1,
+"vendor": "Ubiquiti"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156821"
+],
+"cvss": 6.6,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-156821",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T19:19:05Z",
+"reasons": [
+"matches Ubiquiti UniFi (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A malicious actor with access to the network and high privileges could, under certain conditions, exploit a Stack-based Buffer Overflow vulnerability found in UniFi Mobile Routers to escalate privileges on the device.",
+"title": "CVE-2026-156821: A malicious actor with access to the network and high privileges could, under certain conditions, exploit a Stack-based Buffer Overflow…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156821",
+"vendor_matches": [
+{
+"points": 3,
+"term": "UniFi",
+"tier": 1,
+"vendor": "Ubiquiti"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155803"
+],
+"cvss": 8.4,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-155803",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T20:18:33Z",
+"reasons": [
+"CVSS 8.4",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper neutralization of special elements used in a template engine in the web application deployment tool in AWS Serverless MCP Server (aws-serverless-mcp-server) before version 0.2.5 might allow an actor who controls content that the agent processes to create resources, including IAM roles, in…",
+"title": "CVE-2026-155803: Improper neutralization of special elements used in a template engine in the web application deployment tool in AWS Serverless MCP Server…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155803",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+},
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-148930"
+],
+"cvss": 7.1,
+"epss": 0.00872,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2026-148930",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "open-emr openemr. OpenEMR before 8.6.0 contains a missing authorization vulnerability that allows authenticated staff users to access squad-restricted patients because finder, search, and export endpoints omit the patient_data.squad check. Attackers can directly request dynamic_finder_ajax.php…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-148930: open-emr openemr Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148930"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-13692"
+],
+"cvss": 7.2,
+"epss": 0.00324,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2025-13692",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.2",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "unitecms Unlimited Elements For Elementor. The Unlimited Elements For Elementor plugin for WordPress is vulnerable to Stored Cross-Site Scripting via SVG File uploads in all versions up to, and including, 2.0 due to insufficient input sanitization and output escaping. This makes it possible for…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-13692: unlimited-elements unlimited_elements_for_elementor Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-13692"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2024-11912"
+],
+"cvss": 7.5,
+"epss": 0.00468,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "CVE-2024-11912",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.5",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "ShineTheme Travel Booking WordPress Theme. The Travel Booking WordPress Theme theme for WordPress is vulnerable to blind time-based SQL Injection via the ‘order_id’ parameter in all versions up to, and including, 3.1.6 due to insufficient escaping on the user supplied parameter and lack of…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2024-11912: shinecommerce traveler Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-11912"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "77c0ce7410e2cc592791ac6dacadcf998cdbf51aa9ee888469be61af0f69b0c7",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T23:00:16Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+"title": "Yazio data breach exposes personal data of 26.5 million users",
+"url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "a9b4e42f4a217f4eb9023841e2a5cbbff0254f1c856bf2ffab5041e43d5d2bc6",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:26:55Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+"title": "Coinbase discloses vendor data breach exposing KYC verification info",
+"url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "c377b1a9f9b922faf9ac2007e6d342d7f0edca6afd9ea388b7d389b8865425ca",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T18:53:31Z",
+"reasons": [
+"matches Ivanti (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer…",
+"title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+"url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Ivanti",
+"tier": 1,
+"vendor": "Ivanti"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "a8990fe582baab69efa50c0ab6c3d1d2a813dc7935cbe3c992b7b936cfb1eb5b",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T19:36:02Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Opus 5.6 and Sonnet 5.6",
+"url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "db97f32c8e0e6ffdf2384f0e3bda743360030fa4fa7169f0f84f35e2891ed74f",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T20:45:25Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Don't cancel your subscriptions, open-source your traces",
+"url": "https://www.jonat.li/writing/share-your-traces",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "d0cb075d73a5c2d368207ec920fe04cf4c49eecd313d9b114e1dd30b17150bd0",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T17:05:56Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Pi Roam",
+"url": "https://pi.dev/roam",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "1b785c34d223d29df00bceed0e5859adeaf507e6238769ad40fd3c603f357e7e",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T17:48:14Z",
+"reasons": [
+"matches Apple iOS (Tier 2)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Google Antigravity on Android and iOS",
+"url": "https://antigravity.google/blog/antigravity-mobile/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "iOS",
+"tier": 2,
+"vendor": "Apple"
+},
+{
+"points": 2,
+"term": "Android",
+"tier": 2,
+"vendor": "Google"
+}
+],
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "ffd09646544546c8f4b9356836549143974241aa946b86d612b28db031e9301d",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T13:56:21Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "GPT‑Ada helps physicists make progress on decades-old problems",
+"url": "https://openai.com/index/gpt-ada-physics/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "db6533e00cf18c647c67ea3708e49c3c4166deeefad0b3b30a14fd01185f6f50",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T12:54:46Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+"url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T23:37:55Z",
+"id": "70df5fefde691286ed2b2156b4154921abf6680e4ac61d59098a500c715e7da9",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T17:22:16Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The…",
+"title": "Coinbase customers’ identity verification data was exposed in a data breach",
+"url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
 }
 ]
