@@ -670,5 +670,163 @@
 "vendor": "N-able"
 }
 ]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134300"
+],
+"cvss": 8.1,
+"epss": 0.00363,
+"first_seen": "2026-12-21T01:19:50Z",
+"id": "CVE-2026-134300",
+"last_seen": "2026-12-21",
+"published": "2026-12-20T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "surrealdb surrealdb. SurrealDB from 2.2.0 before 4.0.0 contains an authorization bypass vulnerability in Document::purge_references that lets authenticated users bypass target table PERMISSIONS by triggering REFERENCE ON DELETE cascades. Attackers can delete a referenced record to delete, unset, or…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-134300: surrealdb surrealdb Incorrect Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134300"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134292"
+],
+"cvss": 9.8,
+"epss": 0.00873,
+"first_seen": "2026-12-21T01:19:50Z",
+"id": "CVE-2026-134292",
+"last_seen": "2026-12-21",
+"published": "2026-12-20T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "surrealdb surrealdb. SurrealDB 1.0.0 before 4.0.0 contains a capability check bypass in its embedded JavaScript scripting engine, where the surrealdb.functions bridge calls the internal fnc::synchronous() and fnc::asynchronous() dispatchers without enforcing function capability checks…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-134292: surrealdb surrealdb Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134292"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T01:19:50Z",
+"id": "00b51260a1678fca4f6dc470d37d2f1208fdda095932c274db4fe6fb4924c66a",
+"last_seen": "2026-12-21",
+"published": "2026-12-20T19:52:05Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "I got a live feed of everyone's Gemini chat titles",
+"url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T01:19:50Z",
+"id": "67c63dfbed2c06e4556fc8e0cfa6a700c4fcf0f2fb9cdabec3706426076a5d58",
+"last_seen": "2026-12-21",
+"published": "2026-12-18T14:51:24Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Mistral 5 Architecture Notes",
+"url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T01:19:50Z",
+"id": "84dbe4d592bb27b3515a6354d957585e4b06d6681ad741d0bcc3e229d0009b3f",
+"last_seen": "2026-12-21",
+"published": "2026-12-20T15:06:01Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Ask HN: What are your predictions for 2027?",
+"url": "https://news.ycombinator.com/item?id=50977627",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T01:19:50Z",
+"id": "c3d64fb9a1b550fe214bcb4d2b2d610dde2b7ff66385afd9828ee19441fcaed3",
+"last_seen": "2026-12-21",
+"published": "2026-12-18T00:31:00Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "We Still Need to Memorise",
+"url": "https://www.dcaulfield.com/memorisation-chatgpt",
+"weight": 3
 }
 ]
