@@ -1865,7 +1865,7 @@
 "CVE-2026-97229"
 ],
 "meta": {
-"nvd_cursor": "2026-12-21T07:22:40Z"
+"nvd_cursor": "2026-12-21T17:07:29Z"
 },
 "seeded_sources": [
 "Al Jazeera",
@@ -2632,6 +2632,34 @@
 "Ars Technica"
 ]
 },
+"0218b362102d5b2171524a128b065a7cf310c09c3aaddab66d118172e6205283": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "0218b362102d5b2171524a128b065a7cf310c09c3aaddab66d118172e6205283",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:45:26Z",
+"reasons": [
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+"url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
 "0221ecc5c532226c3052d9bbfd43104b4849bbfce85d4b1138fecec4a48c420d": {
 "category": "security",
 "coverage_count": 1,
@@ -2659,6 +2687,22 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"024042e30bd20a90b7484906ca06b91c2d35481a8a704df6acb0e912534f5c5a": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "024042e30bd20a90b7484906ca06b91c2d35481a8a704df6acb0e912534f5c5a",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T14:00:00Z",
+"route": "drop",
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"title": "2026: The Year Cybersecurity Changed Speed",
+"url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/"
 },
 "025002ca88a71e833e622cab9a7ea70de0b9d41c3de1e40e6eaa1b81efc62c3e": {
 "category": "tech",
@@ -3126,6 +3170,27 @@
 ],
 "weight": 1
 },
+"03b6e06b804ecb48cba11afe8ae754bb72e9858b8541c512a6892e7c59be6bbc": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "03b6e06b804ecb48cba11afe8ae754bb72e9858b8541c512a6892e7c59be6bbc",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T12:15:31Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+"url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko",
+"weight": 1
+},
 "03dca193a0993cd2f89d292dd7b6346c191471c4bcbf72d1f4f46a1de114e01f": {
 "category": "world",
 "coverage_count": 1,
@@ -3218,6 +3283,30 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"04276bf6a3b1bd4031e70e7ae710442e2779bbde697388c13e2ff9a7f06d98eb": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "04276bf6a3b1bd4031e70e7ae710442e2779bbde697388c13e2ff9a7f06d98eb",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T13:58:01Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "OpenAI Voyager",
+"url": "https://openai.com/index/voyager/",
+"weight": 3
 },
 "04369554843bac822ed6c907ee29f5d0bec477ab589ca89eea2c37eb34ad94e5": {
 "category": "world",
@@ -3466,6 +3555,22 @@
 "vendor": "Microsoft"
 }
 ]
+},
+"054bab2c01e16b8d73a2ddef17768ee96ea4898c50485c846a03c86936d83d70": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "054bab2c01e16b8d73a2ddef17768ee96ea4898c50485c846a03c86936d83d70",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T14:00:24Z",
+"route": "drop",
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"title": "America's Cybersecurity Wake-Up Call",
+"url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call"
 },
 "054e74ce4fd4308a4dba016716def0ad45723eefd239a8280b166be306d7ef0c": {
 "category": "tech",
@@ -4562,10 +4667,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "08dcc9d15ddc581098440291b55a85fed5217b3ca4d54e05ef5692740f972a26",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T11:31:50Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -4573,8 +4674,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Iraqi PM arrives in former Kataib Hezbollah stronghold Jurf al-Sakhar",
-"url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
 "weight": 1
 },
 "08f277b2f06a71445e8cc0afd932547a951c9c2c2d594124973dd74a597bbda4": {
@@ -5182,10 +5281,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "0a693ce97fa43185a84614e7e962ccae2082d0bc48409a89496ca181f72859fc",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T11:35:05Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -5193,8 +5288,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
-"url": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
 "weight": 1
 },
 "0a710d1b2db48144dd98a12a81a62ce221221876369943d9ae1566121cc78843": {
@@ -6894,6 +6987,27 @@
 ],
 "weight": 1
 },
+"10b526de438f1bd6be7126d02c860343e7bd4a51a9e354fc671a7af8d205ef6d": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "10b526de438f1bd6be7126d02c860343e7bd4a51a9e354fc671a7af8d205ef6d",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T06:10:07Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+"url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo",
+"weight": 1
+},
 "10b561c863f4c4e941b9150fc94bd23bf7ba340af2f7770f70c081ee8c9b72b0": {
 "category": "world",
 "coverage_count": 1,
@@ -7453,10 +7567,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "12502765aed8cb376f0711226394c5f260d7592f5dad231299c3e7339e54be07",
 "last_seen": "2026-12-18",
-"published": "2026-12-17T06:42:36Z",
-"reasons": [
-"source weight +3"
-],
 "route": "digest",
 "score": 3,
 "source": "Hacker News",
@@ -7467,8 +7577,6 @@
 "tags": [
 "hn"
 ],
-"title": "Gmail \"Send as\" for third-party accounts is staying",
-"url": "https://support.google.com/mail/answer/17101213?hl=en",
 "weight": 3
 },
 "126a7097eafaaf77213ba3fa71eed0248384162da37c4d9c27dc6818b9edc3bc": {
@@ -7654,11 +7762,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "12da2e1e36720658ce02523456c018c1f8e21aa596d256c54d27d66ad4356920",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T10:09:59Z",
-"reasons": [
-"topic: Rwanda",
-"source weight +1"
-],
 "route": "digest",
 "score": 3,
 "source": "allAfrica Rwanda",
@@ -7666,11 +7769,9 @@
 "sources": [
 "allAfrica Rwanda"
 ],
-"title": "Over 4,000 Inactive Cooperatives Spark Asset Concerns",
 "topic_hits": [
 "Rwanda"
 ],
-"url": "https://allafrica.com/stories/202612180218.html",
 "weight": 1
 },
 "12db40fb3a6ec16760bb3261e1508524c8a54a960898cd22ae365e7305ca5f21": {
@@ -7810,10 +7911,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "1316a461953d9f478c9e2f7b38591b174bbb824cd58bfaac2c0b6b2cd5142b65",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T11:37:38Z",
-"reasons": [
-"matches Microsoft Windows (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "The Hacker News",
@@ -7821,8 +7918,6 @@
 "sources": [
 "The Hacker News"
 ],
-"title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-"url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
 "vendor_matches": [
 {
 "points": 2,
@@ -9021,18 +9116,12 @@
 "muted_hits": [
 "deal"
 ],
-"published": "2026-12-18T12:20:42Z",
-"reasons": [
-"muted: deal"
-],
 "route": "drop",
 "source": "SecurityWeek",
 "source_type": "rss",
 "sources": [
 "SecurityWeek"
 ],
-"title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-"url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
 "vendor_matches": [
 {
 "points": 3,
@@ -9699,6 +9788,30 @@
 "Ars Technica"
 ]
 },
+"19808f72be06428c40fbd0e0caee13a3ba8b00b35d3a5342fa74ae8709cc67fd": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "19808f72be06428c40fbd0e0caee13a3ba8b00b35d3a5342fa74ae8709cc67fd",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T14:47:45Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Anthropic Wants to End Humanity's Good Fortunes",
+"url": "https://simmsreeve.com/blog/lucky/",
+"weight": 3
+},
 "19a794a70ee15eab99bd56288d0af387e32be8b51a9c8594547f87e720a86163": {
 "category": "tech",
 "coverage_count": 1,
@@ -9947,11 +10060,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "1a3df58253974db4b4a4b8773f14b85529a47b81cf501d80fec6145ddb5910b5",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T12:05:38Z",
-"reasons": [
-"topic: Rwanda",
-"source weight +1"
-],
 "route": "digest",
 "score": 3,
 "source": "allAfrica Rwanda",
@@ -9959,11 +10067,9 @@
 "sources": [
 "allAfrica Rwanda"
 ],
-"title": "First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027",
 "topic_hits": [
 "Rwanda"
 ],
-"url": "https://allafrica.com/stories/202612180397.html",
 "weight": 1
 },
 "1a42b2d070ecbf20f910943d1b8e859ac7d1b78a0745fc5f292ca72affddb5e6": {
@@ -10289,6 +10395,38 @@
 ],
 "weight": 3
 },
+"1add80992d6cac97ece9f7949585ad2ed0d2e3fea6e5a3bf750cede81cc0257e": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "1add80992d6cac97ece9f7949585ad2ed0d2e3fea6e5a3bf750cede81cc0257e",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T12:29:54Z",
+"reasons": [
+"matches Microsoft Windows (Tier 2)",
+"topic: infostealer"
+],
+"route": "digest",
+"score": 4,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+"topic_hits": [
+"infostealer"
+],
+"url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
 "1afda54c38573622d0170590cbe3db5f101758f99e194e07784f19109158ad6c": {
 "category": "world",
 "coverage_count": 1,
@@ -10550,6 +10688,31 @@
 "The Verge"
 ]
 },
+"1b9c1a90b6ed9e9ef35fa9c43549a3f1e2c5cf807a056251b7a4fa519e531e70": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "1b9c1a90b6ed9e9ef35fa9c43549a3f1e2c5cf807a056251b7a4fa519e531e70",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T10:31:32Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"title": "Satellite Data, Strategic Partnerships Drive Rwanda's Space Sector Growth",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612210387.html",
+"weight": 1
+},
 "1ba61c0317a890c50ef265b31754698bd4e5b4cd6e6e7079569c4cb5618e8b5f": {
 "category": "world",
 "coverage_count": 1,
@@ -10797,6 +10960,38 @@
 "The Hacker News"
 ]
 },
+"1c7641b34094eb626e8f8bcdbbaf099783296c707db58ce44851b2ed743874d8": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "1c7641b34094eb626e8f8bcdbbaf099783296c707db58ce44851b2ed743874d8",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T10:40:10Z",
+"reasons": [
+"data breach",
+"matches Oracle WebLogic (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"title": "British Tax Agency Data Breach Impacts 8.5 Million",
+"url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "WebLogic",
+"tier": 2,
+"vendor": "Oracle"
+}
+]
+},
 "1c7a7b5f5f2c828f24001af6520334de61c4ee97b060a9e26a76129d34e1446c": {
 "category": "world",
 "coverage_count": 1,
@@ -10879,6 +11074,27 @@
 "sources": [
 "Ars Technica"
 ]
+},
+"1cb1f6dbb9c4063fd77bae7b221ea27ef6ad49df8171f9f72426d7f5143b198f": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "1cb1f6dbb9c4063fd77bae7b221ea27ef6ad49df8171f9f72426d7f5143b198f",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T05:06:46Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "China detains 60 people in diseased pork scandal",
+"url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
+"weight": 1
 },
 "1cc45a56e6b86489868412c6a671ba9892c8ab25e5b8539dc89e3581fe24bf42": {
 "category": "security",
@@ -11439,10 +11655,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "1f308e9c6c2aa05da9d16ed5313c37a08ca9fcb3864d532d65e1c1fab4ef8277",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T12:07:17Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -11450,8 +11662,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
-"url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
 "weight": 1
 },
 "1f5206c6f5ea2fb43f0039ed4f486a00a766cd311ac0941fbb9d75219594f187": {
@@ -11664,10 +11874,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "1fd6be952fbf60ab9cf4f0e1df2c3ac8a75e6b818e7775f3030a95ec949ec629",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T10:10:17Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -11675,8 +11881,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
-"url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss",
 "weight": 1
 },
 "1fea8ca23c7a10eccea820723c02c6ae271a80fb32556743ed8a754dc237660a": {
@@ -11704,6 +11908,27 @@
 "sources": [
 "The Verge"
 ]
+},
+"1fef0571ec619af3c46a249c7346ed32be2212771b150911468d4866c4cd62a8": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "1fef0571ec619af3c46a249c7346ed32be2212771b150911468d4866c4cd62a8",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T16:08:26Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Serbian police arrest former PM and eight others over corruption",
+"url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
+"weight": 1
 },
 "1ff2d6d547db2e0d49d88536e9edcf924bb23848158e7745e1fc208388eb144b": {
 "category": "tech",
@@ -12225,6 +12450,22 @@
 "BBC World"
 ],
 "weight": 1
+},
+"216bad21f666f1ff25feb331bd3d385b369ca47733c99a54087f01e6aab4091c": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "216bad21f666f1ff25feb331bd3d385b369ca47733c99a54087f01e6aab4091c",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T08:37:18Z",
+"route": "drop",
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+"url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
 },
 "2187fb5d019d587647583049e526a3e86c91cd90d6f861efddcaf9f2fd313e34": {
 "category": "world",
@@ -13151,6 +13392,22 @@
 "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
 "url": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean"
 },
+"25501105670c58bd70f04edf71441b714226fd6805e9b7bb38291bc491ee5b98": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "25501105670c58bd70f04edf71441b714226fd6805e9b7bb38291bc491ee5b98",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T16:01:21Z",
+"route": "drop",
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"title": "LastPass warns of new phishing attacks targeting master passwords",
+"url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+},
 "2551718a8c3fee208b22bb4490430d8be3e534a451c03cbeea43ec3d0f0f35aa": {
 "category": "security",
 "coverage_count": 1,
@@ -13352,15 +13609,12 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "25ea27e30eb10ef502fc172453d826b4f23d278a4a604ae3e6ab3e5cdc783513",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T11:41:57Z",
 "route": "drop",
 "source": "SecurityWeek",
 "source_type": "rss",
 "sources": [
 "SecurityWeek"
-],
-"title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-"url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
+]
 },
 "25f5d2a4a58c217bad6f05c61dbc589c595ab8ba1313f77fe322c0c75cf45883": {
 "category": "security",
@@ -13588,6 +13842,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"265fe7228cf7cb949624828f3787e3b0b721e96ec5b073fdc356b5870dcbb15a": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "265fe7228cf7cb949624828f3787e3b0b721e96ec5b073fdc356b5870dcbb15a",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T13:26:08Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Four Seasons singer Frankie Valli dies aged 92",
+"url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
 "weight": 1
 },
 "26666f5891de0c787651eac1c3d26eae834f69a10fdd727d214da5a51918a6c5": {
@@ -14783,10 +15058,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "29e761a03ecfccdf81c556f0aea74c880868ca329c9ecc8b6f4d6ad90f5ea460",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T13:38:16Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -14794,8 +15065,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Why Iran is demanding compensation from five Arab countries over Iran war",
-"url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
 "weight": 1
 },
 "29f24f424c750b565286da68a815548922430b0f9e78a0458c9dc7942a372f21": {
@@ -15195,10 +15464,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "2bbbaa3671f7d2e87d4393faa7bf007293ac883372ebe93c7860cc7c8d48d743",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T12:24:05Z",
-"reasons": [
-"source weight +3"
-],
 "route": "digest",
 "score": 3,
 "source": "Hacker News",
@@ -15209,8 +15474,6 @@
 "tags": [
 "hn"
 ],
-"title": "Show HN: Everything Is Shit Now",
-"url": "https://enshittification.peng.ly/",
 "weight": 3
 },
 "2bbe60a0567e9503fd587be1ba8440c45c109a91a98c8de9332b83834dd96592": {
@@ -16038,10 +16301,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "2dd7534408e39d2b44457c53b5ae61dc4f66386d36cb7a2c19b4b54f9b8419d5",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T10:56:28Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -16049,8 +16308,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Iraqi forces take control of former Kataib Hezbollah stronghold",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
 "weight": 1
 },
 "2e01d081e4182eccfa7069c8ef09377aabe436dde43be49d155b7f9aa5364f89": {
@@ -16236,10 +16493,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "2e923e23b4f343da84fb03b4644cd3c181008926ab14150d63b356cf294f0aef",
 "last_seen": "2026-12-20",
-"published": "2026-12-18T13:12:29Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -16247,8 +16500,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-"url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
 "weight": 1
 },
 "2e927337e3b29cfb36a8f26947cfd59b4975fdf303b6c09c6595be8fe7d8a63d": {
@@ -17232,10 +17483,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "324ec507877d66bb94aabe3ce2ea79c19ef6241c46242c1145ae11f258578cfd",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T09:34:04Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -17243,8 +17490,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "In the country that renamed Christmas, what place is left for the Church?",
-"url": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church?traffic_source=rss",
 "weight": 1
 },
 "325991e0a05a39d6c5fdf0b9231ae930a85820d411ab41943c5e0081ea754a7d": {
@@ -17759,6 +18004,29 @@
 "vendor": "Google"
 }
 ]
+},
+"340ed7aa37e7bc651038671ce15f82cc3567ed53a9dca55cb970ca3c9d91565d": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "340ed7aa37e7bc651038671ce15f82cc3567ed53a9dca55cb970ca3c9d91565d",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T13:15:00Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "The Record",
+"source_type": "rss",
+"sources": [
+"The Record"
+],
+"title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+"url": "https://therecord.media/eurostar-cyberattack-europe-trains"
 },
 "342b9788a46e2e51d8d50158729c771f502e5d393f4fd394185a48456b40fd67": {
 "category": "tech",
@@ -18363,6 +18631,27 @@
 ],
 "weight": 1
 },
+"3604b8b612fead1afbf6bea801d752c8203263ac911a2b22aa0a9cf969d9619b": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "3604b8b612fead1afbf6bea801d752c8203263ac911a2b22aa0a9cf969d9619b",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T10:14:05Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi",
+"url": "https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss",
+"weight": 1
+},
 "3613736b7bb7a6b1dbdd4681d3239c3562e76db89b34bbc384cbc0f3bf94188e": {
 "category": "world",
 "coverage_count": 1,
@@ -18738,10 +19027,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "374f73498c2654e0840fe6b2f955483664e163a6aaae32bea65a666b89d58a55",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T12:34:50Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -18749,8 +19034,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Eight people die as floods hit Tanzania's main city",
-"url": "https://www.bbc.co.uk/news/articles/ck053336011zo",
 "weight": 1
 },
 "3762ed96eac02c2fe24b0eb60f82a580329fb24660402981e1a58ab73988a3db": {
@@ -19076,10 +19359,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "3845add38ac413d851771bf31fd4261eca01f88da3d049044b9b0e0c80597627",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T08:59:27Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -19087,8 +19366,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
 "weight": 1
 },
 "3870013fcff7b3f5d6d388453c8e72ba49a4a2f7ee6ed4a4cb2900b9e94e9d5d": {
@@ -19593,6 +19870,22 @@
 ],
 "weight": 1
 },
+"39d082254120aa0bbab68d31516a544905bdc41875983d4765493f4e8f600531": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "39d082254120aa0bbab68d31516a544905bdc41875983d4765493f4e8f600531",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:00:00Z",
+"route": "drop",
+"source": "The Record",
+"source_type": "rss",
+"sources": [
+"The Record"
+],
+"title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+"url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted"
+},
 "39d3e92084e8dbfb7372e4aced9ac5b0ffa84738cf78d889d783394a7b4a6138": {
 "category": "world",
 "coverage_count": 1,
@@ -19888,10 +20181,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "3abb63a7805615e99a7d90b2fed54f6bfda5b6d4824aff52b2db2c8c0a37c975",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T10:10:57Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "allAfrica Rwanda",
@@ -19899,9 +20188,23 @@
 "sources": [
 "allAfrica Rwanda"
 ],
-"title": "New Digital System to Track Farm Productivity Across 200 Food Basket Sites",
-"url": "https://allafrica.com/stories/202612180219.html",
 "weight": 1
+},
+"3ad8fb0685182bbf326f1c20040bb8d1232407a8e04557a9cb6d510c024d65a1": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "3ad8fb0685182bbf326f1c20040bb8d1232407a8e04557a9cb6d510c024d65a1",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T14:41:07Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+"url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/"
 },
 "3ae14067b5871d50805a383f85858af23d583ed3a52fee73641235056afff118": {
 "category": "tech",
@@ -20833,6 +21136,27 @@
 "The Hacker News"
 ]
 },
+"3e0dd61a9bba5d594039b89decb6fb66044f55935042af52be6cab5b7fdb37d0": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "3e0dd61a9bba5d594039b89decb6fb66044f55935042af52be6cab5b7fdb37d0",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T12:13:02Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
+"weight": 1
+},
 "3e1762a9564ba6008fb430f74cdfd8f786e4fc01351a1b7f49f43f7e0f030bbf": {
 "category": "tech",
 "coverage_count": 1,
@@ -21432,10 +21756,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "3fc60c5889852e4a783c8db61d464a38e94a0ab03112378c5566c6cc616cb397",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T12:53:57Z",
-"reasons": [
-"matches Microsoft (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "SecurityWeek",
@@ -21443,8 +21763,6 @@
 "sources": [
 "SecurityWeek"
 ],
-"title": "Microsoft Security Scan Triggered Major Azure Outage",
-"url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
 "vendor_matches": [
 {
 "points": 2,
@@ -21655,6 +21973,27 @@
 "Dark Reading"
 ]
 },
+"407d175428ebfc2c9d07c59661cc9d67230dcc1546f80fca788cadadac3cbfa8": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "407d175428ebfc2c9d07c59661cc9d67230dcc1546f80fca788cadadac3cbfa8",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T10:11:01Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
+"url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
+"weight": 1
+},
 "4080a135ddf374fe76d441fba7bc1415606074ffe59fb827306d394d60a5d16d": {
 "category": "world",
 "coverage_count": 1,
@@ -21716,6 +22055,27 @@
 ],
 "title": "The Snap Specs are a disaster",
 "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses"
+},
+"40b02b500eaaffd070e9f2c21a96bafc47d819fb5f0e276694f5f21dd335c6b4": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "40b02b500eaaffd070e9f2c21a96bafc47d819fb5f0e276694f5f21dd335c6b4",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T13:40:58Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+"url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+"weight": 1
 },
 "40b2e7fe771e843138a99c6b2cddf92549415f6e4f43670c53c248fac92f5531": {
 "category": "world",
@@ -22226,10 +22586,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "41e0a7adc8953dbfff03ccff9f0581e2d234c7e908f5b19e9756196e05116968",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T13:54:52Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -22237,8 +22593,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
 "weight": 1
 },
 "41e9234851882c01350e4d40ad0b0ef8fd8abbc8f1670096d3a2b05929eeff5f": {
@@ -22827,6 +23181,27 @@
 ],
 "weight": 1
 },
+"4390351ea1837a2212ee6eb0402f156e32310bc619c0ed328eb6ac5e8c75ec79": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "4390351ea1837a2212ee6eb0402f156e32310bc619c0ed328eb6ac5e8c75ec79",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:34:23Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Australians rally against state gov’t plan to scrap First Nations treaty",
+"url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
+"weight": 1
+},
 "43a0d9166549f8cde82893ba3a01d915948229977485a8e8f58fbc40a3f421ff": {
 "category": "tech",
 "coverage_count": 1,
@@ -22846,10 +23221,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "43a3fbae4e01b0a3980fc730e6ae4a904991921c97fa14a095205c1b792e663e",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T12:17:57Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -22857,8 +23228,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
-"url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
 "weight": 1
 },
 "43b661aa3ebdd2ea8b721d7e27f9e1d15105613857314d916c2d64e7a5d5ba3c": {
@@ -23566,6 +23935,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"4599ed92eab9edd4df9802be6abd8a2c48f30c523e80d844b48eb5c7d2364343": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "4599ed92eab9edd4df9802be6abd8a2c48f30c523e80d844b48eb5c7d2364343",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:23:05Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+"url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o",
 "weight": 1
 },
 "45a96b25b72742443b5141f03b60819f7c0b9678019fb115ee48bbeec5067a8e": {
@@ -25433,6 +25823,22 @@
 ],
 "weight": 1
 },
+"4abd7c60fab346248b2bfb565779444cc2f0e54d4d7f9edf08457d9e18f2adae": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "4abd7c60fab346248b2bfb565779444cc2f0e54d4d7f9edf08457d9e18f2adae",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:00:00Z",
+"route": "drop",
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+"url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+},
 "4ac84cb2173000b3523d17a9c6a196868c204caf2cc6c6ab958c0a2eb5bebbca": {
 "category": "world",
 "coverage_count": 1,
@@ -25521,10 +25927,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "4b06953d9cad989dd3482d88b4f6cb76b61757dd26b08d57fe765607b4861f94",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T08:44:43Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -25532,8 +25934,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Japan hikes interest rates to highest level since 1995",
-"url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
 "weight": 1
 },
 "4b0d03ef4527e76b22ff34856606a06983baa3746247a0a632133d4b34e6f4b5": {
@@ -25710,6 +26110,22 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"4b6b32696acd047b02ad949e158ab0085b86540b627e1ada13f30ff25ec0bb37": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "4b6b32696acd047b02ad949e158ab0085b86540b627e1ada13f30ff25ec0bb37",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:27:39Z",
+"route": "drop",
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"title": "How SelectQuote Turned Compliance Into Better Access Control",
+"url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control"
 },
 "4b7073730aa6e1a8fcce5578cb64efece91f5e6ce89353fc6c186270f8b24871": {
 "category": "world",
@@ -26264,6 +26680,22 @@
 "hn"
 ],
 "weight": 3
+},
+"4d70eee8acfe41c27e970987e1e8e046cde87e56a03c31d4d66b0ff7508268ec": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "4d70eee8acfe41c27e970987e1e8e046cde87e56a03c31d4d66b0ff7508268ec",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T12:00:00Z",
+"route": "drop",
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "When we look at AI all we see is ourselves",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
 },
 "4d8ccfdb0ec2bd666a8cda487e27bea4c8ce257972ec57c5009d5c62532062b5": {
 "category": "world",
@@ -26925,6 +27357,29 @@
 "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
 "weight": 1
 },
+"4fa789f8d8d2088bb07faf37a683396a15065f77f1dd031f7c43570a8ade8069": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "4fa789f8d8d2088bb07faf37a683396a15065f77f1dd031f7c43570a8ade8069",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T08:26:35Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"title": "Konami Data Breach May Affect 2.2 Million Records",
+"url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/"
+},
 "4fafe02c096de7559096fc2f25b961cb3955df7fedfb761affea3e7b2ccdae1e": {
 "category": "security",
 "coverage_count": 1,
@@ -27298,6 +27753,27 @@
 "Fortinet PSIRT"
 ]
 },
+"511106b2d4548b955b6b6a963192d4d1ef251a78f3cecf338eb96dbc412bfd0b": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "511106b2d4548b955b6b6a963192d4d1ef251a78f3cecf338eb96dbc412bfd0b",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T10:35:35Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Thai authorities rescue 240 people, probe suspected trafficking network",
+"url": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+"weight": 1
+},
 "511c15c3c2164e845d4301f5d4f97a68049af932345d52a153ff354a07915a5e": {
 "category": "world",
 "coverage_count": 1,
@@ -27504,15 +27980,12 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "51d5c7d2d9ac9b1e9272632c563bc5542f33532866a2528bff34b2392a54d3a1",
 "last_seen": "2026-12-20",
-"published": "2026-12-18T11:26:00Z",
 "route": "drop",
 "source": "The Record",
 "source_type": "rss",
 "sources": [
 "The Record"
-],
-"title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-"url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches"
+]
 },
 "51dcb55b3d28bddff7bbfc15055996dab9f445aaf86e4ad68b8b3db75765c2c6": {
 "category": "world",
@@ -27520,10 +27993,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "51dcb55b3d28bddff7bbfc15055996dab9f445aaf86e4ad68b8b3db75765c2c6",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T13:27:16Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -27531,8 +28000,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Israeli forces fire stun grenades at Al Jazeera crew",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
 "weight": 1
 },
 "51e00ce81f3361089b443ffd3e8c4ebd3407f2cca9b7b5b62cede9d2f9edebd4": {
@@ -27573,10 +28040,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "51e7c993481f599f5ed06ac8b62bba096971c3aa42316f92d74b42a18ab2acad",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T07:06:04Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -27584,8 +28047,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Anthropic unveils hundreds of potential biological AI discoveries",
-"url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
 "weight": 1
 },
 "520562a1fdd20c0f03e2af59c4e03855d96126c3029ab5dcd4853ab12b6be87b": {
@@ -27906,6 +28367,31 @@
 "sources": [
 "SecurityWeek"
 ]
+},
+"531f435a5b7a7d4e8c58d97c1629977effd152f0b9b438be1461278e08076ae3": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "531f435a5b7a7d4e8c58d97c1629977effd152f0b9b438be1461278e08076ae3",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:17:35Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"title": "Al Ahly Retain Wbla Title After Blowout Win Over Ferroviario",
+"topic_hits": [
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612210464.html",
+"weight": 1
 },
 "532163f4f3bc3e40deefa629662519e0551a8894ac1af1445e2684a03c0ba8a8": {
 "category": "security",
@@ -29058,6 +29544,27 @@
 ],
 "weight": 1
 },
+"562bbe393362b01d0a4734fb7587b360eefabfd37ece29f8d559a43fccd385c4": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "562bbe393362b01d0a4734fb7587b360eefabfd37ece29f8d559a43fccd385c4",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:54:41Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "China vows measures against US laws to restrict AI chip exports",
+"url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+"weight": 1
+},
 "5635ed0895f21d433fbd988aedddcc3c197fbc7dca06ac09376244a1901284e6": {
 "category": "world",
 "coverage_count": 1,
@@ -29146,10 +29653,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "568e8b981209958ace5c8acdb545b93f87d601664adabbbe5e489ff314d823bf",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T04:55:30Z",
-"reasons": [
-"source weight +3"
-],
 "route": "digest",
 "score": 3,
 "source": "Hacker News",
@@ -29160,8 +29663,6 @@
 "tags": [
 "hn"
 ],
-"title": "The Hacker News community in your city",
-"url": "https://meet.hn",
 "weight": 3
 },
 "569b72d7f29358e45dfefe7e657a90271c1f6df87f300c3489ae592fdc6ae5f0": {
@@ -29479,6 +29980,27 @@
 ],
 "weight": 1
 },
+"577945c6e7441c74ff961ca5b83c8dd4fc8e2125519d96eb4c1b2b09460dc6ba": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "577945c6e7441c74ff961ca5b83c8dd4fc8e2125519d96eb4c1b2b09460dc6ba",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T10:24:48Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "New Zealand end 15-year wait for Test win over Australia in dramatic style",
+"url": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket?traffic_source=rss",
+"weight": 1
+},
 "57909d2f11e2e129e78d8aaa6f95d26386fac0b8fc0d89449a48a60efbfc0e96": {
 "category": "world",
 "coverage_count": 1,
@@ -29500,10 +30022,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "5790b3035f8097f6b0f09cf62ba9b67acdc3d3113a2532fcd172e626b4959ae5",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T12:02:23Z",
-"reasons": [
-"matches BerriAI LiteLLM (Tier 3)"
-],
 "route": "drop",
 "score": 2,
 "source": "The Hacker News",
@@ -29511,8 +30029,6 @@
 "sources": [
 "The Hacker News"
 ],
-"title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-"url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
 "vendor_matches": [
 {
 "points": 2,
@@ -29713,10 +30229,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "58715949a8d5d2f7bcc26b7a2834cf954fa832cf8f9c08dfb2302810bb4c8acb",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T11:13:35Z",
-"reasons": [
-"matches Apache (Tier 2)"
-],
 "route": "drop",
 "score": 2,
 "source": "The Hacker News",
@@ -29724,8 +30236,6 @@
 "sources": [
 "The Hacker News"
 ],
-"title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-"url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
 "vendor_matches": [
 {
 "points": 2,
@@ -30742,10 +31252,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "5c452bbd2bf7635fceabeb24e4f904d2ce61756feab974f637899bbd9561496a",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T01:30:09Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -30753,8 +31259,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-"url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o",
 "weight": 1
 },
 "5c503ed30452325c905513fcf2c8c448ffc721f28daef5423319c6d193389c21": {
@@ -30993,10 +31497,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "5d49218157ece118a6226ce41221d0ce330c1f2e8743978f1f662b1da696af66",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T13:07:59Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -31004,8 +31504,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-"url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po",
 "weight": 1
 },
 "5d5d07ebb00422996cf85fe025ae86bd7193cb05b59590663442bcd57bba1da7": {
@@ -31119,10 +31617,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "5d96c0c30e38dfe79f8c0f6512fecfa168f33a36733492761635d6ccd889849f",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T10:32:27Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -31130,8 +31624,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "‘I want my brother back’: Families of missing Indian coal miners despair",
-"url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
 "weight": 1
 },
 "5d9dfd37b70b0accb9bdc0ba2b88109c11324904a91adb532a8ad29495ecdf4e": {
@@ -31547,10 +32039,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "5f189529373c07393f6d62a9fde79752d18ba799c3b8554ec6b016d82af4b047",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T09:45:03Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -31558,8 +32046,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "India mine blast exposes safety lapses as death toll climbs",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
 "weight": 1
 },
 "5f24852c6b8860d1620bee363b4993ef30255b2e2d85b684fad9bd074031acbb": {
@@ -31617,6 +32103,27 @@
 "sources": [
 "BleepingComputer"
 ]
+},
+"5f5c1378058015f9fc557743c7e5acac57177fd1f934b8df21bb54b08cce05b0": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "5f5c1378058015f9fc557743c7e5acac57177fd1f934b8df21bb54b08cce05b0",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T13:01:36Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+"url": "https://www.bbc.co.uk/news/articles/cmr44019er32o",
+"weight": 1
 },
 "5f7a0f45832a0e8edfb4899f3745b56d8e0ac97da9fff0d30c4d9b45d90d72ea": {
 "category": "world",
@@ -31856,6 +32363,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"60978a3b3d1f8c51e0ff31a0e3248dfca5b5fe97cf897376b034777d2268f8dc": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "60978a3b3d1f8c51e0ff31a0e3248dfca5b5fe97cf897376b034777d2268f8dc",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T13:08:30Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "European investigators to help Serbia establish cause of deadly explosion",
+"url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
 "weight": 1
 },
 "60c025647bed8bd27c97b23c4eeb6b983c27c5ac373dedeaa1a8cb2488d37b4f": {
@@ -32384,10 +32912,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "624a163515a9181e91ea2cd13d99a7bb1eee083dfb8b57e8f01e97a9a07c1dd6",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T12:01:00Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -32395,8 +32919,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Guterres admits UN failed to protect people in Gaza, Ukraine",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
 "weight": 1
 },
 "6253d23a6a9649cf1cdbed4862aa37e299d497b8cec0e9728064a154a44d193f": {
@@ -32823,6 +33345,27 @@
 "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
 "weight": 1
 },
+"63b49d0749324dd1b8aaa111a135322bec41b7914a4a1c6c82f5558640c9afaf": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "63b49d0749324dd1b8aaa111a135322bec41b7914a4a1c6c82f5558640c9afaf",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T12:12:28Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "French FM enters Gaza, calls on Israel to lift blockade",
+"url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+"weight": 1
+},
 "63d38ef00a829194faf6e300e5f521e50b1689130d3036dd8ad2ece47fc8d721": {
 "category": "world",
 "coverage_count": 1,
@@ -33041,6 +33584,22 @@
 "The Hacker News"
 ]
 },
+"6444b25612818d7c57d8b0d158043ac724397a3e35570c54c3c0edfd734fb65b": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "6444b25612818d7c57d8b0d158043ac724397a3e35570c54c3c0edfd734fb65b",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:14:11Z",
+"route": "drop",
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+"url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience"
+},
 "647590b0215a03c479435386e081af3996e427cd6a4383e46c8c0f51da579866": {
 "category": "security",
 "coverage_count": 1,
@@ -33062,6 +33621,22 @@
 "vendor": "Microsoft"
 }
 ]
+},
+"64ab83061e8aac0382e46d889659382587db2a41137e2043ff9ea60dbb9ae029": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "64ab83061e8aac0382e46d889659382587db2a41137e2043ff9ea60dbb9ae029",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T12:21:36Z",
+"route": "drop",
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+"url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
 },
 "64ac7a270c1f4ca6ff54a2b3fc07b9e4fdc56a638369d52f4ca955fd38471f39": {
 "category": "security",
@@ -33413,15 +33988,12 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "658fc771265854ed4306b3e582a35dbc11f9a4394ac802b3bad7c785e5ab05e1",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T12:00:00Z",
 "route": "drop",
 "source": "The Verge",
 "source_type": "rss",
 "sources": [
 "The Verge"
-],
-"title": "In 2026, we asked what TVs were really doing with our data",
-"url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying"
+]
 },
 "65915818ca9e437a05f297c368100b7fa85d6d18aa90c42892219a91fb1a3f1e": {
 "category": "security",
@@ -33726,6 +34298,40 @@
 "source_type": "rss",
 "sources": [
 "The Hacker News"
+]
+},
+"6663323a9455ec988e1064def31ccc2d6cd3e3ce42e2434f792b38dfa68889ce": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "6663323a9455ec988e1064def31ccc2d6cd3e3ce42e2434f792b38dfa68889ce",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:30:25Z",
+"reasons": [
+"matches Apple iOS (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+"url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+"vendor_matches": [
+{
+"points": 2,
+"term": "iOS",
+"tier": 2,
+"vendor": "Apple"
+},
+{
+"points": 2,
+"term": "Android",
+"tier": 2,
+"vendor": "Google"
+}
 ]
 },
 "6666e6af0a1d787b36d83ac3048df32bfcd3bebbc882a06eaef0c0f2b80536af": {
@@ -34863,6 +35469,27 @@
 "The Verge"
 ]
 },
+"69d2e96612f42e8188cc702438bf4b3690644d88a68beb6cb52f9dc7342befd5": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "69d2e96612f42e8188cc702438bf4b3690644d88a68beb6cb52f9dc7342befd5",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:43:14Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Manchester United fans watch their team sink to 90-year low",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss",
+"weight": 1
+},
 "69d7694a57269ea6c9fcb3656cbdd7daddf0188e7fc904e067a13b069f299c43": {
 "category": "world",
 "coverage_count": 1,
@@ -35484,6 +36111,30 @@
 "Rwanda"
 ],
 "weight": 1
+},
+"6c6eb85599c4a3a028453c13f5345363c5dda274c837568f2f0ac519081b1ac0": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "6c6eb85599c4a3a028453c13f5345363c5dda274c837568f2f0ac519081b1ac0",
+"last_seen": "2026-12-21",
+"published": "2026-12-20T23:00:07Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Unexpected goal drift during use of an internal model",
+"url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+"weight": 3
 },
 "6c7f28bd2dc827161e7f8321835fc0f3aa48c60be423448068b2a18da92d0fce": {
 "category": "tech",
@@ -36111,10 +36762,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "6e61f42bb258433383d42d7870b019f257febc6285ac4ec8019cca45d61b62aa",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T08:22:27Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -36122,8 +36769,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-"url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
 "weight": 1
 },
 "6e75b2e332f7662bdab6c52fa5c9c2992c56bf262c3c7a35124f78075c49fa03": {
@@ -36194,15 +36839,12 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "6e940a9e2360b43dbb08de4eb81285ec957fe3b0b54b303730fb2db93e60d424",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T09:10:00Z",
 "route": "drop",
 "source": "The Record",
 "source_type": "rss",
 "sources": [
 "The Record"
-],
-"title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
-"url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced"
+]
 },
 "6e9afcfe585cb2094f8a094d3cac3d36ca85d7003801d4a345b5659898fafce2": {
 "category": "security",
@@ -36884,15 +37526,12 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "70dc752ab0f4552d6d7fc5a5a43c51c397dc5d02c3eae337e42f78bf21040ccb",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T09:17:00Z",
 "route": "drop",
 "source": "The Record",
 "source_type": "rss",
 "sources": [
 "The Record"
-],
-"title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-"url": "https://therecord.media/crypto-thefts-hit-record-ten-billion"
+]
 },
 "70ed0ec23081c6510735413d43cd52aca4306538b762932e87245ba5ce2cb920": {
 "category": "world",
@@ -37417,15 +38056,12 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "725b8d72e907af9e3eeabe339dd2cf63ac887655fa9a299ceb65b1aad92ac137",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T12:00:01Z",
 "route": "drop",
 "source": "Ars Technica",
 "source_type": "rss",
 "sources": [
 "Ars Technica"
-],
-"title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-"url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"
+]
 },
 "725bcedd39cfd2df868cf4d3a468e0ccba0597fb9ea2ccea4aa135115d6a1c10": {
 "category": "tech",
@@ -37611,10 +38247,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "732e9b4ee0a26c23165008bf9bf4cdd8a0c41fe762c516c18da0f65be02b7f17",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T12:00:00Z",
-"reasons": [
-"matches Palo Alto Networks (Tier 1)"
-],
 "route": "digest",
 "score": 3,
 "source": "The Verge",
@@ -37622,8 +38254,6 @@
 "sources": [
 "The Verge"
 ],
-"title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-"url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
 "vendor_matches": [
 {
 "points": 3,
@@ -38079,6 +38709,29 @@
 "sources": [
 "The Verge"
 ]
+},
+"749ad1d178eecef926af4000c6ecb2bb2ce6ede0fc5570cf9760dfba9807a0d0": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "749ad1d178eecef926af4000c6ecb2bb2ce6ede0fc5570cf9760dfba9807a0d0",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T09:50:31Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+"url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
 },
 "74a16982a3558bf42ced74ed01f1e095cedfd5512405dc7d85d1a4a7a8d93a88": {
 "category": "world",
@@ -38800,10 +39453,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "760ed8dee2f574f6b246d62be347fa5be295bb7aed18e492d634f49a20bf14a0",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T10:35:35Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -38811,8 +39460,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-"url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
 "weight": 1
 },
 "7664f145d639439ca0aff7dc3397aeeca97947692c96ea44dd6dba8122b9449c": {
@@ -39162,6 +39809,32 @@
 "sources": [
 "BBC World"
 ],
+"weight": 1
+},
+"7775d008f08db0c32dee08b23cd1739ec7fb8e64a4f65d2fa4ecefa30aa64ef0": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "7775d008f08db0c32dee08b23cd1739ec7fb8e64a4f65d2fa4ecefa30aa64ef0",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:16:34Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"title": "Rwanda Mining Week - Key Investments, Commitments and Sector Developments",
+"topic_hits": [
+"Rwanda",
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612210462.html",
 "weight": 1
 },
 "777876818c4009a6314aa2e1b75862fb1902d88fcef158038acba0dbffae8292": {
@@ -39605,6 +40278,34 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"7924bd419d3cc36bfa9ebefe01fc5f99f4066530d56b503f3f06e8cb9d1fc883": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "7924bd419d3cc36bfa9ebefe01fc5f99f4066530d56b503f3f06e8cb9d1fc883",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:10:41Z",
+"reasons": [
+"matches Microsoft (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+"url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
 },
 "792f8b00fc85fe6f0d1c288f1adb6bea645c5ec35932349be003d2b9e5b07037": {
 "category": "tech",
@@ -40054,6 +40755,27 @@
 ],
 "weight": 3
 },
+"7a7fde6af3f5234437ab03a8809542d8740e7922e8268966c4ad65a13ca856e8": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "7a7fde6af3f5234437ab03a8809542d8740e7922e8268966c4ad65a13ca856e8",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:59:08Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+"url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+"weight": 1
+},
 "7a81ac74ade423b1a8958186173f1504d8506dc8cd1e826a7bc417ab2cbc93cb": {
 "category": "tech",
 "coverage_count": 1,
@@ -40079,6 +40801,27 @@
 "sources": [
 "NCSC UK"
 ]
+},
+"7aaaca8fc12ff63f2e873dc09ffda6aec2f9bcabd25caefe2b9e938245ef1a93": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "7aaaca8fc12ff63f2e873dc09ffda6aec2f9bcabd25caefe2b9e938245ef1a93",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T16:08:03Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+"weight": 1
 },
 "7aad9bcae7eae4dc88496fc158208d0707411ad93115094ea62cb7e48dbad8ee": {
 "category": "security",
@@ -40181,19 +40924,13 @@
 "zero-day"
 ],
 "last_seen": "2026-12-21",
-"published": "2026-12-18T11:24:48Z",
-"reasons": [
-"zero-day"
-],
 "route": "digest",
 "score": 3,
 "source": "BleepingComputer",
 "source_type": "rss",
 "sources": [
 "BleepingComputer"
-],
-"title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-"url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+]
 },
 "7b15ee8915440c7e2ba215bb428bfbd8bebc64f4b05b19aac55edb3219740041": {
 "category": "world",
@@ -40537,6 +41274,27 @@
 ],
 "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
 "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+"weight": 1
+},
+"7c5a51e699990ea9ec33c7a5f40a01ac6ec7f6354ef8843661ba2382b269fe69": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "7c5a51e699990ea9ec33c7a5f40a01ac6ec7f6354ef8843661ba2382b269fe69",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T14:53:39Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+"url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
 "weight": 1
 },
 "7c5eeba7851b6a58cf8cba0963002b8ccac31c376a36333dee9cb1d2b25d38ef": {
@@ -41803,6 +42561,27 @@
 ],
 "weight": 1
 },
+"80a0e109a4a73754d9d767c8f90a5e2161237b18bbde5e872d8898acc54310b9": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "80a0e109a4a73754d9d767c8f90a5e2161237b18bbde5e872d8898acc54310b9",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:48:12Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Sudan drone attack kills more than 40 civilians, says MSF",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+"weight": 1
+},
 "80be672addfdbcbd5a93434e6e8cd340dc8f6c9face089b91ca181ae00594412": {
 "category": "world",
 "coverage_count": 1,
@@ -42482,6 +43261,27 @@
 "Zero Day Initiative"
 ]
 },
+"830ed3384ae6031b775244884b7fdd536423b87ecad09b0639e04a6583fab835": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "830ed3384ae6031b775244884b7fdd536423b87ecad09b0639e04a6583fab835",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T10:43:05Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+"url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+"weight": 1
+},
 "8311e11fe293d90b47335501e88964371aaa831b3ca949d7b460ac7840093b05": {
 "category": "world",
 "coverage_count": 1,
@@ -42503,10 +43303,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "83150f3201bc133872764773aa548c8d2737bb58edb576930292fe6eba914112",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T12:31:23Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -42514,8 +43310,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
-"url": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
 "weight": 1
 },
 "831f0ce6626c864e7f8c41dce5e54b16542313169927cb3382670ba102a82c2b": {
@@ -43209,19 +44003,13 @@
 "data breach"
 ],
 "last_seen": "2026-12-21",
-"published": "2026-12-18T10:20:40Z",
-"reasons": [
-"data breach"
-],
 "route": "digest",
 "score": 3,
 "source": "BleepingComputer",
 "source_type": "rss",
 "sources": [
 "BleepingComputer"
-],
-"title": "Deloitte data breach exposed info of nearly 390,000 employees",
-"url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+]
 },
 "85baa1808bf77d0573697dc5b2716039a81f60d95f228d3980b6a5a50b3ccf59": {
 "category": "world",
@@ -43394,10 +44182,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "867b757076206fce2891abd3efc9a7d871f5ee5acd8cc210d53e61e3906866b2",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T08:11:17Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -43405,8 +44189,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "World Arabic Language Day: The push to promote Modern Standard Arabic",
-"url": "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic?traffic_source=rss",
 "weight": 1
 },
 "8683e2ad4e17122f086465b503c24b396c7f1620e2b6eb7337d5a07577fb0ee9": {
@@ -43836,6 +44618,27 @@
 "vendor": "Microsoft"
 }
 ]
+},
+"87be0f11dcaef9c20b72160d6d32cf67dc3b3d000334a30c4a084362fccbcd36": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "87be0f11dcaef9c20b72160d6d32cf67dc3b3d000334a30c4a084362fccbcd36",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T12:49:40Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
+"url": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss",
+"weight": 1
 },
 "87c4367f62fdd8e5c448a9289939314042cf362493baa6e63e270254971dc14c": {
 "category": "tech",
@@ -45865,6 +46668,27 @@
 }
 ]
 },
+"8e228e6921b819baa8dfebd7e8c6cde8ba027b0e2fc809f9024156e58827d8d6": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "8e228e6921b819baa8dfebd7e8c6cde8ba027b0e2fc809f9024156e58827d8d6",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T12:31:25Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+"url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o",
+"weight": 1
+},
 "8e36c123a3c58fb5e9dd9d97b8b3442a5c87fba561e720ff1c93571b9db9eeb4": {
 "alerted": true,
 "category": "security",
@@ -47860,6 +48684,27 @@
 ],
 "weight": 1
 },
+"9401d0d1a5f42afcb596115ad8c7593188347aa5f2ad11d78d03b2a9f2560e48": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "9401d0d1a5f42afcb596115ad8c7593188347aa5f2ad11d78d03b2a9f2560e48",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T13:13:56Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+"url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
+"weight": 1
+},
 "9401f9f38aa1753c9017f30c19627c8ed15923d07c6898318ce395f40e413ff0": {
 "category": "world",
 "coverage_count": 1,
@@ -49635,6 +50480,31 @@
 ],
 "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
 "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+"weight": 1
+},
+"998347392e76ba3f37f14e639181f4b79bbcfd7c94a108b5000e5550c55effd1": {
+"big_story_hits": [
+"nuclear"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "998347392e76ba3f37f14e639181f4b79bbcfd7c94a108b5000e5550c55effd1",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T12:12:28Z",
+"reasons": [
+"big story: nuclear",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "North Korea’s growing nuclear and missile arsenal, visualised",
+"url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
 "weight": 1
 },
 "9984ee91787a731c33d8121b3fa41a62c78aa70a691ff195df3d22dab8dcfc59": {
@@ -53434,6 +54304,38 @@
 }
 ]
 },
+"CVE-2022-25438": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2022-25438"
+],
+"epss": 0.04947,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2022-25438",
+"keyword_hits": [
+"RCE"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-20T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"RCE",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2022-25438: Tenda ac9_firmware Improper Neutralization of Special Elements used in an OS Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-25438"
+},
 "CVE-2022-25568": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -55170,6 +56072,33 @@
 "vulncheck_kev"
 ]
 },
+"CVE-2024-39620": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2024-39620"
+],
+"epss": 0.00441,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2024-39620",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2024-39620: cridio listingpro Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-39620"
+},
 "CVE-2024-39684": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -56812,6 +57741,36 @@
 "tags": [
 "vulncheck_kev"
 ]
+},
+"CVE-2025-67988": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-67988"
+],
+"cvss": 8.1,
+"epss": 0.00616,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2025-67988",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-67988: loftocean cozystay Improper Control of Filename for Include/Require Statement in PHP Program",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-67988"
 },
 "CVE-2025-68155": {
 "category": "vulnerabilities",
@@ -62025,6 +62984,33 @@
 }
 ]
 },
+"CVE-2026-105892": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-105892"
+],
+"epss": 0.0041,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-105892",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-105892: rtCamp buddypress_media Improper Limitation of a Pathname to a Restricted Directory",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105892"
+},
 "CVE-2026-105917": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -65189,6 +66175,33 @@
 }
 ]
 },
+"CVE-2026-109878": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-109878"
+],
+"epss": 0.00402,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-109878",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-109878: Elementor Website Builder Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109878"
+},
 "CVE-2026-109908": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -67065,210 +68078,283 @@
 },
 "CVE-2026-111777": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-111777"
 ],
+"cvss": 7.8,
 "first_seen": "2026-11-13T22:54:53Z",
 "id": "CVE-2026-111777",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-21",
 "route": "drop",
+"score": 2,
 "source": "Zero Day Initiative",
 "source_type": "rss",
 "sources": [
+"NVD",
 "Zero Day Initiative"
 ]
 },
 "CVE-2026-111778": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-111778"
 ],
+"cvss": 7.8,
 "first_seen": "2026-11-13T22:54:53Z",
 "id": "CVE-2026-111778",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-21",
 "route": "drop",
+"score": 2,
 "source": "Zero Day Initiative",
 "source_type": "rss",
 "sources": [
+"NVD",
 "Zero Day Initiative"
 ]
 },
 "CVE-2026-111779": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-111779"
 ],
+"cvss": 7.8,
 "first_seen": "2026-11-13T22:54:53Z",
 "id": "CVE-2026-111779",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-21",
 "route": "drop",
+"score": 2,
 "source": "Zero Day Initiative",
 "source_type": "rss",
 "sources": [
+"NVD",
 "Zero Day Initiative"
 ]
 },
 "CVE-2026-111780": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-111780"
 ],
+"cvss": 7.8,
 "first_seen": "2026-11-13T22:54:53Z",
 "id": "CVE-2026-111780",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-21",
 "route": "drop",
+"score": 2,
 "source": "Zero Day Initiative",
 "source_type": "rss",
 "sources": [
+"NVD",
 "Zero Day Initiative"
 ]
 },
 "CVE-2026-111781": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-111781"
 ],
+"cvss": 7.8,
 "first_seen": "2026-11-13T22:54:53Z",
 "id": "CVE-2026-111781",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-21",
 "route": "drop",
+"score": 2,
 "source": "Zero Day Initiative",
 "source_type": "rss",
 "sources": [
+"NVD",
 "Zero Day Initiative"
 ]
 },
 "CVE-2026-111782": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-111782"
 ],
+"cvss": 7.8,
 "first_seen": "2026-11-13T22:54:53Z",
 "id": "CVE-2026-111782",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-21",
 "route": "drop",
+"score": 2,
 "source": "Zero Day Initiative",
 "source_type": "rss",
 "sources": [
+"NVD",
 "Zero Day Initiative"
 ]
 },
 "CVE-2026-111783": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-111783"
 ],
+"cvss": 7.8,
 "first_seen": "2026-11-13T22:54:53Z",
 "id": "CVE-2026-111783",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-21",
 "route": "drop",
+"score": 2,
 "source": "Zero Day Initiative",
 "source_type": "rss",
 "sources": [
+"NVD",
 "Zero Day Initiative"
 ]
 },
 "CVE-2026-111784": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-111784"
 ],
+"cvss": 7.8,
 "first_seen": "2026-11-13T22:54:53Z",
 "id": "CVE-2026-111784",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-21",
 "route": "drop",
+"score": 2,
 "source": "Zero Day Initiative",
 "source_type": "rss",
 "sources": [
+"NVD",
 "Zero Day Initiative"
 ]
 },
 "CVE-2026-111785": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-111785"
 ],
+"cvss": 7.8,
 "first_seen": "2026-11-13T22:54:53Z",
 "id": "CVE-2026-111785",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-21",
 "route": "drop",
+"score": 2,
 "source": "Zero Day Initiative",
 "source_type": "rss",
 "sources": [
+"NVD",
 "Zero Day Initiative"
 ]
 },
 "CVE-2026-111786": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-111786"
 ],
+"cvss": 7.8,
 "first_seen": "2026-11-13T22:54:53Z",
 "id": "CVE-2026-111786",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-21",
 "route": "drop",
+"score": 2,
 "source": "Zero Day Initiative",
 "source_type": "rss",
 "sources": [
+"NVD",
 "Zero Day Initiative"
 ]
 },
 "CVE-2026-111787": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-111787"
 ],
+"cvss": 7.8,
 "first_seen": "2026-11-13T22:54:53Z",
 "id": "CVE-2026-111787",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-21",
 "route": "drop",
+"score": 2,
 "source": "Zero Day Initiative",
 "source_type": "rss",
 "sources": [
+"NVD",
 "Zero Day Initiative"
 ]
 },
 "CVE-2026-111788": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-111788"
 ],
+"cvss": 7.8,
 "first_seen": "2026-11-13T22:54:53Z",
 "id": "CVE-2026-111788",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-21",
 "route": "drop",
+"score": 2,
 "source": "Zero Day Initiative",
 "source_type": "rss",
 "sources": [
+"NVD",
 "Zero Day Initiative"
 ]
 },
 "CVE-2026-111790": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-111790"
 ],
+"cvss": 7.8,
 "first_seen": "2026-11-13T22:54:53Z",
 "id": "CVE-2026-111790",
-"last_seen": "2026-11-27",
+"last_seen": "2026-12-21",
 "route": "drop",
+"score": 2,
 "source": "Zero Day Initiative",
 "source_type": "rss",
 "sources": [
+"NVD",
 "Zero Day Initiative"
+]
+},
+"CVE-2026-111799": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-111799"
+],
+"cvss": 8.8,
+"epss": 0.00216,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-111799",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:35:40Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-111799: External Control of System or Configuration Setting in the multi-stage query (MSQ) task engine in Apache Druid 37.0.0 through 38.0.0 allows…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111799",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
 ]
 },
 "CVE-2026-111983": {
@@ -73589,6 +74675,33 @@
 }
 ]
 },
+"CVE-2026-116549": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-116549"
+],
+"epss": 0.00474,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-116549",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-116549: acfextended advanced_custom_fields_extended Improper Privilege Management",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116549"
+},
 "CVE-2026-116561": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -75815,6 +76928,36 @@
 "vendor": "Microsoft"
 }
 ]
+},
+"CVE-2026-118130": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-118130"
+],
+"cvss": 8.1,
+"epss": 0.01051,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-118130",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-118130: gravityforms gravity_forms Unrestricted Upload of File with Dangerous Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118130"
 },
 "CVE-2026-118137": {
 "category": "vulnerabilities",
@@ -96728,6 +97871,38 @@
 "vulncheck_kev"
 ]
 },
+"CVE-2026-124079": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-124079"
+],
+"epss": 0.00871,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-124079",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-124079: Deserialization of Untrusted Data",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124079"
+},
 "CVE-2026-124080": {
 "alerted": true,
 "category": "vulnerabilities",
@@ -97294,7 +98469,8 @@
 "cve_ids": [
 "CVE-2026-124107"
 ],
-"cvss": 7.0,
+"cvss": 7.8,
+"epss": 0.00295,
 "first_seen": "2026-12-08T20:55:41Z",
 "id": "CVE-2026-124107",
 "last_seen": "2026-12-21",
@@ -97351,7 +98527,8 @@
 "cve_ids": [
 "CVE-2026-124109"
 ],
-"cvss": 7.0,
+"cvss": 7.8,
+"epss": 0.0027,
 "first_seen": "2026-12-08T20:55:41Z",
 "id": "CVE-2026-124109",
 "last_seen": "2026-12-21",
@@ -103144,6 +104321,39 @@
 }
 ]
 },
+"CVE-2026-126043": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-126043"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-126043",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:35:44Z",
+"reasons": [
+"CVSS 8.8",
+"matches Oracle (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-126043: SQL injection allowing an authenticated low-privileged user to read the Centreon databases through a blind boolean oracle",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126043",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Oracle",
+"tier": 2,
+"vendor": "Oracle"
+}
+]
+},
 "CVE-2026-126054": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -104206,6 +105416,42 @@
 "term": "MCP server",
 "tier": 3,
 "vendor": "MCP server"
+}
+]
+},
+"CVE-2026-126689": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-126689"
+],
+"cvss": 5.9,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-126689",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T16:18:30Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-126689: Improper validation of syntactic correctness of input, Observable discrepancy vulnerability in Apache Syncope. An unauthenticated…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126689",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
 }
 ]
 },
@@ -124461,6 +125707,33 @@
 }
 ]
 },
+"CVE-2026-132624": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-132624"
+],
+"epss": 0.01209,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-132624",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-132624: siteorigin siteorigin_widgets_bundle Improper Control of Filename for Include/Require Statement in PHP Program",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132624"
+},
 "CVE-2026-132784": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -130469,6 +131742,184 @@
 }
 ]
 },
+"CVE-2026-134176": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134176"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-134176",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:35:49Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache Struts (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-134176: Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') vulnerability in…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134176",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Struts",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-134184": {
+"alerted": true,
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134184"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-134184",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:35:50Z",
+"reasons": [
+"CVSS 7.5",
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "alert",
+"score": 7,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-134184: Improper Restriction of XML External Entity Reference vulnerability in Apache Roller 5.1.2 through 6.1.7",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134184",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-134186": {
+"alerted": true,
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134186"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-134186",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:35:50Z",
+"reasons": [
+"CVSS 7.5",
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "alert",
+"score": 7,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-134186: Inefficient Regular Expression Complexity vulnerability in Apache Roller 5.1.2 through 6.1.7",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134186",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-134187": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134187"
+],
+"cvss": 7.4,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-134187",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:35:50Z",
+"reasons": [
+"CVSS 7.4",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-134187: Improper Authentication vulnerability in Apache Roller 5.1.2 through 6.1.7",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134187",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-134189": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134189"
+],
+"cvss": 4.3,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-134189",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:35:51Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-134189: Improper Input Validation vulnerability in Apache Roller 5.1.2 through 6.1.7",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134189",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
 "CVE-2026-134250": {
 "category": "vulnerabilities",
 "coverage_count": 2,
@@ -130800,6 +132251,39 @@
 }
 ]
 },
+"CVE-2026-134626": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134626"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-134626",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:35:51Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-134626: Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') vulnerability in…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134626",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
 "CVE-2026-134643": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -130989,6 +132473,80 @@
 }
 ]
 },
+"CVE-2026-134741": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134741"
+],
+"cvss": 5.3,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-134741",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:35:51Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-134741: Missing Authentication for Critical Function vulnerability in Apache Roller 5.1.2 through 6.1.7",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134741",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-134743": {
+"alerted": true,
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134743"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-134743",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:35:52Z",
+"reasons": [
+"CVSS 7.5",
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "alert",
+"score": 7,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-134743: Inefficient Regular Expression Complexity vulnerability in Apache Roller 6.1.6 through 6.1.7",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134743",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
 "CVE-2026-134747": {
 "alerted": true,
 "category": "vulnerabilities",
@@ -131144,6 +132702,39 @@
 "sources": [
 "NVD"
 ],
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-135064": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-135064"
+],
+"cvss": 7.2,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-135064",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:35:53Z",
+"reasons": [
+"CVSS 7.2",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-135064: Improper isolation or compartmentalization, Improper neutralization of special elements used in an expression language statement…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135064",
 "vendor_matches": [
 {
 "points": 2,
@@ -132968,6 +134559,33 @@
 "vendor": "Apache"
 }
 ]
+},
+"CVE-2026-135997": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-135997"
+],
+"epss": 0.00659,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-135997",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-135997: ShortPixel enable_media_replace Deserialization of Untrusted Data",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135997"
 },
 "CVE-2026-136113": {
 "category": "vulnerabilities",
@@ -137407,6 +139025,39 @@
 }
 ]
 },
+"CVE-2026-137900": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137900"
+],
+"cvss": 7.2,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-137900",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:35:54Z",
+"reasons": [
+"CVSS 7.2",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-137900: Improper isolation or compartmentalization vulnerability in Apache Syncope. The Groovy sandbox used for user-provided Implementations in…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137900",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
 "CVE-2026-137918": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -137444,11 +139095,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "CVE-2026-137925",
 "last_seen": "2026-12-19",
-"published": "2026-12-18T12:18:42Z",
-"reasons": [
-"CVSS 9.4",
-"matches Google (Tier 2)"
-],
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -137456,8 +139102,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-137925: An Execution with Unnecessary Privileges vulnerability in custom training jobs in Google Cloud Vertex AI prior to 2026-11-09 on Google…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137925",
 "vendor_matches": [
 {
 "points": 2,
@@ -138066,6 +139710,39 @@
 ],
 "tags": [
 "vulncheck_kev"
+]
+},
+"CVE-2026-138302": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-138302"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-138302",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:35:55Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-138302: Improperly controlled modification of object attributes in Apache Roller allows any registered user to change another user's account…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138302",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
 ]
 },
 "CVE-2026-138316": {
@@ -144243,6 +145920,33 @@
 }
 ]
 },
+"CVE-2026-141032": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-141032"
+],
+"epss": 0.00467,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-141032",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-141032: woobewoo product_filter_for_woocommerce_by_wbw Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141032"
+},
 "CVE-2026-141056": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -144801,7 +146505,7 @@
 "cvss": 7.1,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-141278",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-21",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -144824,10 +146528,11 @@
 "cve_ids": [
 "CVE-2026-141284"
 ],
-"cvss": 7.1,
+"cvss": 8.8,
+"epss": 0.00849,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-141284",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-21",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -144853,7 +146558,7 @@
 "cvss": 7.5,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-141292",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-21",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -149532,7 +151237,7 @@
 "epss": 0.00408,
 "first_seen": "2026-12-09T19:20:14Z",
 "id": "CVE-2026-141778",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-21",
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -149729,7 +151434,7 @@
 "epss": 0.00377,
 "first_seen": "2026-12-09T19:20:14Z",
 "id": "CVE-2026-141784",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-21",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -149756,7 +151461,7 @@
 "epss": 0.00401,
 "first_seen": "2026-12-09T19:20:14Z",
 "id": "CVE-2026-141785",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-21",
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -150089,7 +151794,7 @@
 "epss": 0.00408,
 "first_seen": "2026-12-09T19:20:14Z",
 "id": "CVE-2026-141796",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-21",
 "route": "digest",
 "score": 6,
 "source": "NVD",
@@ -168282,7 +169987,7 @@
 "cvss": 7.8,
 "first_seen": "2026-12-16T18:25:51Z",
 "id": "CVE-2026-146567",
-"last_seen": "2026-12-17",
+"last_seen": "2026-12-21",
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -168555,6 +170260,33 @@
 }
 ]
 },
+"CVE-2026-146673": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146673"
+],
+"epss": 0.00646,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-146673",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-146673: algolplus advanced_order_export_for_woocommerce Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146673"
+},
 "CVE-2026-146675": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -168725,7 +170457,7 @@
 "cvss": 7.2,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-146857",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
 "new CISA KEV",
@@ -168762,7 +170494,7 @@
 "cvss": 7.2,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-146859",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
 "new CISA KEV",
@@ -168826,7 +170558,7 @@
 "cvss": 9.9,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-146868",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
 "new CISA KEV",
@@ -168866,7 +170598,7 @@
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
 "new CISA KEV",
@@ -171895,11 +173627,12 @@
 },
 "CVE-2026-147944": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-147944"
 ],
-"epss": 0.00478,
+"cvss": 6.5,
+"epss": 0.00526,
 "first_seen": "2026-12-16T07:40:49Z",
 "id": "CVE-2026-147944",
 "last_seen": "2026-12-21",
@@ -171908,7 +173641,8 @@
 "source": "Microsoft MSRC",
 "source_type": "rss",
 "sources": [
-"Microsoft MSRC"
+"Microsoft MSRC",
+"NVD"
 ],
 "vendor_matches": [
 {
@@ -173797,11 +175531,12 @@
 },
 "CVE-2026-148013": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-148013"
 ],
-"epss": 0.00289,
+"cvss": 6.5,
+"epss": 0.0031,
 "first_seen": "2026-12-16T07:40:49Z",
 "id": "CVE-2026-148013",
 "last_seen": "2026-12-21",
@@ -173810,7 +175545,8 @@
 "source": "Microsoft MSRC",
 "source_type": "rss",
 "sources": [
-"Microsoft MSRC"
+"Microsoft MSRC",
+"NVD"
 ],
 "vendor_matches": [
 {
@@ -173945,11 +175681,12 @@
 },
 "CVE-2026-148018": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-148018"
 ],
-"epss": 0.00496,
+"cvss": 6.5,
+"epss": 0.00547,
 "first_seen": "2026-12-16T07:40:49Z",
 "id": "CVE-2026-148018",
 "last_seen": "2026-12-21",
@@ -173958,7 +175695,8 @@
 "source": "Microsoft MSRC",
 "source_type": "rss",
 "sources": [
-"Microsoft MSRC"
+"Microsoft MSRC",
+"NVD"
 ],
 "vendor_matches": [
 {
@@ -174547,11 +176285,12 @@
 },
 "CVE-2026-148042": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-148042"
 ],
-"epss": 0.0044,
+"cvss": 6.5,
+"epss": 0.00471,
 "first_seen": "2026-12-16T07:40:49Z",
 "id": "CVE-2026-148042",
 "last_seen": "2026-12-21",
@@ -174560,7 +176299,8 @@
 "source": "Microsoft MSRC",
 "source_type": "rss",
 "sources": [
-"Microsoft MSRC"
+"Microsoft MSRC",
+"NVD"
 ],
 "vendor_matches": [
 {
@@ -174579,11 +176319,12 @@
 },
 "CVE-2026-148043": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-148043"
 ],
-"epss": 0.00433,
+"cvss": 4.3,
+"epss": 0.00477,
 "first_seen": "2026-12-16T07:40:49Z",
 "id": "CVE-2026-148043",
 "last_seen": "2026-12-21",
@@ -174592,7 +176333,8 @@
 "source": "Microsoft MSRC",
 "source_type": "rss",
 "sources": [
-"Microsoft MSRC"
+"Microsoft MSRC",
+"NVD"
 ],
 "vendor_matches": [
 {
@@ -174666,11 +176408,12 @@
 },
 "CVE-2026-148046": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-148046"
 ],
-"epss": 0.00468,
+"cvss": 4.3,
+"epss": 0.00502,
 "first_seen": "2026-12-16T07:40:49Z",
 "id": "CVE-2026-148046",
 "last_seen": "2026-12-21",
@@ -174679,7 +176422,8 @@
 "source": "Microsoft MSRC",
 "source_type": "rss",
 "sources": [
-"Microsoft MSRC"
+"Microsoft MSRC",
+"NVD"
 ],
 "vendor_matches": [
 {
@@ -174866,11 +176610,12 @@
 },
 "CVE-2026-148053": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-148053"
 ],
-"epss": 0.00266,
+"cvss": 4.8,
+"epss": 0.00285,
 "first_seen": "2026-12-16T07:40:49Z",
 "id": "CVE-2026-148053",
 "last_seen": "2026-12-21",
@@ -174879,7 +176624,8 @@
 "source": "Microsoft MSRC",
 "source_type": "rss",
 "sources": [
-"Microsoft MSRC"
+"Microsoft MSRC",
+"NVD"
 ],
 "vendor_matches": [
 {
@@ -175094,11 +176840,12 @@
 },
 "CVE-2026-148062": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-148062"
 ],
-"epss": 0.00197,
+"cvss": 4.2,
+"epss": 0.00217,
 "first_seen": "2026-12-16T07:40:49Z",
 "id": "CVE-2026-148062",
 "last_seen": "2026-12-21",
@@ -175107,7 +176854,8 @@
 "source": "Microsoft MSRC",
 "source_type": "rss",
 "sources": [
-"Microsoft MSRC"
+"Microsoft MSRC",
+"NVD"
 ],
 "vendor_matches": [
 {
@@ -175386,11 +177134,12 @@
 },
 "CVE-2026-148072": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-148072"
 ],
-"epss": 0.0044,
+"cvss": 4.3,
+"epss": 0.00485,
 "first_seen": "2026-12-16T07:40:49Z",
 "id": "CVE-2026-148072",
 "last_seen": "2026-12-21",
@@ -175399,7 +177148,8 @@
 "source": "Microsoft MSRC",
 "source_type": "rss",
 "sources": [
-"Microsoft MSRC"
+"Microsoft MSRC",
+"NVD"
 ],
 "vendor_matches": [
 {
@@ -177210,11 +178960,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "CVE-2026-148715",
 "last_seen": "2026-12-20",
-"published": "2026-12-18T11:17:51Z",
-"reasons": [
-"CVSS 8.8",
-"matches Apache (Tier 2)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -177222,8 +178967,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-148715: Incorrect Authorization vulnerability in Apache Camel Karavan. Incorrect Authorization vulnerability in Apache Camel Karavan",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148715",
 "vendor_matches": [
 {
 "points": 2,
@@ -177707,11 +179450,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "CVE-2026-149366",
 "last_seen": "2026-12-19",
-"published": "2026-12-18T12:18:47Z",
-"reasons": [
-"CVSS 8.6",
-"matches Microsoft (Tier 2)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -177719,8 +179457,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-149366: Joomla Extension - digital-peak.com - Reflected XSS and parameter injection in the Microsoft OAuth endpoint in DPMedia extension…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149366",
 "vendor_matches": [
 {
 "points": 2,
@@ -177816,6 +179552,39 @@
 "term": "SonicWall",
 "tier": 1,
 "vendor": "SonicWall"
+}
+]
+},
+"CVE-2026-149407": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-149407"
+],
+"cvss": 7.2,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-149407",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:36:00Z",
+"reasons": [
+"CVSS 7.2",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-149407: Improper isolation or compartmentalization vulnerability in Apache Syncope. Apache Syncope includes the ConnId CMD connector bundle by…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149407",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
 }
 ]
 },
@@ -178608,7 +180377,7 @@
 "epss": 0.00488,
 "first_seen": "2026-12-20T22:14:56Z",
 "id": "CVE-2026-150035",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "published": "2026-12-20T21:11:34Z",
 "reasons": [
 "CVSS 9.9",
@@ -178755,7 +180524,7 @@
 "epss": 0.00605,
 "first_seen": "2026-12-20T22:14:56Z",
 "id": "CVE-2026-150191",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "published": "2026-12-20T21:11:37Z",
 "reasons": [
 "CVSS 8.3",
@@ -179910,6 +181679,33 @@
 }
 ]
 },
+"CVE-2026-150940": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150940"
+],
+"epss": 0.00569,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-150940",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-150940: comesio relevanssi_live_ajax_search Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150940"
+},
 "CVE-2026-151070": {
 "category": "vulnerabilities",
 "coverage_count": 2,
@@ -179942,10 +181738,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "CVE-2026-151083",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T00:00:00Z",
-"reasons": [
-"new VulnCheck KEV"
-],
 "route": "digest",
 "score": 5,
 "source": "VulnCheck KEV",
@@ -179955,9 +181747,7 @@
 ],
 "tags": [
 "vulncheck_kev"
-],
-"title": "CVE-2026-151083: PHP PHP Out-of-bounds Read",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151083"
+]
 },
 "CVE-2026-151084": {
 "category": "vulnerabilities",
@@ -180431,7 +182221,7 @@
 "epss": 0.0014,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-152070",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "route": "alert",
 "score": 10,
 "source": "VulnCheck KEV",
@@ -180461,7 +182251,7 @@
 "epss": 0.00818,
 "first_seen": "2026-12-17T18:40:35Z",
 "id": "CVE-2026-152079",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "route": "alert",
 "score": 10,
 "source": "VulnCheck KEV",
@@ -180475,6 +182265,70 @@
 "cisa_kev",
 "vulncheck_kev"
 ]
+},
+"CVE-2026-152231": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152231"
+],
+"cvss": 9.6,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-152231",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:36:08Z",
+"reasons": [
+"CVSS 9.6",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-152231: Improper neutralization of special elements used in an expression language statement ('expression language injection') vulnerability in…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152231",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"CVE-2026-152407": {
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-152407"
+],
+"cvss": 9.3,
+"epss": 0.0051,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-152407",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.3",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-152407: 8theme Xstore Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152407"
 },
 "CVE-2026-152596": {
 "category": "vulnerabilities",
@@ -180506,6 +182360,33 @@
 ],
 "title": "CVE-2026-152596: gravityforms gravity_forms Improper Limitation of a Pathname to a Restricted Directory",
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152596"
+},
+"CVE-2026-152598": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152598"
+],
+"epss": 0.00334,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-152598",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-152598: unitedthemes brooklyn Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152598"
 },
 "CVE-2026-152636": {
 "category": "vulnerabilities",
@@ -180570,6 +182451,39 @@
 "term": "SonicWall",
 "tier": 1,
 "vendor": "SonicWall"
+}
+]
+},
+"CVE-2026-152665": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152665"
+],
+"cvss": 7.3,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-152665",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:36:16Z",
+"reasons": [
+"CVSS 7.3",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-152665: Cross-Site request forgery (CSRF) vulnerability in Apache Syncope. The OIDCC4UI extension does not verify the OAuth/OIDC \"state\"…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152665",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
 }
 ]
 },
@@ -181737,7 +183651,7 @@
 "epss": 0.00547,
 "first_seen": "2026-12-20T22:14:56Z",
 "id": "CVE-2026-153059",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "published": "2026-12-20T21:14:28Z",
 "reasons": [
 "CVSS 9.6",
@@ -181771,7 +183685,7 @@
 "epss": 0.00591,
 "first_seen": "2026-12-20T22:14:56Z",
 "id": "CVE-2026-153060",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "published": "2026-12-20T21:14:29Z",
 "reasons": [
 "CVSS 9.9",
@@ -181805,7 +183719,7 @@
 "epss": 0.005,
 "first_seen": "2026-12-20T22:14:56Z",
 "id": "CVE-2026-153061",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "published": "2026-12-20T21:14:29Z",
 "reasons": [
 "CVSS 8.5",
@@ -186468,10 +188382,11 @@
 },
 "CVE-2026-153254": {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-153254"
 ],
+"cvss": 4.3,
 "epss": 0.00253,
 "first_seen": "2026-12-19T01:35:08Z",
 "id": "CVE-2026-153254",
@@ -186485,7 +188400,8 @@
 "source": "Microsoft MSRC",
 "source_type": "rss",
 "sources": [
-"Microsoft MSRC"
+"Microsoft MSRC",
+"NVD"
 ],
 "title": "Chromium CVE-2026-153254: Origin validation error in Downloads in Google Chrome",
 "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153254",
@@ -188894,6 +190810,36 @@
 }
 ]
 },
+"CVE-2026-15361": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-15361"
+],
+"cvss": 8.1,
+"epss": 0.00283,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-15361",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-15361: contentviewspro content_views Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15361"
+},
 "CVE-2026-154223": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -189101,17 +191047,18 @@
 "cve_ids": [
 "CVE-2026-155111"
 ],
-"cvss": 8.1,
+"cvss": 9.8,
+"epss": 0.01771,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-155111",
 "keyword_hits": [
 "unauthenticated"
 ],
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
 "new CISA KEV",
-"CVSS 8.1",
+"CVSS 9.8",
 "unauthenticated",
 "3 sources"
 ],
@@ -189145,7 +191092,7 @@
 "cvss": 8.8,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-155112",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
 "new CISA KEV",
@@ -189182,7 +191129,7 @@
 "cvss": 7.8,
 "first_seen": "2026-12-18T18:45:08Z",
 "id": "CVE-2026-155117",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "published": "2026-12-18T00:00:00Z",
 "reasons": [
 "new CISA KEV",
@@ -189524,7 +191471,7 @@
 "epss": 0.00133,
 "first_seen": "2026-12-20T22:14:56Z",
 "id": "CVE-2026-155377",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "published": "2026-12-20T21:16:05Z",
 "reasons": [
 "CVSS 7.3",
@@ -189694,7 +191641,7 @@
 "cvss": 7.3,
 "first_seen": "2026-12-18T22:28:28Z",
 "id": "CVE-2026-155918",
-"last_seen": "2026-12-18",
+"last_seen": "2026-12-21",
 "published": "2026-12-18T21:18:28Z",
 "reasons": [
 "CVSS 7.3",
@@ -189826,7 +191773,7 @@
 "epss": 0.00238,
 "first_seen": "2026-12-20T22:14:56Z",
 "id": "CVE-2026-156209",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "published": "2026-12-20T21:17:19Z",
 "reasons": [
 "CVSS 8.5",
@@ -189860,7 +191807,7 @@
 "epss": 0.00238,
 "first_seen": "2026-12-20T22:14:56Z",
 "id": "CVE-2026-156210",
-"last_seen": "2026-12-20",
+"last_seen": "2026-12-21",
 "published": "2026-12-20T21:17:19Z",
 "reasons": [
 "CVSS 8.5",
@@ -189883,6 +191830,113 @@
 "vendor": "N-able"
 }
 ]
+},
+"CVE-2026-156311": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156311"
+],
+"cvss": 6.9,
+"epss": 0.00657,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-156311",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T09:50:53Z",
+"reasons": [
+"unauthenticated",
+"matches Linux kernel OpenSSH (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-156311: ProFTPD 1.3.10rc5 before 1.3.10rc7 contains an integer underflow in the mod_sftp OpenSSH certificate parser that allows unauthenticated…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156311",
+"vendor_matches": [
+{
+"points": 2,
+"term": "OpenSSH",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+"CVE-2026-156441": {
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-156441"
+],
+"cvss": 9.1,
+"epss": 0.00597,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-156441",
+"keyword_hits": [
+"exploited in the wild"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.1",
+"exploited in the wild",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-156441: Missing Authentication for Critical Functionality",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+},
+"CVE-2026-156442": {
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-156442"
+],
+"cvss": 7.7,
+"epss": 0.00466,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-156442",
+"keyword_hits": [
+"exploited in the wild"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.7",
+"exploited in the wild",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-156442: Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
 },
 "CVE-2026-15987": {
 "category": "vulnerabilities",
@@ -191364,6 +193418,33 @@
 "vulncheck_kev"
 ]
 },
+"CVE-2026-44575": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-44575"
+],
+"epss": 0.01656,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-44575",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-44575: Vercel Next.js Authentication Bypass Using an Alternate Path or Channel",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44575"
+},
 "CVE-2026-44815": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -191416,6 +193497,33 @@
 "vendor": "Microsoft"
 }
 ]
+},
+"CVE-2026-45109": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-45109"
+],
+"epss": 0.00888,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-45109",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-45109: Vercel Next.js Authentication Bypass Using an Alternate Path or Channel",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45109"
 },
 "CVE-2026-45140": {
 "category": "vulnerabilities",
@@ -192565,6 +194673,38 @@
 "tags": [
 "vulncheck_kev"
 ]
+},
+"CVE-2026-56051": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-56051"
+],
+"epss": 0.0023,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-56051",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-56051: tablepress tablepress Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56051"
 },
 "CVE-2026-56172": {
 "category": "vulnerabilities",
@@ -197268,6 +199408,38 @@
 }
 ]
 },
+"CVE-2026-78289": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-78289"
+],
+"epss": 0.00142,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-78289",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-78289: loftocean cozystay Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78289"
+},
 "CVE-2026-78361": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -199675,6 +201847,38 @@
 "vendor": "Jenkins"
 }
 ]
+},
+"CVE-2026-84773": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-84773"
+],
+"epss": 0.00189,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-84773",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-84773: ewww image_optimizer Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84773"
 },
 "CVE-2026-84855": {
 "category": "vulnerabilities",
@@ -202726,6 +204930,33 @@
 }
 ]
 },
+"CVE-2026-89301": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-89301"
+],
+"epss": 0.00429,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-89301",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-89301: rtCamp buddypress_media Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89301"
+},
 "CVE-2026-90625": {
 "category": "vulnerabilities",
 "coverage_count": 2,
@@ -203029,6 +205260,33 @@
 "vendor": "Apache"
 }
 ]
+},
+"CVE-2026-92174": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-92174"
+],
+"epss": 0.00548,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-92174",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-92174: siteorigin siteorigin_widgets_bundle Improper Control of Filename for Include/Require Statement in PHP Program",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92174"
 },
 "CVE-2026-92182": {
 "category": "vulnerabilities",
@@ -209847,6 +212105,33 @@
 }
 ]
 },
+"CVE-2026-97253": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-97253"
+],
+"epss": 0.00142,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "CVE-2026-97253",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-97253: kreaturamedia layerslider Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97253"
+},
 "CVE-2026-97633": {
 "alerted": true,
 "category": "vulnerabilities",
@@ -216169,10 +218454,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "a1c6e6fd31b9814391426f589ffd483482466d5c957792b5761ecac35458e87d",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T10:12:26Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "allAfrica Rwanda",
@@ -216180,8 +218461,6 @@
 "sources": [
 "allAfrica Rwanda"
 ],
-"title": "Medical Tourism Should Strengthen Healthcare for Rwandans",
-"url": "https://allafrica.com/stories/202612180222.html",
 "weight": 1
 },
 "a1df01ec7fa2ad695db1c2d18cbae75f2c65e4cd4e301d8d35ff7ef0f8406c50": {
@@ -216247,10 +218526,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "a1f3ae0c8374a9118de0c65b4d211fa456ed7f0af822a9473bdcd8f2fb31d630",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T07:05:36Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -216258,8 +218533,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-"url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
 "weight": 1
 },
 "a1fcb9662db9fb122cded4324ed033415e4fb6eb7717db89e6e7fdcd45dc0f67": {
@@ -216507,6 +218780,27 @@
 ],
 "weight": 1
 },
+"a2af77ba420f96e00130736ef07875aff3c65918a01ef083e8678f63f6f5759b": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "a2af77ba420f96e00130736ef07875aff3c65918a01ef083e8678f63f6f5759b",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T16:04:15Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Is UK PM Andy Burnham on track to end homelessness?",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss",
+"weight": 1
+},
 "a2baf70290554a9c5690eb20413bdd38ce7b6f8475890e167f7150506cfb3cda": {
 "category": "world",
 "coverage_count": 1,
@@ -216741,10 +219035,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "a378a06b8bb3530a3dceb510c8216066ecd0ef55a0acabf0562be9cc161139d8",
 "last_seen": "2026-12-18",
-"published": "2026-12-17T20:30:57Z",
-"reasons": [
-"source weight +3"
-],
 "route": "digest",
 "score": 3,
 "source": "Hacker News",
@@ -216755,8 +219045,6 @@
 "tags": [
 "hn"
 ],
-"title": "Magnolia, a free post-quantum CA operated in Europe",
-"url": "https://blog.magnolia-ca.eu/hello/",
 "weight": 3
 },
 "a37f64c6c1ba597408284ca49ceadf448808f4d8f7f42847aad20bba966aec80": {
@@ -216988,6 +219276,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"a44cbf359212a6216bbb412d9f8e336dbde0bee841220791a2f4a5cf365231c6": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "a44cbf359212a6216bbb412d9f8e336dbde0bee841220791a2f4a5cf365231c6",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T10:43:28Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+"url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo",
 "weight": 1
 },
 "a46e63c75c179ca9fe44628911b7fe1a465d28cdc986db7abd59c7feb3a1fd6b": {
@@ -217901,10 +220210,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "a6e8f0e8a55b0b946b02c41030479fb58ba1bb747a2c23cdaef7cafc75a0d21c",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T09:12:12Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -217912,8 +220217,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
-"url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
 "weight": 1
 },
 "a6ec5bbbcf0046a62b5a438225bb7a95185e6656db30d7d1926ef0668f5fa904": {
@@ -218059,11 +220362,6 @@
 "unauthenticated"
 ],
 "last_seen": "2026-12-20",
-"published": "2026-12-18T09:06:31Z",
-"reasons": [
-"unauthenticated",
-"matches SonicWall (Tier 1)"
-],
 "route": "digest",
 "score": 6,
 "source": "SecurityWeek",
@@ -218071,8 +220369,6 @@
 "sources": [
 "SecurityWeek"
 ],
-"title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-"url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
 "vendor_matches": [
 {
 "points": 3,
@@ -218648,6 +220944,27 @@
 ],
 "weight": 3
 },
+"a8e4d5f5adfdff271b7224fd12ab883a8eda600d501fe1def5dca57f1e4ae846": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "a8e4d5f5adfdff271b7224fd12ab883a8eda600d501fe1def5dca57f1e4ae846",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:49:22Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "‘We often work through a lot of trauma’: Homelessness rises in Britain",
+"url": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain?traffic_source=rss",
+"weight": 1
+},
 "a8e55d0a5e8e69efa913aea9fcb4a98fa03668bd136092db62cdf63dc29bd5db": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -219183,10 +221500,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "aa85687b95a9a915febbc5fc7a769501d600f385becde7c0fccba25f5a9557e6",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T12:30:46Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -219194,8 +221507,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-"url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
 "weight": 1
 },
 "aa89ee595ffc3b6e35a2d4f27563e96e70883fac6089f00bb6da9d5ca25bd8e1": {
@@ -219641,10 +221952,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "abcfa99ea74eb923363b58b2dab20f835a85f8bc3ea307982f3a0a29e18d7436",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T05:40:48Z",
-"reasons": [
-"source weight +3"
-],
 "route": "digest",
 "score": 3,
 "source": "Hacker News",
@@ -219655,8 +221962,6 @@
 "tags": [
 "hn"
 ],
-"title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-"url": "https://github.com/jonathanmuller/NoModem",
 "weight": 3
 },
 "abd0ec4d47bd39176586870fc77bb53252605a699b075f323079e1888cb27c5e": {
@@ -219995,6 +222300,27 @@
 ],
 "weight": 1
 },
+"ac8a1929d9d676a6862b037cbd09aa871c54e0fd1479cf52b2d8e9f34e1de755": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "ac8a1929d9d676a6862b037cbd09aa871c54e0fd1479cf52b2d8e9f34e1de755",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T14:01:14Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Football match in Benin halted after swarm of bees invades pitch",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+"weight": 1
+},
 "ac93b996b91026747a8c9a84872c1e9431f9f087a2a5b55047b392d985b90bcd": {
 "category": "security",
 "coverage_count": 1,
@@ -220149,6 +222475,22 @@
 "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
 "weight": 1
 },
+"acf0960c664625263c7f092c08ab856e983ea735066bf3b779c46c588761fd9b": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "acf0960c664625263c7f092c08ab856e983ea735066bf3b779c46c588761fd9b",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T07:27:23Z",
+"route": "drop",
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+"url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+},
 "acf9a55169ea0137947c0dc56b715ffc983a9d948fc763221783dd22dcb929cf": {
 "category": "world",
 "coverage_count": 1,
@@ -220291,10 +222633,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "ad4d25eb7ff34103cb307b12cfa872d0c6070b92820c60a70f5c3895794399f0",
 "last_seen": "2026-12-19",
-"published": "2026-12-18T11:57:00Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -220302,8 +222640,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-"url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
 "weight": 1
 },
 "ad594f5f42f81e7d87e69f11d22d60f9c9baaf11bd61debec96c4b078d11a682": {
@@ -220522,6 +222858,27 @@
 "BleepingComputer"
 ]
 },
+"ae11ef0f11e21730aefb262968ff4d2a6e1abcd4a1dd713ae58f5ac08c9df002": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "ae11ef0f11e21730aefb262968ff4d2a6e1abcd4a1dd713ae58f5ac08c9df002",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T10:51:04Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+"url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+"weight": 1
+},
 "ae26973322d152063597e834fdeb0497e76af73e232feb8eaf2614f31061ead6": {
 "category": "world",
 "coverage_count": 1,
@@ -220681,6 +223038,30 @@
 "sources": [
 "The Record"
 ]
+},
+"aeba2d7f1d81283dc9a78104e8071dd12cc799baebeddbc5269559bc6a45bc1b": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "aeba2d7f1d81283dc9a78104e8071dd12cc799baebeddbc5269559bc6a45bc1b",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T09:47:28Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Working on Servo and improving the web platform for everyone",
+"url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+"weight": 3
 },
 "aec35303f83791cc1fd86d75018663bc1b92a30ea9bc70da71bbc8128a646bbe": {
 "category": "world",
@@ -220843,6 +223224,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"af51e9a5c042439b8b9c0a59aeafb10da2845868a6e3339851ed579150ac9920": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "af51e9a5c042439b8b9c0a59aeafb10da2845868a6e3339851ed579150ac9920",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T14:34:22Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+"url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
 "weight": 1
 },
 "af57c7cfd7295c37cdb8f338858f824cff96e71c095580612564549050a28421": {
@@ -221675,10 +224077,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "b1f82ded9e3b5160d341ea78b7c7a18707d723c6a99b05c762da12d9877b7ed0",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T09:16:32Z",
-"reasons": [
-"matches SonicWall (Tier 1)"
-],
 "route": "digest",
 "score": 3,
 "source": "BleepingComputer",
@@ -221686,8 +224084,6 @@
 "sources": [
 "BleepingComputer"
 ],
-"title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-"url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
 "vendor_matches": [
 {
 "points": 3,
@@ -222384,10 +224780,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "b3d237a70dded8b747eb0436202b0513356448b5c59ddc3369868652c4737438",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T07:48:21Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -222395,8 +224787,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-"url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
 "weight": 1
 },
 "b3d9f7f25df9451148c65404b98e9a00d6d33d3505f4d253408514dcec0f2323": {
@@ -222928,6 +225318,27 @@
 ],
 "weight": 1
 },
+"b5adda2f874df376712b0b1f715d0f5f640a3e41268a6fb5232587542e4628b4": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "b5adda2f874df376712b0b1f715d0f5f640a3e41268a6fb5232587542e4628b4",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T10:31:08Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"title": "Fire-Gutted Musanze Market to Be Demolished",
+"url": "https://allafrica.com/stories/202612210386.html",
+"weight": 1
+},
 "b5ba1c179115e7344bca849ce82cfb4481a4a8a13c1c391a18c1d2ec66fa0a1e": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -223074,10 +225485,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "b61d1aa654842b8c68fc55865a5685eb020f4c76812f7b6d459d275c45ec14a1",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T10:12:44Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "allAfrica Rwanda",
@@ -223085,8 +225492,6 @@
 "sources": [
 "allAfrica Rwanda"
 ],
-"title": "The Machine Is Only the Beginning",
-"url": "https://allafrica.com/stories/202612180224.html",
 "weight": 1
 },
 "b61de050ee877c400c070592bd54336c9f9f293e47b224b5102dbbb703887816": {
@@ -223665,10 +226070,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "b822ca2e48e4b319a1ad9e5f1550c94993ad995658879a7f5a16357835b423a2",
 "last_seen": "2026-12-19",
-"published": "2026-12-18T12:44:35Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -223676,8 +226077,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "German states back commission to assess possible AfD ban",
-"url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
 "weight": 1
 },
 "b83d4b4f1a676ba7af9d93935c3fb18de5827069ac7bd2306ebf8e76fd591575": {
@@ -224260,10 +226659,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "b95932d3d6410298e97ba1afa5523507848af05884662d140b87c4df1a04b39f",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T10:34:43Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -224271,8 +226666,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Ukraine strikes key bridge that connects Russia with Crimea",
-"url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
 "weight": 1
 },
 "b96372bddd7560f4c19d0b3acbd7bbbf1650bb1a01b24b65b7665f4fc1d56f8d": {
@@ -224519,6 +226912,43 @@
 ],
 "weight": 1
 },
+"ba368bbeaef8efb22f640ade461620974467a286ceaed3f32052f9e89c3b1205": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "ba368bbeaef8efb22f640ade461620974467a286ceaed3f32052f9e89c3b1205",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:17:50Z",
+"route": "drop",
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+"url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/"
+},
+"ba47fca651e901a4633b761d280ad2015c4f4f7638b5d2f41af08080abd002f9": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "ba47fca651e901a4633b761d280ad2015c4f4f7638b5d2f41af08080abd002f9",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T12:47:35Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+"url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o",
+"weight": 1
+},
 "ba4860d84dc827912b8b33732a9fb5ea64b0f68e8ba438063852d1424d2bba71": {
 "category": "world",
 "coverage_count": 1,
@@ -224574,6 +227004,32 @@
 "sources": [
 "The Verge"
 ]
+},
+"ba9964fb2e8e3146e573fe69d984b0f7c94543a571f37df9ed1ee56dcc4bf6ec": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "ba9964fb2e8e3146e573fe69d984b0f7c94543a571f37df9ed1ee56dcc4bf6ec",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T10:34:08Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"title": "From Lake Kivu to Prosperity - Why Rwanda's Next Growth Chapter Will Be Written in Kilowatt-Hours",
+"topic_hits": [
+"Rwanda",
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612210388.html",
+"weight": 1
 },
 "baab91016e58ed729924639f314f230c38a6c5a964c88fe4d2f8d071171b2d85": {
 "category": "world",
@@ -225504,11 +227960,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "bd8dbc35a43d38898aa5cb88747c6272b3fcc869904a2a29db45bd917829e80b",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T10:11:29Z",
-"reasons": [
-"topic: Rwanda",
-"source weight +1"
-],
 "route": "digest",
 "score": 3,
 "source": "allAfrica Rwanda",
@@ -225516,11 +227967,9 @@
 "sources": [
 "allAfrica Rwanda"
 ],
-"title": "How Govt Plans to Turn Health Research Into Better Patient Care",
 "topic_hits": [
 "Rwanda"
 ],
-"url": "https://allafrica.com/stories/202612180220.html",
 "weight": 1
 },
 "bd961ebd1322c221a14dc27ef78099564fb07452deec70364c65e50ad48bb396": {
@@ -225748,6 +228197,31 @@
 "vendor": "Microsoft"
 }
 ]
+},
+"be557517c60ef236ef08540f4c24983eac0039ff881410e8c9568642946248fc": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "be557517c60ef236ef08540f4c24983eac0039ff881410e8c9568642946248fc",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T10:30:46Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"title": "A Look At Rwanda's Higher Education Reforms in 2026",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612210385.html",
+"weight": 1
 },
 "be5673d45ec15ecf34ac3a325774e5ae9a02955e7950ab9710b8a6394226bc1c": {
 "category": "world",
@@ -226050,6 +228524,29 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"bf1eb1f9ac9933f7726e5b9f942fc61d278cc80086fadc14a6441f862d926eec": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "bf1eb1f9ac9933f7726e5b9f942fc61d278cc80086fadc14a6441f862d926eec",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:01:11Z",
+"reasons": [
+"topic: infostealer"
+],
+"route": "drop",
+"score": 2,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+"topic_hits": [
+"infostealer"
+],
+"url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
 },
 "bf3a226bec17e2a0ed505b82de4bde69969b15d2d772fbd2540ac56f281b39fa": {
 "category": "world",
@@ -226499,6 +228996,22 @@
 "The Hacker News"
 ]
 },
+"c0b66ffc3e2830f7146a8d6f65afc161d665dfdc77a75c144e0af6b41ced5605": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "c0b66ffc3e2830f7146a8d6f65afc161d665dfdc77a75c144e0af6b41ced5605",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:05:15Z",
+"route": "drop",
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+"url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks"
+},
 "c0e1d4b8063bb8d407ca33ad37b64cc40ddb0b90300a8d84967a77203d323163": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -226714,6 +229227,22 @@
 ],
 "weight": 1
 },
+"c1657d3d460ee22a92bf1c7132de5b046211c262d02520020f410ec740e0f5e9": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "c1657d3d460ee22a92bf1c7132de5b046211c262d02520020f410ec740e0f5e9",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T12:00:51Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "“The answer is no”: What comes next after Americans voted against data centers?",
+"url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
+},
 "c176063f95d853216d2c6aee479cbb4cbe08178e15c7764cf99dd7e58cb0f172": {
 "category": "tech",
 "coverage_count": 1,
@@ -226922,10 +229451,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "c241fb686d7ee0081414c516aa0b9bd7335d0cdd76f12ba5e214cbf9a501c243",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T11:14:11Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -226933,8 +229458,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "1-month-old baby dies from extreme cold in Gaza",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
 "weight": 1
 },
 "c25602cd5a42039bd2090c37694c2743eb67d585fa9310be838be69293106309": {
@@ -227489,6 +230012,32 @@
 }
 ]
 },
+"c433b095a3b5d3b0935bb44df69be9e278eb51bb19639218f28d749b0d99f0cd": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "c433b095a3b5d3b0935bb44df69be9e278eb51bb19639218f28d749b0d99f0cd",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:17:09Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"title": "Dillard Scoops Wbla MVP Award As Reg Duo Makes All-Star Team",
+"topic_hits": [
+"Rwanda",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612210463.html",
+"weight": 1
+},
 "c43ed0e17f87bde64b3b326e3f13fe0c307812d0cb0e37af3beb9d0acb7f02e7": {
 "category": "world",
 "coverage_count": 1,
@@ -227620,6 +230169,22 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"c49f702cfb84e550e45449e6de04ac8516582ed0b34a02462a7aada936485960": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "c49f702cfb84e550e45449e6de04ac8516582ed0b34a02462a7aada936485960",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T14:00:00Z",
+"route": "drop",
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "Instinct is the first AI agent given access to Amazon listings",
+"url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
 },
 "c4a023e20eedc0e98a09d85b8c4b29681b40a37a3dd7bc14c252601ee830dedf": {
 "category": "tech",
@@ -228023,6 +230588,27 @@
 }
 ]
 },
+"c5a6d4a6be6b4b68fb8276001ad24ce50ed3b4929d7e5a52d345d986802b94f1": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "c5a6d4a6be6b4b68fb8276001ad24ce50ed3b4929d7e5a52d345d986802b94f1",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T16:47:35Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Greenland's PM says plan made in case he was seized by US",
+"url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o",
+"weight": 1
+},
 "c5a8a32cb9c6b785bac1985dbc68b987d0668d45df8b289918e29ac5f92831dd": {
 "category": "world",
 "coverage_count": 1,
@@ -228258,6 +230844,22 @@
 "BBC World"
 ],
 "weight": 1
+},
+"c6d51cf1256b5d2228208ce6b48f78fbd6bedb3667a7bf9d74c9c37b0da65ed4": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "c6d51cf1256b5d2228208ce6b48f78fbd6bedb3667a7bf9d74c9c37b0da65ed4",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:19:10Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+"url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/"
 },
 "c6e7b60ccbc360a98f6ea60e31f6c1f340b0356417f43b5bd14db6dac28f7295": {
 "category": "security",
@@ -229690,6 +232292,29 @@
 ],
 "weight": 1
 },
+"cbfb4e383134499b87de41032bc5b1216dff3a233d9377f683fd4d60af43f0f4": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "cbfb4e383134499b87de41032bc5b1216dff3a233d9377f683fd4d60af43f0f4",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:38:02Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"title": "European railway operator Eurostar discloses data breach",
+"url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+},
 "cbfffa777f320b20c444e0e9608f6ff9ec439d4c2e0ab298c8c899f7418fdc96": {
 "category": "world",
 "coverage_count": 1,
@@ -230552,6 +233177,34 @@
 "The Verge"
 ]
 },
+"cebf29d5907c1d42479f90849eafcab5651844d67f4cf1f067c9c224a55118d0": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "cebf29d5907c1d42479f90849eafcab5651844d67f4cf1f067c9c224a55118d0",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T16:59:49Z",
+"reasons": [
+"matches Microsoft (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+"url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
 "cec8825d100dbac37ea4f43edb782fa779b45d296510af39de77f1de751134b4": {
 "category": "tech",
 "coverage_count": 1,
@@ -231158,6 +233811,34 @@
 ],
 "weight": 1
 },
+"d025b46091f701b69759ce4bbc405267d7b4c50dd2478e9ba31b509f884b3e41": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "d025b46091f701b69759ce4bbc405267d7b4c50dd2478e9ba31b509f884b3e41",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:42:24Z",
+"reasons": [
+"matches Apple (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "The AirPods Max 2 are still down to their lowest price",
+"url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apple",
+"tier": 2,
+"vendor": "Apple"
+}
+]
+},
 "d02a852dd4614a0657e076ca9013b4df71dd39a9d291a0792b0a20d11c34fa2a": {
 "category": "security",
 "coverage_count": 1,
@@ -231401,6 +234082,27 @@
 ],
 "weight": 1
 },
+"d0b8c04d11a6f219822f03d35f6e36ff948fd0bb386494747a05d2e7cd9db560": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "d0b8c04d11a6f219822f03d35f6e36ff948fd0bb386494747a05d2e7cd9db560",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:16:18Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"title": "Nyungwe Eyes Financial Independence As Tourism Revenue Surges",
+"url": "https://allafrica.com/stories/202612210461.html",
+"weight": 1
+},
 "d0c96cd1a5f2b3d60a0925bc6dad067417c0cff7de5a5bff98c749440d7c7fb4": {
 "category": "tech",
 "coverage_count": 1,
@@ -231475,10 +234177,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "d0e9b87f9c71014183da9f17d73a07bf5f7efc8c6d2996cd7fbf611593b6e178",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T10:11:53Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "allAfrica Rwanda",
@@ -231486,8 +234184,6 @@
 "sources": [
 "allAfrica Rwanda"
 ],
-"title": "Protecting Children Is a Duty Shared By Community",
-"url": "https://allafrica.com/stories/202612180221.html",
 "weight": 1
 },
 "d12abe1c394befdab36f138a752d84ba4f1cfdb45df118d4796e33cea78a5d3e": {
@@ -231595,6 +234291,30 @@
 ],
 "weight": 1
 },
+"d1633e80a2d4b151178373e02897a067cac1e762621b8fd887f330afab3a6f86": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "d1633e80a2d4b151178373e02897a067cac1e762621b8fd887f330afab3a6f86",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T09:32:34Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+"url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+"weight": 3
+},
 "d17697930b0d84b81e29214aa8799f8953710546f43cdb1057efe5d56e369ed6": {
 "category": "world",
 "coverage_count": 1,
@@ -231652,10 +234372,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "d1a17387d1fbd2f41ecbe69a0a28b5cb773eb8545507928e9cf8733deba75088",
 "last_seen": "2026-12-20",
-"published": "2026-12-17T22:41:04Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "BBC World",
@@ -231663,8 +234379,6 @@
 "sources": [
 "BBC World"
 ],
-"title": "Watch: Why is the US population growing at its lowest rate in history?",
-"url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po",
 "weight": 1
 },
 "d1a4ce60f6dc247669f1b5c45318cafe0e8992b77b7f7d99abc7ed4429afeb46": {
@@ -234213,15 +236927,12 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "d98a040877c99f1abcc04458262609636c38a7ac123a5f99c8b1c3afa2c793d6",
 "last_seen": "2026-12-21",
-"published": "2026-12-18T11:25:19Z",
 "route": "drop",
 "source": "The Hacker News",
 "source_type": "rss",
 "sources": [
 "The Hacker News"
-],
-"title": "How to Prove Your AI Guardrails Stop Real Attacks",
-"url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+]
 },
 "d9addedfddcf6e7df7f026154e52ba2b41e93d69075945478c45af1a51dbda86": {
 "category": "world",
@@ -235495,6 +238206,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"dde7d23a33f6120a181806c955e0356790b25c7d10028108835c001ffd80d5a6": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "dde7d23a33f6120a181806c955e0356790b25c7d10028108835c001ffd80d5a6",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T16:01:21Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "At least three killed after Israel shells UNRWA building in Gaza",
+"url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
 "weight": 1
 },
 "ddecdbe9ab419efeb8359fa27621ea86fb8e660bf9e3eb8565383a7300211ee6": {
@@ -236871,10 +239603,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "e2577266227b2ed74a70209e4a2616967d17ff238236746f8a5fd8adb14150b5",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T12:06:21Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -236882,8 +239610,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
-"url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
 "weight": 1
 },
 "e25e28d350276c6d57b0f0e866e6c6a3ad10147011392f41e3747094b47a9c5d": {
@@ -237258,6 +239984,34 @@
 ],
 "weight": 1
 },
+"e37b40b85521b9fab67cc3242b131e979a2225d9b00f03975ca3886d45e5c0f7": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "e37b40b85521b9fab67cc3242b131e979a2225d9b00f03975ca3886d45e5c0f7",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:53:59Z",
+"reasons": [
+"matches Microsoft (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"title": "We’re getting a Halo movie and Warcraft TV series",
+"url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
 "e3942af33ab794546dab57865b1ffdfb0c2fdafcfd3bc12ba453edb3ab63bfab": {
 "category": "tech",
 "coverage_count": 1,
@@ -237283,6 +240037,29 @@
 "sources": [
 "The Record"
 ]
+},
+"e3cb4a04cc784191ab0647c1a2f2b82c6da96b5030214934b2a006cda65d69dc": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "e3cb4a04cc784191ab0647c1a2f2b82c6da96b5030214934b2a006cda65d69dc",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T13:45:35Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+"url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
 },
 "e3cc3edd4e3084de9c11b1d2bff39c4b19c1f543a1fcd6d033b5b03c6085ee61": {
 "category": "tech",
@@ -237475,6 +240252,22 @@
 ],
 "weight": 1
 },
+"e4297e493fd7201ba3a93c0d74cc86c8f130b38d68baaefd3aebbd55cdcd7abf": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "e4297e493fd7201ba3a93c0d74cc86c8f130b38d68baaefd3aebbd55cdcd7abf",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T16:00:33Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+"url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/"
+},
 "e43261213fee2a68fc45d5157e1f1641d2f7cb07925f66890437170836433aa4": {
 "category": "tech",
 "coverage_count": 1,
@@ -237509,6 +240302,22 @@
 "sources": [
 "Ars Technica"
 ]
+},
+"e44180951337d0153b1fe1e4cefc266198315a2b7fb2bdda2bfdddf0971e7f56": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "e44180951337d0153b1fe1e4cefc266198315a2b7fb2bdda2bfdddf0971e7f56",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T16:54:31Z",
+"route": "drop",
+"source": "Ars Technica",
+"source_type": "rss",
+"sources": [
+"Ars Technica"
+],
+"title": "We may have spotted a cluster of the Universe's first stars",
+"url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/"
 },
 "e463eff210e446df8f20e2e55c9bb99ac0dc51a7acdd19287ffe933fcb9c0f06": {
 "category": "world",
@@ -237853,6 +240662,57 @@
 "hn"
 ],
 "weight": 3
+},
+"e5359e175b4b382e51cbf39b3df476abe4b63e84debf1753b09eb5bd55702992": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "e5359e175b4b382e51cbf39b3df476abe4b63e84debf1753b09eb5bd55702992",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T13:10:55Z",
+"reasons": [
+"matches Apache (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+"url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+"e543f1365c87e6e61aa3a1e016af20775c14cad3face0e5bd3303c686530c75b": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "e543f1365c87e6e61aa3a1e016af20775c14cad3face0e5bd3303c686530c75b",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T15:26:55Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"title": "Coinbase data breach exposes customer KYC verification information",
+"url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
 },
 "e546599ca6b24b8cca0839665c7ff602e2825f9dde977c204425dfa62cd06b14": {
 "category": "security",
@@ -238332,6 +241192,27 @@
 ],
 "weight": 1
 },
+"e71f9aa926cb5d37310739b28043bc5ec57bc3467b5b100b3ab12bdebe892097": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "e71f9aa926cb5d37310739b28043bc5ec57bc3467b5b100b3ab12bdebe892097",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T13:24:24Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+"url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
+"weight": 1
+},
 "e72c0828107c639f8a2ec6b6258c6c1ed831f6a91ed33da3bbaa778045b63c2e": {
 "category": "world",
 "coverage_count": 1,
@@ -238384,10 +241265,6 @@
 "data breach"
 ],
 "last_seen": "2026-12-21",
-"published": "2026-12-18T08:13:51Z",
-"reasons": [
-"data breach"
-],
 "route": "digest",
 "score": 3,
 "source": "BleepingComputer",
@@ -238395,9 +241272,7 @@
 "sources": [
 "BleepingComputer",
 "SecurityWeek"
-],
-"title": "1Password links November security breach to fake job interview",
-"url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+]
 },
 "e76868492f9ce1eff3a784d5684266efee71a88a115ff0b8df26ad0cb464ca57": {
 "category": "world",
@@ -238426,6 +241301,27 @@
 "sources": [
 "The Verge"
 ]
+},
+"e76e1835f2dbfa922401aa3b5ddfbd7753c4b30250821297504a30e74093a89b": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "e76e1835f2dbfa922401aa3b5ddfbd7753c4b30250821297504a30e74093a89b",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T05:29:11Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+"url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o",
+"weight": 1
 },
 "e773c80d4144f5b77d3ecc6715990650f43b38a239b09dc8e1d686c20fcf82ff": {
 "category": "tech",
@@ -238851,15 +241747,12 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "e90a7d6e17a006bd1c9a2e351d5c4fe5e981214ec994e08806e33a1065588077",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T11:55:56Z",
 "route": "drop",
 "source": "The Verge",
 "source_type": "rss",
 "sources": [
 "The Verge"
-],
-"title": "TP-Link changed its name to Arqorem in the US",
-"url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban"
+]
 },
 "e9175621eb72df3fb04cf5d6abf5f536fc35823d3cd2cdf2137361354664ee05": {
 "alerted": true,
@@ -241226,6 +244119,22 @@
 "BleepingComputer"
 ]
 },
+"efcaf038976cd676fea6964af0927fd4774997390939a50008daad4764ef52ab": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "efcaf038976cd676fea6964af0927fd4774997390939a50008daad4764ef52ab",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:30:35Z",
+"route": "drop",
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+"url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix"
+},
 "efeb40d8cf4bcec6bbd87eb7d533b9518b62d0b595370b7fdaf258553989a958": {
 "category": "security",
 "coverage_count": 1,
@@ -241650,10 +244559,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "f0e1f936c804321f891d1f2e8ad3f2a3614d84b3feffc0b0a2d04827b82e021a",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T13:45:57Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -241661,8 +244566,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
-"url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
 "weight": 1
 },
 "f0faba37c0d88737b780c00f19543998176971d6896fbac4aaaf9acb69a1b286": {
@@ -242147,15 +245050,12 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "f25f9ea64e3ef62bb319f5dc48f654aba885f9ce17f7eab451612b087246bf55",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T13:00:03Z",
 "route": "drop",
 "source": "The Verge",
 "source_type": "rss",
 "sources": [
 "The Verge"
-],
-"title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-"url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+]
 },
 "f2741610b05e854a3be7f077740a729737f0253265d5b45858c71201c69f35ac": {
 "category": "world",
@@ -243167,6 +246067,22 @@
 "Dark Reading"
 ]
 },
+"f4eb2edd7db7510f905d4ea3a077015dd877d42a227eba17a34854cc538a0008": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "f4eb2edd7db7510f905d4ea3a077015dd877d42a227eba17a34854cc538a0008",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T16:15:00Z",
+"route": "drop",
+"source": "The Record",
+"source_type": "rss",
+"sources": [
+"The Record"
+],
+"title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+"url": "https://therecord.media/quest-cyberattack-data-sec"
+},
 "f4f9b9e73c59bfb1871e9cadf6adf68e7b7e9482437f6da11946536da506fa73": {
 "category": "world",
 "coverage_count": 1,
@@ -243314,6 +246230,22 @@
 "Al Jazeera"
 ],
 "weight": 1
+},
+"f52c535cce93ed565a96b81470c6d7d26d70f1894b9c7c17f59997c92efd3099": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "f52c535cce93ed565a96b81470c6d7d26d70f1894b9c7c17f59997c92efd3099",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:30:00Z",
+"route": "drop",
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"title": "Your Post-Quantum Migration Needs Five Deadlines",
+"url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
 },
 "f546ce5679e21ea9eff440d1fae31c9f1cb8e56f3d575f0aeb9992d0f2ab6c7e": {
 "category": "world",
@@ -244919,6 +247851,27 @@
 ],
 "weight": 1
 },
+"fb121c949e3a6a8595ef21d8f7906dd2009f2968632c8e346a6d48f864802044": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "fb121c949e3a6a8595ef21d8f7906dd2009f2968632c8e346a6d48f864802044",
+"last_seen": "2026-12-21",
+"published": "2026-12-21T11:25:43Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+"url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
+"weight": 1
+},
 "fb283e7303748c85153a6447912c1c7e3dfad41bb95eb5a3a904cf58730a804c": {
 "category": "security",
 "coverage_count": 1,
@@ -245438,10 +248391,6 @@
 "first_seen": "2026-12-18T13:59:41Z",
 "id": "fcf2c004c87935217ce5b79e1272e2f59a266147f2451ae7d58be84477a6e075",
 "last_seen": "2026-12-18",
-"published": "2026-12-18T11:19:03Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -245449,8 +248398,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Photos: Qatar marks National Day with patriotic pride and public events",
-"url": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
 "weight": 1
 },
 "fd0cdcafedb6a42b63ddf8c719ecf4725eb5f82998625a6409b943c334d3cd8f": {
@@ -246028,6 +248975,29 @@
 "vendor": "Google"
 }
 ]
+},
+"ff2c8a21c2146d17ee9eb36b9612cb5429ff29c4d930cc9eb736e5afae39dc84": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-21T17:07:29Z",
+"id": "ff2c8a21c2146d17ee9eb36b9612cb5429ff29c4d930cc9eb736e5afae39dc84",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-21",
+"published": "2026-12-21T12:56:24Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"title": "Nestlé data breach exposed information of 1 million accounts",
+"url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
 },
 "ff37d22c5f23a5bb2ca069e1c73ade8d083f8696d9796cd9ff77e3befd0383c0": {
 "category": "world",
