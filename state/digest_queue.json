@@ -3206,5 +3206,643 @@
 "title": "North Korea adopts new measures to strengthen nuclear arsenal",
 "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155128"
+],
+"cvss": 8.5,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "CVE-2026-155128",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T11:18:37Z",
+"reasons": [
+"CVSS 8.5",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A flaw was found in OADP self-service. When non-admin backups are enabled, a namespace tenant can supply an AWS credential Secret containing a crafted credential_process. The controller copies that Secret into openshift-adp, and Velero loads it as AWS shared config, resulting in arbitrary command…",
+"title": "CVE-2026-155128: A flaw was found in OADP self-service",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155128",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-76570"
+],
+"cvss": 10.0,
+"epss": 0.0046,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "CVE-2026-76570",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 10.0",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "joomcode jc_tables. Joomla Extension - joomcode.com - Unauthenticated SQL injection in read and write queries in JCTables 1.21.1 - The front-end CRUD API controller performs no Joomla token validation and no authentication check on any task. Table names, column names, and values are taken directly…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-76570: joomcode jc_tables Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76570"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120710"
+],
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "CVE-2026-120710",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": ".",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-120710:",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120710"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "602b4bddfb53a75e874adb32cf35befaeb718767170aec34cc0883a9181de4de",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T11:11:31Z",
+"reasons": [
+"matches Ivanti (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+"title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+"url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Ivanti",
+"tier": 1,
+"vendor": "Ivanti"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "4d0be9e49ec941e60a82a1b815d8db62e17f29ec93a7571faf851380376b36e8",
+"keyword_hits": [
+"zero-day"
+],
+"last_seen": "2026-12-22",
+"published": "2026-12-22T10:05:05Z",
+"reasons": [
+"zero-day",
+"matches Apple iOS (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+"title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+"url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "iOS",
+"tier": 2,
+"vendor": "Apple"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "336947cae5654e3a5dc68cefe215bc414d49daa186aa9ba357431facabe77bd0",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T09:44:41Z",
+"reasons": [
+"matches Ivanti (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .",
+"title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+"url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Ivanti",
+"tier": 1,
+"vendor": "Ivanti"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "f8bebe33874a5e19b2828be9638127dcaab624d01cfdc8981262bb3e9e52d6c2",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T06:05:14Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+"url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "d9208e0ba1942c82552500a67d0051a1f7094fb980eb13b84ab9ab0d45c212ec",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T09:36:14Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+"url": "https://news.ycombinator.com/item?id=51004044",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "39b49e8812efccfde111391e6b3067b30dc650a8233a400f76a6f2957328c3eb",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T02:18:16Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+"url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "bdc2b4d74f111b529af37246e53c96981b3da27125a213cc207e816535975601",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T07:21:28Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Ask HN: Where did you move to from Claude Code",
+"url": "https://news.ycombinator.com/item?id=51002896",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "44c9ab9f76ef9c133922f3f34fafb5ee39fba46b4ea26e36c6915c314c0c97d6",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T02:10:43Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Kimi K3.2 Flash",
+"url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "03ac7f09d932065f58356fa8d50f7584670763dbd59d431cabb53b3da7b7b941",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T07:34:38Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "I'm canceling my Anthropic Max subscription",
+"url": "https://news.ycombinator.com/item?id=51002983",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "02eb1b6dde9a39cf74212b54905026a6351f3aa1b74bcd80d95ed417fa41a1f0",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:09:39Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+"url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "dfce65d019d09f4bf1322759cb3ee82e83379ef4bcabb2849c9f27fbf9030c17",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T02:25:42Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+"url": "https://news.ycombinator.com/item?id=51000903",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "f4f1ee544b08d0876b7284edce137bba3ee1b2c1f777204519b88259af96a8c6",
+"last_seen": "2026-12-22",
+"published": "2026-12-21T23:59:00Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+"url": "https://twitter.com/littmath/status/2135122318204526837",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "9ad4a2077ce2b3f33e58562b66dd6923f8060df7dbf353752ef180d80b7e4bb4",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T11:12:04Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwandan authorities received 175 more asylum seekers evacuated from Libya on Monday, December 21.",
+"title": "Rwanda Receives 175 Asylum Seekers Evacuated From Libya",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612220272.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "16b75540af5f68530bab06bf1546481f9ad01ed5c5cedf9c2bee530496585b43",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T10:21:43Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[Addis Standard] Addis Abeba -- Rwanda has received 175 asylum seekers evacuated from Libya, including 11 Ethiopians, as part of a multi-year humanitarian initiative providing temporary protection to migrants facing dangerous conditions in the North African country.",
+"title": "Rwanda Receives 11 Ethiopian Asylum Seekers Evacuated From Libya",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612220222.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "9c07810b2f2a5371557319c9e589f207ab821960e53a022dd18a39be86fd7b38",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T10:15:52Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] For women and young people in Nyakinama, Musanze District, Rwanda's cultural heritage is becoming a source of income, employment opportunities and economic empowerment.",
+"title": "How Cultural Tourism Is Transforming Livelihoods in Musanze",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612220209.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "348de74cb57aea9f4ff7883c678339579406dabe20665217a82359c6f4b6d4a1",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T05:03:54Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] For thousands of households in Kigali, accessing a reliable water supply remains a daily challenge, particularly in hilly neighbourhoods where residents can spend days without water. However, a new Japan-backed project is expected to ease the problem by helping the Water and Sanitation…",
+"title": "Japan-Backed Project Targets Reliable Water Supply for 124,000 Kigali Residents",
+"topic_hits": [
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612220046.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "26f72b8572fe12ba12d131a973468bbfb663c40c6bd03623965f87d452b5ac96",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T04:47:51Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Cases involving children in conflict with the law in Rwanda have declined by nearly 47 per cent since the 2022/2023 fiscal year, as the country seeks to strengthen child-friendly justice through diversion, rehabilitation and reintegration.",
+"title": "Cases Involving Minors Drop 47% As Govt Pushes Child-Friendly Justice",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612220018.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "95c0b812dcb8c2f63257a4008152676ab5e7fe8d59e0c40cc2dcd8d1b360cbf8",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T04:47:50Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Beyond the walls of a conventional gallery, a new creative hub in Kimihurura, near Kabindi junction, is creating room for artists to work, exchange ideas, showcase their creations and build lasting careers.",
+"title": "Kigali-Based Pamoja Art Reimagines How African Artists Create, Collaborate and Sell",
+"topic_hits": [
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612220017.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "14341e80d2573773b2d045ff893f02164475522a2959f915743a25c2844decfc",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T11:12:35Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] The 2026 FIBA Women's Basketball League Africa (WBLA) will be remembered for another dominant campaign by Egyptian giants Al Ahly, a historic podium finish for Rwanda Energy Group (REG) and impressive performances from some of the continent's finest basketball players.",
+"title": "10 Things to Remember About the 2026 Wbla",
+"topic_hits": [
+"Rwanda",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612220273.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "048b3173bb00de8d339a3d6bb9ba428452338f18af710e61e9ec391284dfad93",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T11:38:16Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda's electric vehicle market is expanding, and that is a positive development. The arrival of new, often brand-new vehicles, dominated by models from China, has widened consumer choice and marked a departure from a market long flooded by used cars imported from Europe.",
+"title": "Building Rwanda's After-Sales Ecosystem for Electric Vehicles",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612220284.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-22T11:48:55Z",
+"id": "c78ff4198bb01ba4d485092bdf4f052c4315b299c83f024cb2da59e067844894",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T10:17:16Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] As Rwandans prepare for Christmas and New Year celebrations, the Rwanda Investigation Bureau (RIB) has warned the public against social media scammers seeking to take advantage of increased shopping and spending during the festive season.",
+"title": "Beware of Social Media Scammers Targeting Festive Season Shoppers, Rib Warns",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612220212.html",
+"weight": 1
 }
 ]
