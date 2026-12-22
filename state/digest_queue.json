@@ -3069,5 +3069,142 @@
 "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The…",
 "title": "Coinbase customers’ identity verification data was exposed in a data breach",
 "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-157029"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-22T04:20:48Z",
+"id": "CVE-2026-157029",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T03:18:02Z",
+"reasons": [
+"CVSS 7.1",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Part-DB before 2.22.2 contains an incorrect authorization vulnerability in UserSettingsController that lets READ_ONLY API token holders access 2FA and user settings actions. Attackers with a victim's READ_ONLY token can read backup codes, disable Google Authenticator, and enroll their own TOTP…",
+"title": "CVE-2026-157029: Part-DB before 2.22.2 contains an incorrect authorization vulnerability in UserSettingsController that lets READ_ONLY API token holders…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157029",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-22T04:20:48Z",
+"id": "703bdfc0c58bf0f4f8bead6d1babf82e7fca670c0005215e8bc96066c7decf9f",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T02:28:11Z",
+"reasons": [
+"matches Ivanti (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429…",
+"title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+"url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Ivanti",
+"tier": 1,
+"vendor": "Ivanti"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T04:20:48Z",
+"id": "31fd001e1df015a1f225153bffeffba32a66a27fbc547098208a80db4b8aa422",
+"last_seen": "2026-12-22",
+"published": "2026-12-21T23:34:20Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "\"I can't give you that tokenizer\"",
+"url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T04:20:48Z",
+"id": "3c35a3968830a9a726bf939ea28c7e52cd8f591043bf9e279de1b26307ae8f6b",
+"last_seen": "2026-12-22",
+"published": "2026-12-21T19:52:37Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Upload your agent logs to accelerate open-source LLM research",
+"url": "https://commontraces.org/",
+"weight": 3
+},
+{
+"big_story_hits": [
+"nuclear"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-22T04:20:48Z",
+"id": "7ddd386256cc80a02c734e0eee705cc99d2f52dff88b635260539861b97004a2",
+"last_seen": "2026-12-22",
+"published": "2026-12-21T23:43:42Z",
+"reasons": [
+"big story: nuclear",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible.",
+"title": "North Korea adopts new measures to strengthen nuclear arsenal",
+"url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+"weight": 1
 }
 ]
