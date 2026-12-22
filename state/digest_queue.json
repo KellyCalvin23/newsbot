@@ -178,78 +178,6 @@
 "category": "vulnerabilities",
 "coverage_count": 1,
 "cve_ids": [
-"CVE-2026-125420"
-],
-"first_seen": "2026-12-22T18:19:51Z",
-"id": "CVE-2026-125420",
-"keyword_hits": [
-"unauthenticated"
-],
-"last_seen": "2026-12-22",
-"published": "2026-12-22T12:19:19Z",
-"reasons": [
-"unauthenticated",
-"matches Apache (Tier 2)"
-],
-"route": "digest",
-"score": 5,
-"source": "NVD",
-"source_type": "nvd",
-"sources": [
-"NVD"
-],
-"summary": "Out-of-bounds Read vulnerability in Apache NimBLE host advertising data parser. An advertising data field with zero length caused an integer underflow of the field value length. A nearby unauthenticated advertiser could make host advertising data consumers read up to 255 bytes beyond the received…",
-"title": "CVE-2026-125420: Out-of-bounds Read vulnerability in Apache NimBLE host advertising data parser. An advertising data field with zero length caused an…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125420",
-"vendor_matches": [
-{
-"points": 2,
-"term": "Apache",
-"tier": 2,
-"vendor": "Apache"
-}
-]
-},
-{
-"category": "vulnerabilities",
-"coverage_count": 1,
-"cve_ids": [
-"CVE-2026-125421"
-],
-"first_seen": "2026-12-22T18:19:51Z",
-"id": "CVE-2026-125421",
-"keyword_hits": [
-"unauthenticated"
-],
-"last_seen": "2026-12-22",
-"published": "2026-12-22T12:19:19Z",
-"reasons": [
-"unauthenticated",
-"matches Apache (Tier 2)"
-],
-"route": "digest",
-"score": 5,
-"source": "NVD",
-"source_type": "nvd",
-"sources": [
-"NVD"
-],
-"summary": "Missing Release of Memory after Effective Lifetime vulnerability in Apache NimBLE host ATT server. The host leaked a buffer for every malformed ATT Multiple Handle Value Notification. A connected, unauthenticated peer could exhaust the shared buffer pool, stopping communication on all connections…",
-"title": "CVE-2026-125421: Missing Release of Memory after Effective Lifetime vulnerability in Apache NimBLE host ATT server. The host leaked a buffer for every…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125421",
-"vendor_matches": [
-{
-"points": 2,
-"term": "Apache",
-"tier": 2,
-"vendor": "Apache"
-}
-]
-},
-{
-"category": "vulnerabilities",
-"coverage_count": 1,
-"cve_ids": [
 "CVE-2026-121605"
 ],
 "cvss": 0.5,
@@ -1430,5 +1358,829 @@
 ],
 "url": "https://allafrica.com/stories/202612220443.html",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-107233"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-107233",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T12:19:18Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper Input Validation vulnerability in Apache Mynewt mcumgr device management subsystem. The CBOR attribute decoder (cborattr) used by mcumgr did not limit the nesting depth of skipped values, did not check that string arrays fit in the destination buffer, could leave decoded strings…",
+"title": "CVE-2026-107233: Improper Input Validation vulnerability in Apache Mynewt mcumgr device management subsystem. The CBOR attribute decoder (cborattr) used by…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107233",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-107234"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-107234",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T12:19:18Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper Input Validation vulnerability in Apache Mynewt OIC (CoAP) implementation. The CoAP option parser did not validate extended option lengths against the remaining message length, the CoAP engine kept a pointer to a freed transaction after sending a non-confirmable message, and the OIC…",
+"title": "CVE-2026-107234: Improper Input Validation vulnerability in Apache Mynewt OIC (CoAP) implementation. The CoAP option parser did not validate extended…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107234",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-107235"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-107235",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T12:19:18Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Stack-based Buffer Overflow vulnerability in Apache Mynewt configuration subsystem. The configuration name parser did not limit the number of name components written to a fixed size stack array and did not reject names without components. A specially crafted configuration name in a mcumgr…",
+"title": "CVE-2026-107235: Stack-based Buffer Overflow vulnerability in Apache Mynewt configuration subsystem. The configuration name parser did not limit the number…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107235",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-107749"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-107749",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T12:19:18Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Reachable Assertion vulnerability in Apache NimBLE controller when synchronizing to periodic advertising. The controller did not validate the channel map received in SyncInfo, either in an extended advertising PDU or in a Periodic Advertising Sync Transfer from a connected device, and stored the…",
+"title": "CVE-2026-107749: Reachable Assertion vulnerability in Apache NimBLE controller when synchronizing to periodic advertising. The controller did not validate…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107749",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-107760"
+],
+"cvss": 9.1,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-107760",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T12:19:18Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Out-of-bounds Read vulnerability in Apache NimBLE controller when processing received extended advertising PDUs. The controller did not check that the extended header length of a received extended advertising PDU covers all header fields indicated as present. A specially crafted PDU sent by a…",
+"title": "CVE-2026-107760: Out-of-bounds Read vulnerability in Apache NimBLE controller when processing received extended advertising PDUs. The controller did not…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107760",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-125413"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-125413",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T12:19:19Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Out-of-bounds Read vulnerability in Apache Mynewt lwIP socket adaptation layer (lwip_mn). The TCP and UDP receive handlers copied chained packet buffers using the length of the first buffer for every element of the chain, reading beyond shorter buffers and exposing heap memory in data delivered to…",
+"title": "CVE-2026-125413: Out-of-bounds Read vulnerability in Apache Mynewt lwIP socket adaptation layer (lwip_mn). The TCP and UDP receive handlers copied chained…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125413",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-125416"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-125416",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T12:19:19Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper Input Validation vulnerability in Apache NimBLE host L2CAP credit based channels. The host did not validate channel identifiers received in an L2CAP Credit Based Reconfigure Request, did not check the channel when handling a Reconfigure Response, did not enforce credits on credit based…",
+"title": "CVE-2026-125416: Improper Input Validation vulnerability in Apache NimBLE host L2CAP credit based channels. The host did not validate channel identifiers…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125416",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-125417"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-125417",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T12:19:19Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper Authentication vulnerability in Apache NimBLE host security manager. When initiating LE legacy pairing with passkey or OOB authentication, the host accepted a pairing confirm value from the peer before sending its own. During key distribution the host also accepted keys that were not…",
+"title": "CVE-2026-125417: Improper Authentication vulnerability in Apache NimBLE host security manager. When initiating LE legacy pairing with passkey or OOB…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125417",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-125422"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-125422",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T12:19:19Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Use After Free vulnerability in Apache NimBLE host Enhanced ATT (EATT). The host freed the EATT bearer context while events referencing it were still queued, and when selecting an EATT bearer for sending ATT PDUs it did not check that the bearer was already connected, so a bearer whose L2CAP…",
+"title": "CVE-2026-125422: Use After Free vulnerability in Apache NimBLE host Enhanced ATT (EATT). The host freed the EATT bearer context while events referencing it…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125422",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-125425"
+],
+"cvss": 8.1,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-125425",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T12:19:19Z",
+"reasons": [
+"CVSS 8.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper Input Validation vulnerability in Apache NimBLE Bluetooth Mesh provisioning. The Total Length field of a received PB-ADV Transaction Start PDU was not validated against the receive buffer size, the received segment and the number of segments, a PB-ADV Transaction Continuation PDU with…",
+"title": "CVE-2026-125425: Improper Input Validation vulnerability in Apache NimBLE Bluetooth Mesh provisioning. The Total Length field of a received PB-ADV…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125425",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-125427"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-125427",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T12:19:20Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Stack-based Buffer Overflow vulnerability in Apache Mynewt JSON decoder (encoding/json). The decoder checked the length of decoded string values only for regular characters and not for escape sequences. A specially crafted JSON document containing a string with many escape sequences could write…",
+"title": "CVE-2026-125427: Stack-based Buffer Overflow vulnerability in Apache Mynewt JSON decoder (encoding/json). The decoder checked the length of decoded string…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125427",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-125428"
+],
+"cvss": 9.1,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-125428",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T12:19:20Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS). The broadcast sink used the number of subgroups received in the Broadcast Audio Source Endpoint (BASE) without checking it against the size of the subgroups array. BASS looked…",
+"title": "CVE-2026-125428: Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS). The broadcast…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125428",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-119015"
+],
+"cvss": 9.9,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-119015",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T19:18:07Z",
+"reasons": [
+"CVSS 9.9",
+"matches Adobe (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code…",
+"title": "CVE-2026-119015: Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119015",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Adobe",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-119016"
+],
+"cvss": 9.9,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-119016",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T19:18:08Z",
+"reasons": [
+"CVSS 9.9",
+"matches Adobe (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not…",
+"title": "CVE-2026-119016: Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119016",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Adobe",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-132867"
+],
+"cvss": 7.7,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-132867",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T19:18:18Z",
+"reasons": [
+"CVSS 7.7",
+"matches Adobe (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Adobe Experience Manager Forms is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could lead to arbitrary file system read. An attacker could exploit this vulnerability to access sensitive files and directories outside the intended…",
+"title": "CVE-2026-132867: Adobe Experience Manager Forms is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132867",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Adobe",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-71358"
+],
+"cvss": 8.6,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-71358",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T19:18:56Z",
+"reasons": [
+"CVSS 8.6",
+"matches Adobe (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Adobe Experience Manager Forms is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. Exploitation of this issue does not require user interaction. Scope is changed.",
+"title": "CVE-2026-71358: Adobe Experience Manager Forms is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71358",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Adobe",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-158279"
+],
+"cvss": 6.9,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-158279",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-22",
+"published": "2026-12-22T23:18:37Z",
+"reasons": [
+"unauthenticated",
+"matches Cloudflare (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Laravel Firewall before 2.3.1 and 3.0.0 before 3.0.1 contains an IP spoofing vulnerability in the ip() helper in src/Traits/Helper.php that trusts the CF-Connecting-IP header without verifying the request originated from Cloudflare. Unauthenticated attackers can send a forged CF-Connecting-IP…",
+"title": "CVE-2026-158279: Laravel Firewall before 2.3.1 and 3.0.0 before 3.0.1 contains an IP spoofing vulnerability in the ip() helper in src/Traits/Helper.php that…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158279",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Cloudflare",
+"tier": 3,
+"vendor": "Cloudflare"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-132736"
+],
+"cvss": 8.7,
+"epss": 0.00618,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-132736",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.7",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "mediawiki mediawiki. Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/Rest/Handler.php, includes/Rest/Handler/ParsoidHandler.php, includes/Rest/Module/Module.php…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-132736: mediawiki mediawiki Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132736"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-16655"
+],
+"cvss": 7.2,
+"epss": 0.00304,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-16655",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.2",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "wpmanageninja Fluent Forms. The Fluent Forms – Customizable Contact Forms, Survey, Quiz, & Conversational Form Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via Name Field Nested `password` Member in all versions up to, and including, 6.2.7 due to insufficient input…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-16655: fluentforms contact_form Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16655"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-19093"
+],
+"cvss": 6.8,
+"epss": 0.00316,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-19093",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Themeum Tutor LMS. The Tutor LMS WordPress plugin before 4.0.6 does not validate a stored file path before using it to stream media, allowing users with the instructor role to read arbitrary files on the server, including files outside the web root. The readable files include the WordPress…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-19093: Themeum tutor_lms Files or Directories Accessible to External Parties",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19093"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2024-13681"
+],
+"epss": 0.00637,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2024-13681",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "undsgn uncode. The Uncode theme for WordPress is vulnerable to arbitrary file read due to insufficient input validation in the 'uncode_admin_get_oembed' function in all versions up to, and including, 2.9.1.6. This makes it possible for unauthenticated attackers to read arbitrary files on the server.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2024-13681: undsgn uncode Improper Input Validation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-13681"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-128050"
+],
+"epss": 0.00858,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "CVE-2026-128050",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Nextgen Healthcare Mirth Connect. If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-128050: Use of Default Credentials",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128050"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "2f96c59bc00fdc853350755b29a2b8fd8f89a57095000d628c87c87ce288121a",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T17:31:20Z",
+"reasons": [
+"matches Microsoft (Tier 2)",
+"topic: phishing kit"
+],
+"route": "digest",
+"score": 4,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it…",
+"title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+"topic_hits": [
+"phishing kit"
+],
+"url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "9c4925fe1cd51a7840f48b5b69a24fa62f94a5af54bc589334d7ea4d3ae4b345",
+"keyword_hits": [
+"RCE",
+"remote code execution"
+],
+"last_seen": "2026-12-22",
+"published": "2026-12-22T19:22:06Z",
+"reasons": [
+"RCE",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+"title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+"url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T23:19:20Z",
+"id": "ec15f5ff02961cf73e1997fd70c83ad661df9939b204a273d190310b2433dfe5",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T19:46:26Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Starship Caught",
+"url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+"weight": 3
 }
 ]
