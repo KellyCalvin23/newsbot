@@ -1,1 +1,1434 @@
-[]
+[
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-111484"
+],
+"cvss": 7.5,
+"epss": 0.00191,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-111484",
+"last_seen": "2026-12-22",
+"published": "2026-12-20T20:20:32Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apple (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "When Apple SecTrust handles certificate chain verification during OCSP stapling, curl skips its internal check and defers staple evaluation entirely to SecTrust. A staple it cannot validate counts as 'no information' and the handshake succeeds. This makes curl wrongly accept a staple with a forged…",
+"title": "CVE-2026-111484: When Apple SecTrust handles certificate chain verification during OCSP stapling, curl skips its internal check and defers staple evaluation…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111484",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apple",
+"tier": 2,
+"vendor": "Apple"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-111878"
+],
+"cvss": 7.5,
+"epss": 0.00288,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-111878",
+"last_seen": "2026-12-22",
+"published": "2026-12-20T20:21:01Z",
+"reasons": [
+"CVSS 7.5",
+"matches Linux kernel OpenSSL (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A mistake in libcurl made it do a Use-After-Free in some circumstances with the libcurl multi interface when tearing down a connection that used an OpenSSL provider.",
+"title": "CVE-2026-111878: A mistake in libcurl made it do a Use-After-Free in some circumstances with the libcurl multi interface when tearing down a connection that…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111878",
+"vendor_matches": [
+{
+"points": 2,
+"term": "OpenSSL",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-111952"
+],
+"cvss": 7.5,
+"epss": 0.00192,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-111952",
+"last_seen": "2026-12-22",
+"published": "2026-12-20T20:21:08Z",
+"reasons": [
+"CVSS 7.5",
+"matches Linux kernel OpenSSL (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "When performing transfers using OpenSSL 3 providers, libcurl can cache a CA certificate store on the multi handle. Certificates loaded under a provider library context can remain in this shared store after the context is freed, leaving dangling references and causing a heap-use-after-free upon a…",
+"title": "CVE-2026-111952: When performing transfers using OpenSSL 3 providers, libcurl can cache a CA certificate store on the multi handle",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111952",
+"vendor_matches": [
+{
+"points": 2,
+"term": "OpenSSL",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-111953"
+],
+"cvss": 7.5,
+"epss": 0.00263,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-111953",
+"last_seen": "2026-12-22",
+"published": "2026-12-20T20:21:08Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apple (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "When curl is built with GnuTLS and Apple SecTrust, a flaw in the OCSP stapling logic makes curl accept some staples as fine when it should not.",
+"title": "CVE-2026-111953: When curl is built with GnuTLS and Apple SecTrust, a flaw in the OCSP stapling logic makes curl accept some staples as fine when it should…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111953",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apple",
+"tier": 2,
+"vendor": "Apple"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-124332"
+],
+"cvss": 7.5,
+"epss": 0.00352,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-124332",
+"last_seen": "2026-12-22",
+"published": "2026-12-20T20:38:31Z",
+"reasons": [
+"CVSS 7.5",
+"matches Microsoft Windows Server (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In old versions of Windows, libcurl with Schannel may ignore a user-specified TLS 1.3 minimum version requirement. In Windows 10 and earlier, and in Windows Server 2019 and earlier, when libcurl is built to use the native Windows TLS backend Schannel, and when `CURLOPT_SSLVERSION` or…",
+"title": "CVE-2026-124332: In old versions of Windows, libcurl with Schannel may ignore a user-specified TLS 1.3 minimum version requirement. In Windows 10 and…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124332",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows Server",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-125420"
+],
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-125420",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-22",
+"published": "2026-12-22T12:19:19Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Out-of-bounds Read vulnerability in Apache NimBLE host advertising data parser. An advertising data field with zero length caused an integer underflow of the field value length. A nearby unauthenticated advertiser could make host advertising data consumers read up to 255 bytes beyond the received…",
+"title": "CVE-2026-125420: Out-of-bounds Read vulnerability in Apache NimBLE host advertising data parser. An advertising data field with zero length caused an…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125420",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-125421"
+],
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-125421",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-22",
+"published": "2026-12-22T12:19:19Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing Release of Memory after Effective Lifetime vulnerability in Apache NimBLE host ATT server. The host leaked a buffer for every malformed ATT Multiple Handle Value Notification. A connected, unauthenticated peer could exhaust the shared buffer pool, stopping communication on all connections…",
+"title": "CVE-2026-125421: Missing Release of Memory after Effective Lifetime vulnerability in Apache NimBLE host ATT server. The host leaked a buffer for every…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125421",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-121605"
+],
+"cvss": 0.5,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-121605",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-22",
+"published": "2026-12-22T13:19:05Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an unauthenticated attacker to cause a denial of service for authenticated users via session login. Users are recommended to upgrade to version 3.5.4, which fixes this issue.",
+"title": "CVE-2026-121605: Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an unauthenticated attacker to cause a…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121605",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-147197"
+],
+"cvss": 2.7,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-147197",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-22",
+"published": "2026-12-22T13:19:10Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper authorization in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an unauthenticated attacker to cause SSRF via replication.Users are recommended to upgrade to version 3.5.4, which fixes this issue.",
+"title": "CVE-2026-147197: Improper authorization in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an unauthenticated attacker to cause SSRF…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147197",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-147205"
+],
+"cvss": 6.6,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-147205",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-22",
+"published": "2026-12-22T13:19:10Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper application of resource allocation limiting HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an unauthenticated attacker to cause a denial of service via gzip compression. Users are recommended to upgrade to version 3.5.4, which fixes this issue.",
+"title": "CVE-2026-147205: Improper application of resource allocation limiting HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147205",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-151212"
+],
+"cvss": 5.1,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-151212",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-22",
+"published": "2026-12-22T13:19:11Z",
+"reasons": [
+"unauthenticated",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Sylius Admin MCP Server Plugin is vulnerable to Stored Cross-Site Scripting in its administration panel. The plugin allows MCP clients to register themselves but the redirect URIs submitted at registration are stored without validation. An unauthenticated attacker can register a client with a…",
+"title": "CVE-2026-151212: Sylius Admin MCP Server Plugin is vulnerable to Stored Cross-Site Scripting in its administration panel",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151212",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146274"
+],
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-146274",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T14:19:33Z",
+"reasons": [
+"matches Linux kernel (Tier 2)",
+"topic: Kerberos"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: ksmbd: fix out-of-bounds read in expired-session LOCK check smb2_session_expired_cmd_allowed() runs from smb2_check_user_session() before ksmbd_smb2_check_message() has validated the request. For a LOCK on an expired Kerberos…",
+"title": "CVE-2026-146274: In the Linux kernel, the following vulnerability has been resolved: ksmbd: fix out-of-bounds read in expired-session LOCK…",
+"topic_hits": [
+"Kerberos"
+],
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146274",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-157527"
+],
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-157527",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-22",
+"published": "2026-12-22T14:20:55Z",
+"reasons": [
+"unauthenticated",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: amt: create relay tunnels only from authenticated Updates An AMT Request has an unauthenticated, spoofable source address. Allocating tunnel state from that path allowed spoofed Requests to consume tunnel slots or overwrite the…",
+"title": "CVE-2026-157527: In the Linux kernel, the following vulnerability has been resolved: amt: create relay tunnels only from authenticated Updates An AMT…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157527",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-102651"
+],
+"cvss": 8.2,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-102651",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T18:19:20Z",
+"reasons": [
+"CVSS 8.2",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "DelphiMVCFramework is an open-source framework for building RESTful services, JSON-RPC APIs, web applications and MCP servers with Delphi. In versions 3.5.0-silicon-rc4 and earlier, the JWT middleware uses a publicly known signing secret when an application enables it without providing its own…",
+"title": "CVE-2026-102651: DelphiMVCFramework is an open-source framework for building RESTful services, JSON-RPC APIs, web applications and MCP servers with Delphi",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102651",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-121278"
+],
+"cvss": 9.9,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-121278",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T18:19:26Z",
+"reasons": [
+"CVSS 9.9",
+"matches Adobe (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Adobe Experience Manager is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary…",
+"title": "CVE-2026-121278: Adobe Experience Manager is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121278",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Adobe",
+"tier": 2,
+"vendor": "Adobe"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-127107"
+],
+"cvss": 9.8,
+"epss": 0.00224,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-127107",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T18:19:26Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper isolation or compartmentalization, Improper neutralization of special elements used in an expression language statement ('expression language injection') vulnerability in Apache Syncope. An administrator with adequate entitlements can import arbitrary BPMN process definitions via the REST…",
+"title": "CVE-2026-127107: Improper isolation or compartmentalization, Improper neutralization of special elements used in an expression language statement…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127107",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-135104"
+],
+"cvss": 9.8,
+"epss": 0.00224,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-135104",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T18:19:29Z",
+"reasons": [
+"CVSS 9.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper neutralization of special elements used in a Cypher query vulnerability in Apache Syncope with Neo4j persistence. When a search value ends with a backslash, the character escapes the closing double quote in the generated Cypher query, resulting in an unterminated string literal. This…",
+"title": "CVE-2026-135104: Improper neutralization of special elements used in a Cypher query vulnerability in Apache Syncope with Neo4j persistence. When a search…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135104",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-135903"
+],
+"cvss": 8.8,
+"epss": 0.0018,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-135903",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T18:19:30Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper Privilege Management vulnerability in Apache Syncope. Self-update endpoint allows any authenticated user to move their identity to an arbitrary Realm without administrative approval. This issue affects Apache Syncope: from 4.0.7 through 4.0.9, from 4.1.2 through 4.1.4. Users are…",
+"title": "CVE-2026-135903: Improper Privilege Management vulnerability in Apache Syncope. Self-update endpoint allows any authenticated user to move their identity…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135903",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-136896"
+],
+"cvss": 8.8,
+"epss": 0.0023,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-136896",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T18:19:30Z",
+"reasons": [
+"CVSS 8.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper preservation of permissions vulnerability in Apache Syncope. The Apache Syncope JWT authentication system maintains inconsistent authorization states where role revocations do not propagate to existing tokens, allowing users to retain elevated privileges indefinitely through new login or…",
+"title": "CVE-2026-136896: Improper preservation of permissions vulnerability in Apache Syncope. The Apache Syncope JWT authentication system maintains…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136896",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-141352"
+],
+"cvss": 7.5,
+"epss": 0.00118,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-141352",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T18:19:34Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Use of hard-coded cryptographic key vulnerability in Apache Syncope. An administrator with adequate entitlements could retrieve propagation data containing encrypted passwords. Because the encryption used a publicly known, fixed key from one of third party dependencies, those passwords could be…",
+"title": "CVE-2026-141352: Use of hard-coded cryptographic key vulnerability in Apache Syncope. An administrator with adequate entitlements could retrieve…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141352",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-143863"
+],
+"cvss": 9.1,
+"epss": 0.0018,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-143863",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T18:19:35Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect Authorization vulnerability in Apache Syncope. It was found that, when updating a client application, Syncope did not verify that the item being changed already belonged to a realm the user was allowed to manage. A delegated administrator could therefore move such an item from a realm…",
+"title": "CVE-2026-143863: Incorrect Authorization vulnerability in Apache Syncope. It was found that, when updating a client application, Syncope did not verify…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143863",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-143950"
+],
+"cvss": 7.2,
+"epss": 0.0018,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-143950",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T18:19:35Z",
+"reasons": [
+"CVSS 7.2",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect Authorization vulnerability in Apache Syncope. A delegated administrator whose authority is limited to one realm could assign users to groups, or set managers, belonging to another realm. This could allow the administrator to gain or grant administrative control over users outside the…",
+"title": "CVE-2026-143950: Incorrect Authorization vulnerability in Apache Syncope. A delegated administrator whose authority is limited to one realm could assign…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143950",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152139"
+],
+"cvss": 9.1,
+"epss": 0.00205,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-152139",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T18:19:37Z",
+"reasons": [
+"CVSS 9.1",
+"matches Microsoft (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper verification of cryptographic signature vulnerability in Apache Syncope. Apache Syncope's MSEntraJWTSSOProvider resolves a JWT to the configured internal user even when the token's audience does not include the configured Microsoft Entra application ID or when its iat, nbf, or exp claims…",
+"title": "CVE-2026-152139: Improper verification of cryptographic signature vulnerability in Apache Syncope. Apache Syncope's MSEntraJWTSSOProvider resolves a JWT…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152139",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Microsoft",
+"tier": 2,
+"vendor": "Microsoft"
+},
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-152296"
+],
+"cvss": 7.2,
+"epss": 0.00284,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-152296",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T18:19:37Z",
+"reasons": [
+"CVSS 7.2",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect Authorization vulnerability in Apache Syncope. A delegated administrator with adequate entitlements for a given Realm could create, modify, read or delete a delegation involving a User outside that Realm. By delegating a higher-privileged user's authorities to an account under their…",
+"title": "CVE-2026-152296: Incorrect Authorization vulnerability in Apache Syncope. A delegated administrator with adequate entitlements for a given Realm could…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152296",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-154895"
+],
+"cvss": 9.1,
+"epss": 0.00301,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-154895",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T18:19:38Z",
+"reasons": [
+"CVSS 9.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Authorization bypass through User-Controlled key vulnerability in Apache Syncope. A delegated administrator with adequate entitlement for a realm can submit an External Resource update request that references a Connector belonging to another realm. The update request could reassign an…",
+"title": "CVE-2026-154895: Authorization bypass through User-Controlled key vulnerability in Apache Syncope. A delegated administrator with adequate entitlement…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154895",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-104769"
+],
+"cvss": 5.9,
+"epss": 0.00745,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-104769",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "asadkn Debloat – Remove Unused CSS, Optimize JS. The Debloat – Remove Unused CSS, Optimize JS plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 1.3.0 via the 's' parameter parameter. This makes it possible for authenticated attackers, with…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-104769: asadkn debloat Improper Limitation of a Pathname to a Restricted Directory",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104769"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-150102"
+],
+"cvss": 8.2,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-150102",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.2",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "yii2-grid yii2-grid. yii2-grid uses a weak algorithm with a default salt to generate the token hash. This allows an attacker who obtains token hash to decode the token value. Maintainers of this project were notified early about this vulnerability, but did not respond with the details of the…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-150102: yii2-grid yii2-grid Use of Weak Hash",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150102"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-62007"
+],
+"cvss": 7.1,
+"epss": 0.00184,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-62007",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Unlimited Elements Unlimited Elements For Elementor (Free Widgets, Addons, Templates). Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Unlimited Elements Unlimited Elements For Elementor (Free Widgets, Addons, Templates)…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-62007: unlimited-elements unlimited_elements_for_elementor Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62007"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2024-13691"
+],
+"cvss": 6.5,
+"epss": 0.00401,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2024-13691",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "undsgn uncode. The Uncode theme for WordPress is vulnerable to arbitrary file read due to insufficient input validation in the 'uncode_recordMedia' function in all versions up to, and including, 2.9.1.6. This makes it possible for authenticated attackers, with Subscriber-level access and above, to…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2024-13691: undsgn uncode Improper Input Validation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-13691"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-156898"
+],
+"cvss": 9.0,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-156898",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.0",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X2000, GL-MT2500, GL-MT2500A, GL-A1300, GL-X300B, GL-AR750, GL-AR300M, GL-AR300M16, GL-E750, GL-E750V2…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-156898: Improper Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156898"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-81291"
+],
+"epss": 0.00175,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-81291",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Uncode Uncode. Unauthenticated Cross Site Scripting (XSS) in Uncode <= 2.12.7 versions.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-81291: uncode uncode Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81291"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-144980"
+],
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-144980",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Six Apart Movable Type.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-144980: Movable Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-150101"
+],
+"cvss": 6.0,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-150101",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "yii2-grid yii2-grid. yii2-grid places value of the valid integrity token in logs and error messages. An attacker who obtains the application logs or can reach the export action and read the error message, can replay the token to pass the export integrity check without knowing the signing key…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-150101: yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150101"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-151466"
+],
+"cvss": 9.3,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-151466",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.3",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "yii2-grid yii2-grid. yii2-grid is vulnerable to an unrestricted file upload in its export download endpoint. The endpoint has no access control, and its only integrity check is an HMAC signature that can be easily obtained: key defaults to a hard-coded value in the library, the request itself…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-151466: yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151466"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-64189"
+],
+"epss": 0.00235,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2025-64189",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "8theme.com XStore Core. Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in 8theme.com XStore Core et-core-plugin allows Reflected XSS.This issue affects XStore Core: from n/a before 5.6.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-64189: 8theme XStore Core Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-64189"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-143945"
+],
+"epss": 0.17675,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "CVE-2026-143945",
+"last_seen": "2026-12-22",
+"published": "2026-12-17T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "nodejs node. A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-143945: nodejs node.js Use After Free",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143945"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "66d2c3b01794bbc9d85262883e15709238efe3d7ea8869372ace46ef60f88e5a",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-22",
+"published": "2026-12-22T12:26:58Z",
+"reasons": [
+"data breach",
+"matches Microsoft Entra ID (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
+"title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+"url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Entra ID",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "4243481d73cdcde2be4aac779c65ced51d97b4f8d27b59a9bd87cf6a6c0042e5",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T15:58:09Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Mistral Discovery: Frontier AI in the hands of scientists",
+"url": "https://mistral.ai/news/mistral-discovery/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "615a9169b532c3824b2bad2728e51588ff2b379dc7e909fc0a3bc38a67a1d49c",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T14:08:25Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Endometriosis: A cancer-like phenomenon",
+"url": "https://www.intechopen.com/chapters/1241764",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "dc6b9a1b8187e7d98a3d6473057fb6484be20ebe0e200ecb3e5b255ef7f86c61",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T13:38:26Z",
+"reasons": [
+"matches Apple (Tier 2)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Linux on Apple Silicon M1-M6",
+"url": "https://aurorasilicon.org/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apple",
+"tier": 2,
+"vendor": "Apple"
+}
+],
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "8aa4ed1a6bfea5a6ece09766d2429f0898004e39d84c70464d2ca113f1342b4c",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T11:36:06Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Bosch launches official heat pump APIs for local and remote access",
+"url": "https://developer.bosch-homecomfortgroup.com/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "17121e5ae7a18dda1d82da447b9012d839b76f88999284c013a47397ca101a6d",
+"last_seen": "2026-12-22",
+"published": "2026-12-21T08:55:01Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+"url": "https://sparcero.com/apis/eu-uk-exchanges/",
+"weight": 3
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "2bedae113de1f87d6791c8b2961af96d7310eda4faa3097e760ea77e601127ad",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T15:18:27Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+"title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+"url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-22T18:19:51Z",
+"id": "271923bd4ec39ec853dc578fa24d255fa744518410d36e494b01d9c71bca5940",
+"last_seen": "2026-12-22",
+"published": "2026-12-22T15:19:37Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] President Paul Kagame asked a question at the Gabiro RDF Combat Training Centre on December 3, 2026, that has stuck with me. Addressing newly elected local government leaders, he asked why people still run into such disappointing service in both public and private institutions, even…",
+"title": "Why Rwanda's Service Economy Depends On Demanding Citizens",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612220443.html",
+"weight": 1
+}
+]
