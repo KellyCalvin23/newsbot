@@ -1004,25 +1004,33 @@
 },
 {
 "category": "vulnerabilities",
-"coverage_count": 1,
+"coverage_count": 2,
 "cve_ids": [
 "CVE-2026-144980"
 ],
+"cvss": 8.7,
 "first_seen": "2026-12-22T18:19:51Z",
 "id": "CVE-2026-144980",
-"last_seen": "2026-12-22",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-23",
 "published": "2026-12-22T00:00:00Z",
 "reasons": [
-"new VulnCheck KEV"
+"new VulnCheck KEV",
+"CVSS 8.7",
+"unauthenticated",
+"capped: not on watchlist"
 ],
 "route": "digest",
-"score": 5,
+"score": 6,
 "source": "VulnCheck KEV",
 "source_type": "vulncheck_kev",
 "sources": [
+"NVD",
 "VulnCheck KEV"
 ],
-"summary": "Six Apart Movable Type.",
+"summary": "Six Apart Movable Type. Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
 "tags": [
 "vulncheck_kev"
 ],
@@ -2365,6 +2373,1834 @@
 "summary": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
 "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
 "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+"weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146249"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146249",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:30Z",
+"reasons": [
+"CVSS 7.8",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: drm/amdgpu: switch vm->tlb_seq to dma_fence_chain handling v4 The vm->tlb_seq handling for per VMID based TLB invalidation was always rather fragile and relied on grabbing the dma_fence spinlock to make sure that callbacks executed…",
+"title": "CVE-2026-146249: In the Linux kernel, the following vulnerability has been resolved: drm/amdgpu: switch vm->tlb_seq to dma_fence_chain handling v4 The…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146249",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146253"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146253",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:31Z",
+"reasons": [
+"CVSS 7.8",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: udp: only quit inuse scan early on identical SO_REUSEPORT sockets Commit df560056d960 (\"udp: inuse checks can quit early for reuseport\") optimized udp_lib_lport_inuse() and udp_lib_lport_inuse2() to return 0 immediately upon…",
+"title": "CVE-2026-146253: In the Linux kernel, the following vulnerability has been resolved: udp: only quit inuse scan early on identical SO_REUSEPORT…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146253",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146257"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146257",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:31Z",
+"reasons": [
+"CVSS 8.8",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: smb: smbdirect: don't let MR work requests miss the QP drain smbdirect_connection_register_mr_io() and smbdirect_connection_deregister_mr_io() check sc->status under mr->mutex and then post IB_WR_REG_MR or IB_WR_LOCAL_INV…",
+"title": "CVE-2026-146257: In the Linux kernel, the following vulnerability has been resolved: smb: smbdirect: don't let MR work requests miss the QP…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146257",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146264"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146264",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:32Z",
+"reasons": [
+"CVSS 8.8",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: smb: smbdirect: don't deregister an MR before its registration completed If the connection is no longer connected, smbdirect_connection_deregister_mr_io() disables the mr right away, which deregisters mr->mr and unmaps its pages…",
+"title": "CVE-2026-146264: In the Linux kernel, the following vulnerability has been resolved: smb: smbdirect: don't deregister an MR before its registration…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146264",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146267"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146267",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:32Z",
+"reasons": [
+"CVSS 8.8",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: smb: smbdirect: introduce smbdirect_connection_invalidate_rkey() and its logic We remember all smbdirect_mr_io structures with their base_tag in a per connection xarray to find them again. This keeps track of remote invalidations…",
+"title": "CVE-2026-146267: In the Linux kernel, the following vulnerability has been resolved: smb: smbdirect: introduce smbdirect_connection_invalidate_rkey() and…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146267",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146269"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146269",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:32Z",
+"reasons": [
+"CVSS 9.8",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: smb: client: don't use server->smbd_conn without a reference or lock smbd_get_parameters(), smbd_register_mr() and smbd_debug_proc_show() used server->smbd_conn without any locking, while cifs_abort_connection() can destroy it via…",
+"title": "CVE-2026-146269: In the Linux kernel, the following vulnerability has been resolved: smb: client: don't use server->smbd_conn without a reference or…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146269",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146273"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146273",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:33Z",
+"reasons": [
+"CVSS 7.1",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: ksmbd: ignore the allocation size create context on a read-only share On a read-only share, ksmbd refuses writes over SMB, even from a user whose account could write the files in the underlying filesystem. Such a user can still…",
+"title": "CVE-2026-146273: In the Linux kernel, the following vulnerability has been resolved: ksmbd: ignore the allocation size create context on a read-only…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146273",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146275"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146275",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:33Z",
+"reasons": [
+"CVSS 8.8",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: smb: compress: fix LZ77 match length on big-endian lz77_match_len() XORs two 64-bit words read with get_unaligned() and takes count_trailing_zeros(diff) >> 3 as the number of equal leading bytes. That is only right when the words…",
+"title": "CVE-2026-146275: In the Linux kernel, the following vulnerability has been resolved: smb: compress: fix LZ77 match length on big-endian lz77_match_len()…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146275",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146282"
+],
+"cvss": 7.2,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146282",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:34Z",
+"reasons": [
+"CVSS 7.2",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: selinux: prevent stale AVC insertions after policy changes A cache miss can compute a decision under the old policy and pass the latest_notif check in avc_insert(), then be delayed until after a policy change has flushed the AVC…",
+"title": "CVE-2026-146282: In the Linux kernel, the following vulnerability has been resolved: selinux: prevent stale AVC insertions after policy changes A cache…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146282",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146284"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146284",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:34Z",
+"reasons": [
+"CVSS 7.5",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: wake up blocked senders when no sf left When an MPTCP socket moves to TCP_CLOSE because its last subflow is closed, after the close timeout or not, sk_shutdown was not updated, and no error was set in most cases. A thread…",
+"title": "CVE-2026-146284: In the Linux kernel, the following vulnerability has been resolved: mptcp: wake up blocked senders when no sf left When an MPTCP socket…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146284",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146285"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146285",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:34Z",
+"reasons": [
+"CVSS 7.5",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: reclaim forward memory after coalescing skbs If MPTCP sockets receive many small segments whose data stays queued, TCP can stall on the whole host, and an MPTCP server can be OOM killed in its memory cgroup, although almost…",
+"title": "CVE-2026-146285: In the Linux kernel, the following vulnerability has been resolved: mptcp: reclaim forward memory after coalescing skbs If MPTCP sockets…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146285",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146286"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146286",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:34Z",
+"reasons": [
+"CVSS 7.5",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: don't charge the backlog twice at accept() accept() can permanently overcharge the memory cgroup of an MPTCP server, so the server can be OOM killed, if the new connection received data while its MPTCP socket was locked. The…",
+"title": "CVE-2026-146286: In the Linux kernel, the following vulnerability has been resolved: mptcp: don't charge the backlog twice at accept() accept() can…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146286",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146287"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146287",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:35Z",
+"reasons": [
+"CVSS 7.5",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: don't charge a shared page twice at accept() accept() of an MPTCP connection that has already received data can leak one page of memory cgroup charge, and the leaked charges can get the server OOM killed. At accept()…",
+"title": "CVE-2026-146287: In the Linux kernel, the following vulnerability has been resolved: mptcp: don't charge a shared page twice at accept() accept() of an…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146287",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146288"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146288",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:35Z",
+"reasons": [
+"CVSS 7.5",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: count orphans as TCP does The MPTCP sockets orphaned by close() were not counted in tcp_orphan_count, contrary to TCP: tcp_max_orphans did not limit them, and they were not visible in /proc/net/sockstat. This is all the more…",
+"title": "CVE-2026-146288: In the Linux kernel, the following vulnerability has been resolved: mptcp: count orphans as TCP does The MPTCP sockets orphaned by…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146288",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146289"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146289",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:35Z",
+"reasons": [
+"CVSS 7.5",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: limit an orphan probing a zero window Since the previous commit, an orphan with data to send is kept while the peer acks something, at least the window probes: a peer keeping its window closed, e.g. not reading, could then…",
+"title": "CVE-2026-146289: In the Linux kernel, the following vulnerability has been resolved: mptcp: limit an orphan probing a zero window Since the previous…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146289",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146293"
+],
+"cvss": 7.4,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146293",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:35Z",
+"reasons": [
+"CVSS 7.4",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: pmdomain: core: Wait for device link removals before dropping genpd->dev genpd->dev is embedded in struct generic_pm_domain and its release function is empty, so providers free the containing genpd with a plain kfree() once…",
+"title": "CVE-2026-146293: In the Linux kernel, the following vulnerability has been resolved: pmdomain: core: Wait for device link removals before dropping…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146293",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146303"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146303",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:37Z",
+"reasons": [
+"CVSS 7.8",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: misc: fastrpc: avoid duplicate DMA mappings in fastrpc_create_maps() DMA handles passed as invoke arguments (scalars beyond nbufs) may refer to the same dma_buf fd as an input/output buffer argument. Taking an extra reference for…",
+"title": "CVE-2026-146303: In the Linux kernel, the following vulnerability has been resolved: misc: fastrpc: avoid duplicate DMA mappings in…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146303",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146304"
+],
+"cvss": 8.1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146304",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:37Z",
+"reasons": [
+"CVSS 8.1",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: wifi: nxpwifi: validate tid in the RX reorder-table lookup The RX reorder code uses the tid passed by its callers to index the MAX_NUM_TID-sized rx_reorder_tbl_ptr[] and rx_reorder_tbl_lock[] arrays. Several callers take the tid…",
+"title": "CVE-2026-146304: In the Linux kernel, the following vulnerability has been resolved: wifi: nxpwifi: validate tid in the RX reorder-table lookup The RX…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146304",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146305"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146305",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:37Z",
+"reasons": [
+"CVSS 7.1",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: wifi: nxpwifi: validate TID in ADDBA and DELBA command responses The TID field in ADDBA and DELBA management frames is four bits wide, so a peer can put any value in the range 0-15 in it. The firmware forwards the parsed frames to…",
+"title": "CVE-2026-146305: In the Linux kernel, the following vulnerability has been resolved: wifi: nxpwifi: validate TID in ADDBA and DELBA command responses The…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146305",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146307"
+],
+"cvss": 7.7,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146307",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:37Z",
+"reasons": [
+"CVSS 7.7",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: wifi: nxpwifi: validate command response size against buffer length nxpwifi_process_cmdresp() reads the firmware-provided resp->size field and passes it to individual command handlers that use it to determine how much data to…",
+"title": "CVE-2026-146307: In the Linux kernel, the following vulnerability has been resolved: wifi: nxpwifi: validate command response size against buffer…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146307",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146310"
+],
+"cvss": 8.1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146310",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:37Z",
+"reasons": [
+"CVSS 8.1",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: wifi: nxpwifi: bound the pairwise-cipher OUI walk to the IE length nxpwifi_search_oui_in_ie() walks as many 4-byte cipher suites as the pairwise count in the RSN or WPA element of a beacon says, without checking the count against…",
+"title": "CVE-2026-146310: In the Linux kernel, the following vulnerability has been resolved: wifi: nxpwifi: bound the pairwise-cipher OUI walk to the IE…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146310",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146325"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146325",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:39Z",
+"reasons": [
+"CVSS 7.5",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: nvme: bound the reservation report retry loop nvme_pr_read_reservation() first reads the reservation status header to learn the number of registrants, allocates a buffer of that size, and then reads the full status. If the…",
+"title": "CVE-2026-146325: In the Linux kernel, the following vulnerability has been resolved: nvme: bound the reservation report retry…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146325",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146326"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146326",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:39Z",
+"reasons": [
+"CVSS 7.5",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: nvme-tcp: avoid overflow in the R2T length check nvme_tcp_handle_r2t() checks the R2T length with if (unlikely(req->data_sent + r2t_length > req->data_len)) data_sent is a size_t, which is 32 bits wide on 32-bit architectures, and…",
+"title": "CVE-2026-146326: In the Linux kernel, the following vulnerability has been resolved: nvme-tcp: avoid overflow in the R2T length…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146326",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146327"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146327",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:39Z",
+"reasons": [
+"CVSS 8.8",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: nvme-multipath: delete the ANATT timer after draining ana_work nvme_mpath_stop() deletes the ANATT timer before cancelling ana_work. An ana_work that is already past its controller state check can still read the ANA log and arm the…",
+"title": "CVE-2026-146327: In the Linux kernel, the following vulnerability has been resolved: nvme-multipath: delete the ANATT timer after draining…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146327",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146330"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146330",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:40Z",
+"reasons": [
+"CVSS 8.8",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: nvme-fc: fix use-after-free in nvme_fc_match_disconn_ls() Commit b71cbcf7d170e (\"nvme-fc: don't hold rport lock when putting ctrl\") dropped the rport lock inside the loop to put the reference of a non-matching controller, because…",
+"title": "CVE-2026-146330: In the Linux kernel, the following vulnerability has been resolved: nvme-fc: fix use-after-free in nvme_fc_match_disconn_ls() Commit…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146330",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146336"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146336",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:41Z",
+"reasons": [
+"CVSS 7.1",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: memstick: ms_block: don't erase the old block of an unmapped LBA msb_update_block() checks for MS_BLOCK_INVALID before it sets the update flag on the old block, but then erases the old block unconditionally. For an LBA without a…",
+"title": "CVE-2026-146336: In the Linux kernel, the following vulnerability has been resolved: memstick: ms_block: don't erase the old block of an unmapped…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146336",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146339"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146339",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:41Z",
+"reasons": [
+"CVSS 7.8",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: memstick: mspro_block: wait for running dispatches in mspro_block_stop() mspro_block_stop() only calls blk_mq_stop_hw_queues() once it sees that msb->block_req is NULL. That marks the queues stopped so that no new dispatch starts…",
+"title": "CVE-2026-146339: In the Linux kernel, the following vulnerability has been resolved: memstick: mspro_block: wait for running dispatches in…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146339",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146340"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146340",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:41Z",
+"reasons": [
+"CVSS 7.8",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: memstick: mspro_block: don't hand a finished request back to the host When a block request ends, mspro_block_complete_req() clears msb->block_req, completes card->mrq_complete and returns 0. Host drivers take a 0 return from…",
+"title": "CVE-2026-146340: In the Linux kernel, the following vulnerability has been resolved: memstick: mspro_block: don't hand a finished request back to the…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146340",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146341"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146341",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:41Z",
+"reasons": [
+"CVSS 7.8",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: media: intel/ipu6: serialize vma_list accesses in the DMA ops The ipu6 driver's vma_list data structure may be accessed from several processes simultaneously but there was no attempt made to serialise access to it. Do that now to…",
+"title": "CVE-2026-146341: In the Linux kernel, the following vulnerability has been resolved: media: intel/ipu6: serialize vma_list accesses in the DMA ops The…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146341",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146342"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146342",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:41Z",
+"reasons": [
+"CVSS 7.1",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: media: intel/ipu6: move busy check to ipu6_isys_vidioc_s_fmt_vid_cap() ipu6_isys_vidioc_try_fmt_vid_cap() rejected calls with -EBUSY when buffers were allocated on the queue (vb2_is_busy()), although the V4L2 specification states…",
+"title": "CVE-2026-146342: In the Linux kernel, the following vulnerability has been resolved: media: intel/ipu6: move busy check to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146342",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-146343"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-146343",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T14:19:41Z",
+"reasons": [
+"CVSS 7.8",
+"matches Linux kernel (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the Linux kernel, the following vulnerability has been resolved: media: videobuf2: publish buffers in bufs_bitmap under mmap_lock vb2_mmap() only takes q->mmap_lock, not the main queue lock (q->lock). To keep vb2_mmap() safe, newly allocated buffers must not become visible in vb2_get_buffer()…",
+"title": "CVE-2026-146343: In the Linux kernel, the following vulnerability has been resolved: media: videobuf2: publish buffers in bufs_bitmap under…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146343",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Linux kernel",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-147759"
+],
+"cvss": 8.1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-147759",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T05:19:52Z",
+"reasons": [
+"CVSS 8.1",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The Post to Google My Business (Google Business Profile) plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 3.6.4 This is due to the process_bulk_action() function in the SubPostListAjaxSubscriber class not restricting deletions to subposts the user is…",
+"title": "CVE-2026-147759: The Post to Google My Business (Google Business Profile) plugin for WordPress is vulnerable to Missing Authorization in versions up to, and…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147759",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156462"
+],
+"cvss": 8.6,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-156462",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T09:18:09Z",
+"reasons": [
+"CVSS 8.6",
+"matches Apache (Tier 2)",
+"topic: Kubernetes"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing Authentication for Critical Function vulnerability in Apache APISIX Ingress Controller. Any workload that can reach the webhook over the cluster network can use this to run arbitrary code in the APISIX gateway and obtain Secrets from any namespace, without Kubernetes permissions or the…",
+"title": "CVE-2026-156462: Missing Authentication for Critical Function vulnerability in Apache APISIX Ingress Controller. Any workload that can reach the webhook…",
+"topic_hits": [
+"Kubernetes"
+],
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156462",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156463"
+],
+"cvss": 8.5,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-156463",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T09:18:09Z",
+"reasons": [
+"CVSS 8.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection') vulnerability in Apache APISIX Ingress Controller. A user who can create Ingress or route resources in a watched namespace can obtain the gateway's secrets, including the Admin API key, leading to…",
+"title": "CVE-2026-156463: Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection') vulnerability in Apache APISIX Ingress…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156463",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-126058"
+],
+"cvss": 8.3,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "CVE-2026-126058",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T10:18:28Z",
+"reasons": [
+"CVSS 8.3",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A Missing Authorization vulnerability in Google Cloud Managed Service for Apache Spark prior to 2026-10-24 on Google Cloud Platform allows an authenticated attacker to read unauthorized session template configurations, including sensitive runtime properties, from other projects via a crafted…",
+"title": "CVE-2026-126058: A Missing Authorization vulnerability in Google Cloud Managed Service for Apache Spark prior to 2026-10-24 on Google Cloud Platform allows…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126058",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+},
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "7f03c7ba53ebd310fde7a34f10aa1283c28881bc060aa291f93a98e657869c50",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-23",
+"published": "2026-12-23T10:40:05Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+"title": "Financial services giant Voya discloses data breach affecting advisors",
+"url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "41a5d1792fb1f4a02e82d1648c437e092de09a06cccd4848327d1c28f3eafb70",
+"keyword_hits": [
+"zero-day"
+],
+"last_seen": "2026-12-23",
+"published": "2026-12-23T09:34:17Z",
+"reasons": [
+"zero-day"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+"title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+"url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "e2b1e27ec0519a2321532b0e5080932d37a7f6ada387089d4328e2eb40414968",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T08:06:55Z",
+"reasons": [
+"matches Ivanti (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way…",
+"title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+"url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Ivanti",
+"tier": 1,
+"vendor": "Ivanti"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "545fd8dd2d168f4d703f052ec1d126321c220a89fa728dd1cefe32735fd3363f",
+"keyword_hits": [
+"zero-day",
+"unauthenticated"
+],
+"last_seen": "2026-12-23",
+"published": "2026-12-23T09:22:29Z",
+"reasons": [
+"zero-day"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+"title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+"url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "fb5f97b5791ad4f78bba5e27e850fcd0f2c38bf43ded2d1722ad1ea6f3ac3a91",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-23",
+"published": "2026-12-23T09:15:10Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
+"title": "Voya Financial Discloses Data Breach Impacting Thousands",
+"url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "910507870a2fcf844a1600a78138e8727aadfd466968dce3973a03b553592cd8",
+"keyword_hits": [
+"zero-day"
+],
+"last_seen": "2026-12-23",
+"published": "2026-12-23T06:47:22Z",
+"reasons": [
+"zero-day"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
+"title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+"url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "1f3d14be03a56346c4446ed185b803bf047070aba318aae36abe1b96243f5d65",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T00:28:03Z",
+"reasons": [
+"matches Cloudflare (Tier 3)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+"url": "https://news.ycombinator.com/item?id=51016411",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Cloudflare",
+"tier": 3,
+"vendor": "Cloudflare"
+}
+],
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "eab379b91921775a46c9edcf2c3da7e173d339694966c6aa4c845e3e93b72a9d",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T22:02:33Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+"url": "https://mistral.ai/pricing/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "ba093609bb03cb73fab916995d3391a5720b2efcc0253ac347502b86e9439e9e",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T19:47:35Z",
+"reasons": [
+"matches Google (Tier 2)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Google got Gemini back to the frontier",
+"url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+],
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "7fa5683e1fdc6116767b9ad05499dfac5ca1e4c3114dc3b6c8d112d967f23675",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T15:24:53Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Ask HN: Best book you read in 2026?",
+"url": "https://news.ycombinator.com/item?id=51008021",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "5f12b60e0c9512d7862ada8cdef0aa971c9b049048ab2144c6babb2773768dbd",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T01:42:43Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Clint Eastwood has died",
+"url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+"weight": 3
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "61a3e5526c228dadbd38d44d18b50e387d883f91ccff9d4af108df3589aa5f6d",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T10:15:38Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+"title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+"url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+"weight": 1
+},
+{
+"big_story_hits": [
+"pandemic"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "35fdae66cad3f91b9685f3b425516b8016046239c2796af44bda8ef4ab7b3a8d",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T03:03:02Z",
+"reasons": [
+"big story: pandemic",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+"title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+"url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
+"weight": 1
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "06754dee47f0ea3335937a19b0f150edf653d2f30779dbdcf5b0f9a3d4a8a12e",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T09:22:23Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
+"title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "1cff9613d6d1134b3d3d833d4a9d0432d76429b6729b5a7ccb86101f4c93c432",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T09:06:33Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] EDPU Africa, a Rwanda-based digital healthcare company, is taking screening for diabetes, high blood pressure and other non-communicable diseases (NCDs) to workplaces, schools and communities, using digital technology and portable medical equipment to identify people at risk and refer…",
+"title": "How a Rwanda-Based Health-Tech Firm Is Helping People Detect NCDs Early",
+"topic_hits": [
+"Rwanda",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612230170.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "bb25a5c84a843d0c0cdda7b26581bea54ab0a9fb05533a92b608ef682a4b6392",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T05:14:13Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Twenty-three people living with disabilities at Foundation AVEH Umurerwa in Nyamata, Bugesera District, received support from members of the Rotary Club of Kigali Golf as part of an initiative to share Christmas with to people with limited family support.",
+"title": "Rotarians Share Christmas With People With Disabilities in Bugesera",
+"topic_hits": [
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612230073.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "29b8b7c2753991213e962de7db1917b9e0c18f7ff94eb726e3118c25ff9d4d03",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T05:14:10Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Cases related to the use of threats and domestic violence fell sharply in 2026, according to the Rwanda National Police (RNP).",
+"title": "Use of Threats, Domestic Violence Cases Decline in 2026 - Police",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612230068.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "c4dc4493b3389203c63f3658c53da418b0acfda544afab1af5dfa62a6303f30c",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T05:09:51Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda National Police (RNP) has highlighted the major causes of fire outbreaks that destroyed various infrastructure this year.",
+"title": "Police Highlight Major Causes of Fire Outbreaks in 2026",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612230065.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "d7f613c0224c8e225bf06abd28d11c98e66334e2206fa2aa57c15af5337a890a",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T05:09:48Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda and Sri Lanka signed two agreements to strengthen bilateral cooperation on Tuesday, December 22, during an official visit to Kigali by Sri Lankan Minister of Foreign Affairs, Foreign Employment and Tourism, Vijitha Herath.",
+"title": "Rwanda, Sri Lanka Sign Agreements to Deepen Ties",
+"topic_hits": [
+"Rwanda",
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612230060.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "5ae1e954a15011b78d51bb766d96dfb05e314cbcd6e02a71f9e6fc124f99cfde",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T04:39:41Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Efforts to mobilise resources for climate change mitigation, adaptation and environmental protection gained momentum in 2026, with Rwanda securing major financing deals and forging strategic partnerships.",
+"title": "A Look At Rwanda's Major Climate Financing Deals in 2026",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612230011.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "ff94d48dc905b0c995ec93b68a39274eb311a015f1687c7eadd3952821b19570",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T04:39:41Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] The King's Palace Museum in Rukari, Nyanza District, generates more revenue than any other museum in Rwanda despite ranking second in visitor numbers, as growing interest in the country's history and heritage fuels cultural tourism.",
+"title": "King's Palace Tops Rwanda's Museum Revenues",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612230012.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "ef092c2c742e349396dd5691397d89caf761a09b5124f3477636a05f5d6e0a31",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T04:39:41Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda's progress in adolescent sexual and reproductive health and rights (SRHR) has been built through policy reforms, public investment and partnerships. Sustaining those gains, however, will require more than relying on established funding streams as development financing priorities…",
+"title": "Rwanda Needs a Broader Financing Model to Sustain Adolescent SRHR Gains",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612230013.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "7ad1dbe0e38f993c12c29e31ce08280a119c39015c720c17bca0b2583c37cf5e",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T10:19:00Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Wednesday, December 23 fixtures",
+"title": "Kigali FC Host APR As Al Hilal Return to Domestic Action",
+"topic_hits": [
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612230242.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T10:46:09Z",
+"id": "0f30ffe83886c6dd4670c207862669f18ff62e9ec423d5cc46b25f80503ac727",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T10:18:42Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwandan volleyball enjoyed a landmark year in 2026, with Police VC and Rwanda Energy Group (REG) making history at the African Men's Club Championship, while several other developments shaped the sport throughout the year.",
+"title": "Volleyball Recap - Police VC, Reg Shine but Kepler Endure Difficult Year",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612230241.html",
 "weight": 1
 }
 ]
