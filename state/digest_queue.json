@@ -2182,5 +2182,189 @@
 "title": "Starship Caught",
 "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
 "weight": 3
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-102754"
+],
+"cvss": 4.6,
+"first_seen": "2026-12-23T03:24:19Z",
+"id": "CVE-2026-102754",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T01:18:02Z",
+"reasons": [
+"matches Juniper (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, and version 4.6.0-beta1, Tcprewrite's Juniper Ethernet plugin accesses the wrong plugin state when used to decode DLT_JUNIPER_ETHER capture traffic for Ethernet output. Processing affected input can dereference…",
+"title": "CVE-2026-102754: Tcpreplay is a suite of pcap tools for *NIX and Windows",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102754",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Juniper",
+"tier": 1,
+"vendor": "Juniper"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134020"
+],
+"cvss": 6.5,
+"epss": 0.00693,
+"first_seen": "2026-12-23T03:24:19Z",
+"id": "CVE-2026-134020",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "open-emr openemr. OpenEMR is a free and open source electronic health records and medical practice management application. Prior to 8.5.0, the staff-facing portal endpoints GET api/onsiteactivityviews and GET api/onsiteactivityview/{id}, mapped to OnsiteActivityView.Query and…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-134020: open-emr openemr Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134020"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-23T03:24:19Z",
+"id": "39f422aec8cd66a7ee120e91a062dd004f4ca0750bbcd7b6bd4831fcbd77732c",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T16:16:01Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Tell HN: Upvote interesting stories on /newest",
+"url": "https://news.ycombinator.com/item?id=51008888",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-23T03:24:19Z",
+"id": "0153a507883be71421813fcdf370b2260ee78413b2742e6d3b0af3625cb7766b",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T20:33:31Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "OpenRouter Introduces \"Verified ZDR\"",
+"url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-23T03:24:19Z",
+"id": "1e9b531c3e3870f0f2ddf16380377c346679be3c6c3b405a03516ba4927b8c9b",
+"last_seen": "2026-12-23",
+"published": "2026-12-21T22:11:36Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "New York governor vetoes threat to the open web",
+"url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-23T03:24:19Z",
+"id": "be2846b8847f917ed93931de83d9cdf2885278d3f90def5222f4f5cb7c0387ea",
+"last_seen": "2026-12-23",
+"published": "2026-12-22T20:37:35Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "The Blood programming language",
+"url": "https://github.com/anomalyco/blood",
+"weight": 3
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T03:24:19Z",
+"id": "1f2ae4fc59d0300cb8596276db0dd7a45dab4c3fa5f5f4669dcb058d6111c56a",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T00:18:25Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+"title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+"url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+"weight": 1
 }
 ]
