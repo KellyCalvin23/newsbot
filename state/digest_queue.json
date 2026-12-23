@@ -435,5 +435,937 @@
 ],
 "url": "https://allafrica.com/stories/202612230613.html",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156610"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-156610",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T18:19:21Z",
+"reasons": [
+"CVSS 7.1",
+"matches Atlassian Jira (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "SolDevelo Worklogs 1.6.9-jira11 for Jira Data Center allows an authenticated user to request worklogs by issue ID through POST /rest/com.soldevelo.apps.worklogs/1.0/issue/worklogs without a per-issue Browse Projects authorization check. Worklogs from restricted projects may be returned, including…",
+"title": "CVE-2026-156610: SolDevelo Worklogs 1.6.9-jira11 for Jira Data Center allows an authenticated user to request worklogs by issue ID through POST…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156610",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Jira",
+"tier": 3,
+"vendor": "Atlassian"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-158983"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-158983",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T18:19:25Z",
+"reasons": [
+"CVSS 8.8",
+"matches Linux kernel sudo (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Webmin through 2.680 contains an incorrect authorization vulnerability in miniserv that allows local Unix users without sudo rights to obtain a root Webmin session by bypassing the sudo-rights check. Attackers can log in through /pam_login.cgi with their own password or through localauth without a…",
+"title": "CVE-2026-158983: Webmin through 2.680 contains an incorrect authorization vulnerability in miniserv that allows local Unix users without sudo rights to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158983",
+"vendor_matches": [
+{
+"points": 2,
+"term": "sudo",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-157200"
+],
+"cvss": 8.7,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-157200",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T20:19:39Z",
+"reasons": [
+"CVSS 8.7",
+"matches N-able (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the N-able MailAssure ProSpamFilter add-on for cPanel from v3.0.1797600620 and before v3.0.1798026582, the setuid-root getconfig helper verifies only that it was started beneath the cPanel service daemon and does not verify which account is calling it. Code running as an unprivileged cPanel…",
+"title": "CVE-2026-157200: In the N-able MailAssure ProSpamFilter add-on for cPanel from v3.0.1797600620 and before v3.0.1798026582, the setuid-root getconfig helper…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157200",
+"vendor_matches": [
+{
+"points": 2,
+"term": "N-able",
+"tier": 3,
+"vendor": "N-able"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-157201"
+],
+"cvss": 8.7,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-157201",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T20:19:39Z",
+"reasons": [
+"CVSS 8.7",
+"matches N-able (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "In the N-able MailAssure ProSpamFilter add-on for DirectAdmin from 4.0.1797661647 and before 4.0.1798041393, the setuid-root getconfig helper verifies only that it was started beneath the DirectAdmin service daemon and does not verify which account is calling it. Code running as an unprivileged…",
+"title": "CVE-2026-157201: In the N-able MailAssure ProSpamFilter add-on for DirectAdmin from 4.0.1797661647 and before 4.0.1798041393, the setuid-root getconfig…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157201",
+"vendor_matches": [
+{
+"points": 2,
+"term": "N-able",
+"tier": 3,
+"vendor": "N-able"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-159017"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-159017",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T20:19:40Z",
+"reasons": [
+"CVSS 7.1",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A missing authorization check in the MongoDB MCP Server HTTP transport lets one user read data that another user exported, on a server instance they share. Any user with basic access to a multi-user deployment can list and read other users' exported database contents. This may result in unintended…",
+"title": "CVE-2026-159017: A missing authorization check in the MongoDB MCP Server HTTP transport lets one user read data that another user exported, on a server…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159017",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-110722"
+],
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-110722",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-23",
+"published": "2026-12-23T21:18:37Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "When an unauthenticated attacker sends an MQTT CONNECT packet with a known subscriber's client ID and fails authentication, the broker inadvertently removes the subscriber's persistent subscription state, forcing the subscriber to re-subscribe when it reconnects. This issue affects Apache Artemis…",
+"title": "CVE-2026-110722: When an unauthenticated attacker sends an MQTT CONNECT packet with a known subscriber's client ID and fails authentication, the broker…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110722",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-118033"
+],
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-118033",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-23",
+"published": "2026-12-23T21:18:37Z",
+"reasons": [
+"unauthenticated",
+"matches Apache ActiveMQ (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An unauthenticated MQTT client can cause the broker to buffer up to 256 MB of heap per connection before authentication occurs. This issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 1.1.0 through 2.44.0. Users are recommended to upgrade to version 2.58.0…",
+"title": "CVE-2026-118033: An unauthenticated MQTT client can cause the broker to buffer up to 256 MB of heap per connection before authentication occurs. This issue…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118033",
+"vendor_matches": [
+{
+"points": 2,
+"term": "ActiveMQ",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-126038"
+],
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-126038",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-23",
+"published": "2026-12-23T21:18:38Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An unauthenticated client that sends only the beginning of an HTTP request can hold the connection open indefinitely, because no timeout governs the HTTP decoding and aggregation that follow. This issue affects Apache Artemis: from 2.50.0 through 2.57.0. Users are recommended to upgrade to version…",
+"title": "CVE-2026-126038: An unauthenticated client that sends only the beginning of an HTTP request can hold the connection open indefinitely, because no timeout…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126038",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-158188"
+],
+"cvss": 7.6,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-158188",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T21:18:41Z",
+"reasons": [
+"CVSS 7.6",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper Authentication and issuer confusion vulnerability in the Generic Toolbox Auth provider (internal/auth/generic, AuthService.GetClaimsFromHeader) in Google MCP Toolbox for Databases (googleapis/mcp-toolbox) versions 0.31.0 through 1.14.0 (fixed in 1.15.0). When a generic authService is…",
+"title": "CVE-2026-158188: Improper Authentication and issuer confusion vulnerability in the Generic Toolbox Auth provider (internal/auth/generic…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158188",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-158226"
+],
+"cvss": 8.6,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-158226",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T21:18:42Z",
+"reasons": [
+"CVSS 8.6",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy/server.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). If a request includes a non-empty…",
+"title": "CVE-2026-158226: Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158226",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-158227"
+],
+"cvss": 7.6,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-158227",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T21:18:42Z",
+"reasons": [
+"CVSS 7.6",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Interpretation Conflict in InspectJSONRPCMCPBody (api/mcp.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). Agent Mesh parsed MCP JSON-RPC request bodies with Go's encoding/json (which matches object keys case-insensitively and lets the…",
+"title": "CVE-2026-158227: Interpretation Conflict in InspectJSONRPCMCPBody (api/mcp.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158227",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-158228"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-158228",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T21:18:42Z",
+"reasons": [
+"CVSS 7.1",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing Authentication for Critical Function and Insufficiently Protected Credentials in the agentmesh-node sidecar in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). The sidecar exposed HTTP /ext_authz, gRPC Envoy Authorization.Check /…",
+"title": "CVE-2026-158228: Missing Authentication for Critical Function and Insufficiently Protected Credentials in the agentmesh-node sidecar in Google Agent Mesh…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158228",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-158229"
+],
+"cvss": 8.6,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-158229",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T21:18:42Z",
+"reasons": [
+"CVSS 8.6",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Incorrect Authorization in the control plane POST /sts/token handler (HandleSTSToken and resolveEgressAudience in internal/controlplane/sts.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). When an egress destination pinned no audience…",
+"title": "CVE-2026-158229: Incorrect Authorization in the control plane POST /sts/token handler (HandleSTSToken and resolveEgressAudience in…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158229",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-158230"
+],
+"cvss": 7.6,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-158230",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T21:18:42Z",
+"reasons": [
+"CVSS 7.6",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Not Failing Securely ('Failing Open') in the control plane POST /sts/token handler (HandleSTSToken and resolveEgressAudience in internal/controlplane/sts.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). Both the served_by check and the…",
+"title": "CVE-2026-158230: Not Failing Securely ('Failing Open') in the control plane POST /sts/token handler (HandleSTSToken and resolveEgressAudience in…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158230",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-93392"
+],
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-93392",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-23",
+"published": "2026-12-23T21:18:46Z",
+"reasons": [
+"unauthenticated",
+"matches Apache ActiveMQ (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An unauthenticated attacker can cause excessive memory allocation via excessive Openwire frame size encodings prior to the connection authentication stage. This issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 2.40.0 through 2.44.0. Users are recommended to…",
+"title": "CVE-2026-93392: An unauthenticated attacker can cause excessive memory allocation via excessive Openwire frame size encodings prior to the connection…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93392",
+"vendor_matches": [
+{
+"points": 2,
+"term": "ActiveMQ",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2024-11722"
+],
+"cvss": 5.9,
+"epss": 0.00624,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2024-11722",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "dynamiapps frontend_admin. The Frontend Admin by DynamiApps plugin for WordPress is vulnerable to SQL Injection via the 'orderby' parameter in all versions up to, and including, 3.25.1 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2024-11722: dynamiapps frontend_admin Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-11722"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-155818"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-155818",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-23",
+"published": "2026-12-23T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Zbtlink WG3526. Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set_wifi_client operation of the /cgi-bin/webapi CGI interface. The handler inserts the request's macaddr parameter into an awk program without sanitization…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-155818: Improper Neutralization of Special Elements used in an OS Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155818"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2024-12860"
+],
+"cvss": 9.8,
+"epss": 0.00506,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2024-12860",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "carspot_project carspot. The CarSpot – Dealership Wordpress Classified Theme theme for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 2.4.3. This is due to the plugin not properly validating a token prior to updating a user's password…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2024-12860: carspot_project carspot Unverified Password Change",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-12860"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-147384"
+],
+"cvss": 7.2,
+"epss": 0.00442,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-147384",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.2",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "roxnor ElementsKit Elementor Addons. The ElementsKit Elementor Addons – Advanced Widgets & Templates Addons for Elementor plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'your-message (or any CF7 field reflected on validation failure)' parameter in all versions up to, and…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-147384: Wpmet elementskit_elementor_addons Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147384"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-14955"
+],
+"epss": 0.00511,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-14955",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Themehigh Checkout Field Editor for WooCommerce (Pro). The Checkout Field Editor for WooCommerce (Pro) plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 3.7.7 via the 'thwcfe_legacy_file' parameter. This makes it possible for authenticated attackers…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-14955: themehigh checkout_field_editor_for_woocommerce Improper Limitation of a Pathname to a Restricted Directory",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14955"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-151988"
+],
+"cvss": 7.5,
+"epss": 0.00541,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-151988",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.5",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "wpdevteam Essential Addons for Elementor. The Essential Addons for Elementor – Popular Elementor Templates & Widgets plugin for WordPress is vulnerable to time-based SQL Injection via the 'args' parameter in all versions up to, and including, 6.8.12 due to insufficient escaping on the user supplied…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-151988: WPDeveloper essential_addons_for_elementor Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151988"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-57694"
+],
+"epss": 0.00237,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "CVE-2026-57694",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Themeum Tutor LMS. Authorization Bypass Through User-Controlled Key vulnerability in Themeum Tutor LMS tutor allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Tutor LMS: from n/a through 3.9.13.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-57694: Themeum tutor_lms Authorization Bypass Through User-Controlled Key",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-57694"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "968d9432460e472afdb3d99d1bb8f9a220e03d59bfc340e985db53cf3e01d701",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-23",
+"published": "2026-12-23T20:56:29Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+"title": "Casio says Yotpo breach exposed 1.35 million customer records",
+"url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "f297cd45d6aaf49598ca7b1680d9986c5c23d4d37e41017760f8148432846f58",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-23",
+"published": "2026-12-23T20:00:00Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "The Record",
+"source_type": "rss",
+"sources": [
+"The Record"
+],
+"summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+"title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+"url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "151e5acc9286f471ac3a076ff483a57c5a04de8ce9efee8200387488196f2dd5",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T17:13:48Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Shellvetica",
+"url": "https://eieio.games/shellvetica/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "850cd88ca48aa91694b52f71610c1bc3bc313b4e521ee33d78590c629f3fc207",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T07:10:24Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Baldur's Gate II",
+"url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+"weight": 3
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T17:37:16Z",
+"id": "c9b6f48e398d86217c9d050ed8351a396e180f2985512b8b60d37393b4956fa6",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T14:08:12Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+"title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+"url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o",
+"weight": 1
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "f3683e92c4c42547464a419b6e5833605aa7a43e9de56b9fcb2c26f7611daa63",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T20:45:07Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
+"title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+"weight": 1
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "a0b7d70770c8e2a4b6c408aa5f80ed9fe3766f06965f8d2c23425f0ad2847712",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T20:42:49Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Canada summons Moscow's ambassador to Ottawa after Russian drone hit a Canadian diplomatic residential building.",
+"title": "Russian strikes kill at least 20 in Kyiv hours before Christmas ceasefire",
+"url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-23T22:09:00Z",
+"id": "e410ee27a52a4398cf89a7752814a20e97054504b8430688c5f8ec3bb8229464",
+"last_seen": "2026-12-23",
+"published": "2026-12-23T19:19:48Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.",
+"title": "Six killed in South Africa by lightning strike during football match",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
+"weight": 1
 }
 ]
