@@ -637,5 +637,406 @@
 ],
 "url": "https://allafrica.com/stories/202612240396.html",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-159580"
+],
+"cvss": 9.0,
+"first_seen": "2026-12-24T21:38:25Z",
+"id": "CVE-2026-159580",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T21:18:09Z",
+"reasons": [
+"CVSS 9.0",
+"matches Azure (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Argo CD from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for Bitbucket Cloud and Azure DevOps pull request generators. Non-admin users who can manage ApplicationSets can point generators at attacker-controlled hosts with a tokenRef to leak secrets like argocd-secret…",
+"title": "CVE-2026-159580: Argo CD from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for Bitbucket Cloud and Azure DevOps pull request…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159580",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Azure",
+"tier": 3,
+"vendor": "Azure"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-109357"
+],
+"cvss": 9.2,
+"epss": 0.00596,
+"first_seen": "2026-12-24T21:38:25Z",
+"id": "CVE-2026-109357",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-24",
+"published": "2026-12-24T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.2",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "librenms librenms. LibreNMS before 26.9.0 contains an LDAP filter injection in ldap-authorization and ad-authorization modes because usernames are inserted unescaped into LDAP search filters and authentication only checks user existence. When REMOTE_USER is not forwarded, unauthenticated attackers…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-109357: librenms librenms Improper Neutralization of Special Elements used in an LDAP Query",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109357"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-127006"
+],
+"cvss": 7.1,
+"epss": 0.00463,
+"first_seen": "2026-12-24T21:38:25Z",
+"id": "CVE-2026-127006",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Nexi Payments Nexi XPay. The Nexi XPay WordPress plugin before 8.5.0 does not sanitize and escape a parameter before outputting it back in a page served by one of its public REST routes, leading to a Reflected Cross-Site Scripting which could be used against high privilege users such as admin.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-127006: cartasi nexi_xpay Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127006"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-106125"
+],
+"cvss": 9.8,
+"epss": 0.0207,
+"first_seen": "2026-12-24T21:38:25Z",
+"id": "CVE-2026-106125",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-24",
+"published": "2026-12-23T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"remote code execution",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Sneeit Sneeit Framework. The Sneeit Framework plugin for WordPress is vulnerable to Remote Code Execution in versions up to, and including, 8.7 via the 'callback' parameter of the sneeit_compact_menu_mega_content AJAX action. The handler sneeit_compact_menu_mega_content_callback() is registered on…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-106125: sneeit sneeit_framework Improper Control of Generation of Code",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-106125"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-13001"
+],
+"epss": 0.03558,
+"first_seen": "2026-12-24T21:38:25Z",
+"id": "CVE-2026-13001",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-24",
+"published": "2026-12-23T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "eteubert Podlove Podcast Publisher. The Podlove Podcast Publisher plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the 'podlove_handle_cache_files' function in all versions up to, and including, 4.5.1. This makes it possible for unauthenticated…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-13001: podlove podlove_podcast_publisher Improper Input Validation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13001"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-24T21:38:25Z",
+"id": "8453a75192e2964d5aaaef5c2f3414b989b19f98c0b28d7ba49dc5e975fc49cc",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-24",
+"published": "2026-12-24T20:35:45Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+"title": "Singapore healthcare data breach impacts 1.1 million people",
+"url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "d989cd86b234805a787bb8d0f91d80aa76141e1f63fe0d56b40d2693fa38a584",
+"keyword_hits": [
+"zero-day"
+],
+"last_seen": "2026-12-24",
+"published": "2026-12-24T16:02:30Z",
+"reasons": [
+"zero-day",
+"matches PaperCut (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received…",
+"title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+"url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+"vendor_matches": [
+{
+"points": 2,
+"term": "PaperCut",
+"tier": 3,
+"vendor": "PaperCut"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-24T21:38:25Z",
+"id": "6c827ea99a399e10f1e23a46625c708a89c758fcb0a3ba121fe8366f9f882edf",
+"last_seen": "2026-12-24",
+"published": "2026-12-23T19:17:45Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Open-source AI backers are organizing for a Washington fight",
+"url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-24T21:38:25Z",
+"id": "eb5a7d5be3efbc09f6a0aaa2dd03782c88188b2be758c0e3fbf0a1feb423beeb",
+"last_seen": "2026-12-24",
+"published": "2026-12-21T14:59:51Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Getting Started with Open Models",
+"url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-24T21:38:25Z",
+"id": "8c328f55a678ef0444d9ab7b67167e4161300aa2016295bbf7d25faf78f9ad2a",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T15:42:51Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+"url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 3,
+"first_seen": "2026-12-24T21:38:25Z",
+"id": "37cecc46a345f822f46beea5c6923a58003f8a9144fbb296cb6933c67315d229",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T11:23:22Z",
+"reasons": [
+"3 sources",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Al Jazeera",
+"BBC World",
+"Hacker News"
+],
+"summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+"tags": [
+"hn"
+],
+"title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+"url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-24T21:38:25Z",
+"id": "28274000f7386330cab98f35fbdbd1a322a8a2448f4e2d859bb3100fad6e91e0",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T15:58:26Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Tell HN: Merry Christmas",
+"url": "https://news.ycombinator.com/item?id=51039205",
+"weight": 3
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-24T21:38:25Z",
+"id": "b804cf78db9801806b7d44b7ee89f2da3a6992e03124a6fdd7f66820b7fbf368",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T20:56:02Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+"title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+"url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-24T21:38:25Z",
+"id": "e728cd3e494e2314deb186d93a21f29c56aa0d1cdae4276f43fd2ba6b57e7a0d",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T16:57:21Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Addis Ababa accuses Cairo of blocking funding for water projects, including Africa's biggest hydroelectric plant.",
+"title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+"weight": 1
 }
 ]
