@@ -1367,5 +1367,336 @@
 ],
 "url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-159204"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-24T02:42:44Z",
+"id": "CVE-2026-159204",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T02:18:35Z",
+"reasons": [
+"CVSS 7.1",
+"matches Azure (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in the NVIDIA, Azure AI Foundry, Custom Endpoint and Custom Model Endpoint nodes, which skip the withoutHostEnvHeaders and getOpenAiClientIdentity guards. Authenticated users who can…",
+"title": "CVE-2026-159204: n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in the NVIDIA, Azure AI…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159204",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Azure",
+"tier": 3,
+"vendor": "Azure"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-95606"
+],
+"cvss": 9.8,
+"epss": 0.00322,
+"first_seen": "2026-12-24T02:42:44Z",
+"id": "CVE-2026-95606",
+"last_seen": "2026-12-24",
+"published": "2026-12-23T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Liquid Web / StellarWP The Events Calendar. Deserialization of Untrusted Data vulnerability in Liquid Web / StellarWP The Events Calendar the-events-calendar allows Object Injection.This issue affects The Events Calendar: from n/a through 6.17.4.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-95606: StellarWP the_events_calendar Deserialization of Untrusted Data",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95606"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-159194"
+],
+"cvss": 9.9,
+"first_seen": "2026-12-24T02:42:44Z",
+"id": "CVE-2026-159194",
+"keyword_hits": [
+"exploited in the wild"
+],
+"last_seen": "2026-12-24",
+"published": "2026-12-23T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.9",
+"exploited in the wild",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "forgejo forgejo. Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_request_target event (with access to repository secrets) because a pull request can be created with an unintended Git reference as a base branch, as exploited in the wild in…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-159194: forgejo forgejo Access of Resource Using Incompatible Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159194"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-54814"
+],
+"cvss": 8.1,
+"epss": 0.00327,
+"first_seen": "2026-12-24T02:42:44Z",
+"id": "CVE-2026-54814",
+"last_seen": "2026-12-24",
+"published": "2026-12-23T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "StylemixThemes Motors. Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in StylemixThemes Motors motors-car-dealership-classified-listings allows PHP Local File Inclusion.This issue affects Motors: from n/a through 1.4.109.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-54814: StylemixThemes Motors - Car Dealer & Classified Ads Plugin (WordPress) Improper Control of Filename for Include/Require Statement in PHP Program",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-54814"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-114410"
+],
+"epss": 0.00417,
+"first_seen": "2026-12-24T02:42:44Z",
+"id": "CVE-2026-114410",
+"last_seen": "2026-12-24",
+"published": "2026-12-23T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "ShortPixel ShortPixel Image Optimizer. The ShortPixel Image Optimizer WordPress plugin before 6.6.2 does not re-serialize a value after rewriting it in its database-wide URL replacer, allowing a user with Subscriber-level access to store a crafted serialized string that the replacer converts into a…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-114410: ShortPixel image_optimizer Deserialization of Untrusted Data",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114410"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-24T02:42:44Z",
+"id": "b9bc1f61bd88ff8c2d7447b8a50f8fc89a48061aac825280d6f1445222da9cd3",
+"last_seen": "2026-12-24",
+"published": "2026-12-22T00:22:44Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "We are entering the software singularity",
+"url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-24T02:42:44Z",
+"id": "420b3eac5047dbf594911d54c494078612cbe61068116d67ea8cf6b474ac0d95",
+"last_seen": "2026-12-24",
+"published": "2026-12-23T17:46:50Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Show HN: Tracking HN sentiment on AI labs and their models",
+"url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-24T02:42:44Z",
+"id": "090e4fed7d06ae3a5fcd5fbd1a2391810c2815aefe4f7dc6784357d8605e06ca",
+"last_seen": "2026-12-24",
+"published": "2026-12-23T19:26:21Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+"url": "https://news.ycombinator.com/item?id=51027707",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-24T02:42:44Z",
+"id": "bdb71d5ddfe1d09507576f9e3864a12c54d7337fc013aa4b628ab8f4c1f50010",
+"last_seen": "2026-12-24",
+"published": "2026-12-23T16:29:20Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Beating optimized CUDA with ordinary Rust",
+"url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-24T02:42:44Z",
+"id": "74d123643e335b68cd5f88e0a1aa32b55fc6aeb50ca43f4ec76ab085dbf541c9",
+"last_seen": "2026-12-24",
+"published": "2026-12-23T13:43:24Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+"url": "https://github.com/erfanzar/inferrex",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-24T02:42:44Z",
+"id": "6d98bf1c42c1d3dd33703a9b249135bbe62482082466701dfcf59bf9decc326c",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T02:33:44Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
+"title": "Can West Africa stay economically united after the Sahel split?",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+"weight": 1
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-24T02:42:44Z",
+"id": "07d9383c3afc1b54ad7ee9e417fffbd5060e6e994a06addb5033080f709f0243",
+"last_seen": "2026-12-24",
+"published": "2026-12-23T23:23:27Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
+"title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+"weight": 1
 }
 ]
