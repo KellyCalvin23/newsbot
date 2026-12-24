@@ -1,1 +1,641 @@
-[]
+[
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-159436"
+],
+"cvss": 8.5,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "CVE-2026-159436",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T14:19:39Z",
+"reasons": [
+"CVSS 8.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "rConfig Core 8.0.0 before 8.3.11 on native installs contains an incorrect permission assignment in setup_apache.sh that lets the web server user control the symlinked Apache site configuration rconfig-vhost.local.conf. Attackers with code execution as the web server user can replace this file with…",
+"title": "CVE-2026-159436: rConfig Core 8.0.0 before 8.3.11 on native installs contains an incorrect permission assignment in setup_apache.sh that lets the web server…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159436",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-157950"
+],
+"cvss": 8.8,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "CVE-2026-157950",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T15:18:06Z",
+"reasons": [
+"CVSS 8.8",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs because transient notification connections use predictable sequential identifiers and lack proper ownership validation. An authenticated attacker can exploit this to…",
+"title": "CVE-2026-157950: A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157950",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137989"
+],
+"cvss": 6.5,
+"epss": 0.00511,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "CVE-2026-137989",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "SpeedyCache SpeedyCache. Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in SpeedyCache SpeedyCache speedycache allows Code Injection.This issue affects SpeedyCache: from n/a before 1.4.4.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-137989: softaculous speedycache Improper Neutralization of Script-Related HTML Tags in a Web Page",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137989"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-52356"
+],
+"cvss": 8.8,
+"epss": 0.02562,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "CVE-2026-52356",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "D-Link DAP1160L. An OS command injection vulnerability in the /htdocs/web/diagnostic.php endpoint of D-Link DAP1160L A1_FW101WWb04 allows attackers to execute arbitrary commands via injecting arbitrary shell metacharacters.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-52356: Improper Neutralization of Special Elements used in an OS Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52356"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155121"
+],
+"cvss": 10.0,
+"epss": 0.07019,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "CVE-2026-155121",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-24",
+"published": "2026-12-24T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 10.0",
+"unauthenticated",
+"topic: npm",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Mitel MiCollab. A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-155121: Mitel micollab Improper Neutralization of Special Elements used in an OS Command",
+"topic_hits": [
+"npm"
+],
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155121"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-22755"
+],
+"epss": 0.1358,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "CVE-2026-22755",
+"last_seen": "2026-12-24",
+"published": "2026-12-23T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Vivotek FD8365, FD8365v2, FD9165, FD9171, FD9187, FD9189, FD9365, FD9371, FD9381, FD9387, FD9389, FD9391, FE9180, FE9181, FE9191, FE9381, FE9382, FE9391, FE9582, IB9365, IB93587LPR, IB9371, IB9381, IB9387, IB9389, IB939, IP9165, IP9171, IP9172, IP9181, IP9191, IT9389, MA9321, MA9322, MS9321…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-22755: Improper Neutralization of Special Elements used in a Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-22755"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "5f0b7fea199c10a931ed5c44ce43989eb87fe09ba2a660e0758449278b2f336b",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-24",
+"published": "2026-12-24T14:00:43Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+"title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+"url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "8d26cf072eab3606cc772bb5e64e77f748a3cf58434d08072f44024da6448d91",
+"keyword_hits": [
+"zero-day"
+],
+"last_seen": "2026-12-24",
+"published": "2026-12-24T13:02:50Z",
+"reasons": [
+"zero-day",
+"matches PaperCut (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+"title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+"url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "PaperCut",
+"tier": 3,
+"vendor": "PaperCut"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "42becfbf5e09d2d8b83f69b9c3e87ac3aa1d475c1e8933a022b2ecb0a968ff8b",
+"keyword_hits": [
+"zero-day"
+],
+"last_seen": "2026-12-24",
+"published": "2026-12-24T12:19:04Z",
+"reasons": [
+"zero-day"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+"title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+"url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "2af171c1490a065dff13176fe9cbe248ab6aae543f56a0a6cb6964e28c706f3d",
+"last_seen": "2026-12-24",
+"published": "2026-12-23T22:51:14Z",
+"reasons": [
+"matches F5 (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "Dark Reading",
+"source_type": "rss",
+"sources": [
+"Dark Reading"
+],
+"summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+"title": "F5 Bets Agent Intent will Become a Critical Security Control",
+"url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+"vendor_matches": [
+{
+"points": 3,
+"term": "F5",
+"tier": 1,
+"vendor": "F5"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "62b0f02ea87a5d95710fb3f88648f57d20942c9805c35190359beba5f8ba1539",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T11:35:41Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Judge bans Meta glasses in the Netherlands",
+"url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "3cddf2155443398c26a05d0da53b85a020a17a4f39bc4ac6bd5ee748974ad92a",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T11:33:09Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+"url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 3,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "4e298eccd576809c4c09bcb76c2a9e8cdcd6dd63b3d00b6e3d8ccf1046492451",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T11:45:46Z",
+"reasons": [
+"3 sources",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"BBC World",
+"Hacker News",
+"The Verge"
+],
+"summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to…",
+"tags": [
+"hn"
+],
+"title": "Meta Glasses Banned in the Netherlands",
+"url": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "6d3d981ac7f35c20f9a1cb1a9eaa23e8af3997d07e2ad1eef8e0c5e49a7bb88c",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T06:01:58Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+"url": "https://www.fermionresearch.com/research/neutrino-2/",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "2df2bee260e6507a99f1f2ef033cc042c39f5a0ab7b77c9d9f47cd1e637b6f34",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T12:35:23Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+"title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo",
+"weight": 1
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "d86fede3b59ca4c27ba4c0ba8be8442ac1d729e0e46a850bce9515e48918f964",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T12:22:55Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+"title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+"url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "ee5adc56c7fe89e96ec3a0694252e57930d3695ba68f1effa717860bc457bc22",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T14:19:26Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+"title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "bbd33574c6caa9c9ab24a135155baadcfa3f7046f550305e3872ce6ef2a25909",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T13:18:14Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "A massive fire has torn through an informal settlement in Cape Town, South Africa, destroying hundreds of homes.",
+"title": "Huge fire rips through hundreds of homes in Cape Town",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
+"weight": 1
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "588265cdfbf05c8fe232f95a8a0e64b1314110a3fd05fd2f686406ad93383f8e",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T10:34:32Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
+"title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+"url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "33bbe35a858f2ec6d4df07833d73d1ded694c35b0116b3487f2b60e07207ef2f",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T13:29:10Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda's 2021 National Decentralisation Policy was implemented without a dedicated framework setting annual targets, budget him requirements and projects, making it difficult to systematically track progress and address gaps, a parliamentary assessment has found.",
+"title": "Why Has the Implementation of Decentralisation Policy Delayed?",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612240490.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "fd10a9c7bb07d642b221e1f014a1a274dc0a2a98ad284cef24790aad2eee4ac0",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T10:12:34Z",
+"reasons": [
+"topic: Kigali",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Djibril Ouattara continued his fine scoring form as APR FC moved within one point of BK Pro League leaders Rayon Sports after defeating Kigali FC 2-0 in a rescheduled encounter at Kigali Pelé Stadium on Wednesday, December 23.",
+"title": "Ouattara On Target Again As APR FC Close Gap On Leaders Rayon",
+"topic_hits": [
+"Kigali"
+],
+"url": "https://allafrica.com/stories/202612240275.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "fe20f5a85826f883fbbb53b66ce5381471fc2224bf9fe15ca2a626795e72a21d",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T12:23:46Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwandan basketball enjoyed one of its most memorable years in 2026, making significant strides on the continental and international stages while further strengthening its position as one of Africa's emerging basketball destinations.",
+"title": "Hoops - Tigers' Bal Glory, Ament's NBA Breakthrough Lead 2026 Headlines",
+"topic_hits": [
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612240397.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-24T16:47:12Z",
+"id": "f92c8509e3ff7e8a3e885ea8ae83724e9f4f4f12fbfc5a9e89b5720f2b66d212",
+"last_seen": "2026-12-24",
+"published": "2026-12-24T12:23:24Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] From Christmas concerts and family outings to festive dining, lakeside getaways and New Year's Eve celebrations, there is no shortage of ways to enjoy the holiday season in Rwanda.",
+"title": "A Guide to Events, Activities This Festive Season",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612240396.html",
+"weight": 1
+}
+]
