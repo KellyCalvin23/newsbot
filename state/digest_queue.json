@@ -1088,5 +1088,115 @@
 "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
 "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-143802"
+],
+"cvss": 9.3,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "CVE-2026-143802",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T07:18:27Z",
+"reasons": [
+"CVSS 9.3",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted Vestel Smart Life cloud backend, allows an authenticated attacker to take control of another customer's home by modifying the client-writable custom:record_id AWS Cognito…",
+"title": "CVE-2026-143802: Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted Vestel Smart Life…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143802",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "2f78992a2eaf29cfa25485d49d63b77244f0ab437980d349e76304d73645b2a2",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T05:34:38Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Opus had silently removed full protein sequences from our mutation SFT data",
+"url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+"weight": 3
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "cf7d67237a64d4f2458c2103dd1f1d52436fe75a01a5f104f9664f168b9467ea",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T07:26:31Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
+"title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+"url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+"weight": 1
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "2a486851e350957c74b5deca1812bc32796f62714379e2c4d3ae9f95cbedada3",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T03:58:01Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
+"title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+"weight": 1
 }
 ]

@@ -1871,7 +1871,7 @@
 "CVE-2026-97229"
 ],
 "meta": {
-"nvd_cursor": "2026-12-25T01:54:47Z"
+"nvd_cursor": "2026-12-25T08:52:30Z"
 },
 "seeded_sources": [
 "Al Jazeera",
@@ -2040,10 +2040,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "00748f183ba6bcd60dcc23cc879420d63ed3919d9e449299188ce5b1b96c8159",
 "last_seen": "2026-12-22",
-"published": "2026-12-22T02:00:14Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -2051,8 +2047,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
-"url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
 "weight": 1
 },
 "0076b6e1356ba3f2291e1bd4a0f90c282bb3296e1ea0e53ae0a3bc0cbbae8400": {
@@ -6013,6 +6007,59 @@
 ],
 "weight": 1
 },
+"0bec8ee8a3a671da4d5fd44a5fe37f9e4ee73056054a1b36ce1c9c6115f100fb": {
+"category": "security",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-114015"
+],
+"epss": 0.00885,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "0bec8ee8a3a671da4d5fd44a5fe37f9e4ee73056054a1b36ce1c9c6115f100fb",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T06:53:34Z",
+"reasons": [
+"matches Apple iOS (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+"url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+"vendor_matches": [
+{
+"points": 2,
+"term": "iOS",
+"tier": 2,
+"vendor": "Apple"
+}
+]
+},
+"0c13c4a8f972947c2e2b440db1b90990996fa72de215768ea582307410e7f1b8": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "0c13c4a8f972947c2e2b440db1b90990996fa72de215768ea582307410e7f1b8",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T06:40:04Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Iraq’s prime minister says army to be deployed across country",
+"url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+"weight": 1
+},
 "0c1596d2230bdea714e8279d1c4bbe19811f404fbafce61dec169fcb7b13e5ca": {
 "category": "security",
 "coverage_count": 1,
@@ -6310,6 +6357,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"0d919d653165087aaf319595a45289d6770af3f5154b11e779ca6f2dd02109a7": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "0d919d653165087aaf319595a45289d6770af3f5154b11e779ca6f2dd02109a7",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T05:55:39Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+"url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
 "weight": 1
 },
 "0d9c0830a6539df4696d3a3310bc8d95f6e0d8de3d77c7c6fa9c421483102387": {
@@ -6696,7 +6764,7 @@
 "coverage_count": 1,
 "first_seen": "2026-12-23T10:46:09Z",
 "id": "0f30ffe83886c6dd4670c207862669f18ff62e9ec423d5cc46b25f80503ac727",
-"last_seen": "2026-12-24",
+"last_seen": "2026-12-25",
 "published": "2026-12-23T10:18:42Z",
 "reasons": [
 "topic: Rwanda",
@@ -7079,6 +7147,27 @@
 ],
 "weight": 1
 },
+"107e2847d938b456720f4b83a9f61dba31a29d42d86184747f373472cc086f33": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "107e2847d938b456720f4b83a9f61dba31a29d42d86184747f373472cc086f33",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T00:22:28Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+"url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
+"weight": 1
+},
 "108f290f7c64965e62ab49f560cf734c208474987ba5a15a5c5827612d20124b": {
 "category": "security",
 "coverage_count": 1,
@@ -7240,10 +7329,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "10e0691c8ec23982a300f37619f17103af28a3122ae58c9577444f7e215addc1",
 "last_seen": "2026-12-22",
-"published": "2026-12-22T00:20:07Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -7251,8 +7336,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Sirens sound as Kuwait comes under Iranian attack",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
 "weight": 1
 },
 "10e1995d22e5c9c0079c4929327f5f83bfdfe582c371156f19ba98406c577c5e": {
@@ -7378,10 +7461,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "1123df5544ab39a8b9c1f901335bb8453167420baff7aa68dbddd419a6056274",
 "last_seen": "2026-12-22",
-"published": "2026-12-22T03:24:09Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -7389,8 +7468,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
-"url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
 "weight": 1
 },
 "112588548f73dca40ecf4c371f35bb4d7c179f3fb878eec18b163d377a0c299f": {
@@ -8815,10 +8892,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "153f066c5bf87f3388cb3b3524a65b1ec773f35ef43d12af4f0829ef8769648b",
 "last_seen": "2026-12-22",
-"published": "2026-12-21T23:38:01Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -8826,8 +8899,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Iraq condemns drone strike amid suspicion of assassination",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
 "weight": 1
 },
 "15687276e0cae1a5f9c4050a4fd18eecc4914b8e5a10d9c9303f257f88e6ab59": {
@@ -9112,7 +9183,7 @@
 "coverage_count": 1,
 "first_seen": "2026-12-22T11:48:55Z",
 "id": "16b75540af5f68530bab06bf1546481f9ad01ed5c5cedf9c2bee530496585b43",
-"last_seen": "2026-12-24",
+"last_seen": "2026-12-25",
 "published": "2026-12-22T10:21:43Z",
 "reasons": [
 "topic: Rwanda",
@@ -14130,6 +14201,27 @@
 ],
 "weight": 1
 },
+"26c8ea92b84d8c405531173ef61e969cd1669e32c349fa8f076229d4705b5cec": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "26c8ea92b84d8c405531173ef61e969cd1669e32c349fa8f076229d4705b5cec",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T06:37:03Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
+"url": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
+"weight": 1
+},
 "26cbb5b5d0969417a50a4ba9d9a517a344ca9a48de09ea06adffbbe3e1916db7": {
 "category": "world",
 "coverage_count": 1,
@@ -14722,6 +14814,27 @@
 "Ars Technica"
 ]
 },
+"28a9dbc15ab9225f401efa231ae0dbbddc103ca764551415492a839f8ede9797": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "28a9dbc15ab9225f401efa231ae0dbbddc103ca764551415492a839f8ede9797",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T05:28:55Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+"url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+"weight": 1
+},
 "28b0ad0d154fc9991d4f1fa703452a1692b69d06162fae937f77908231f1cdbf": {
 "category": "world",
 "coverage_count": 1,
@@ -14804,6 +14917,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"28ccc2d6adbccff77653f6a3749995e7f6e5a66c9a4d67f68618888ce6d2d15f": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "28ccc2d6adbccff77653f6a3749995e7f6e5a66c9a4d67f68618888ce6d2d15f",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T04:58:44Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+"url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
 "weight": 1
 },
 "28d69fec7b6bf4e4375c8cebbca593d2015a0117bdb70ea52a1ef02c46a1fbc6": {
@@ -15295,6 +15429,31 @@
 ],
 "title": "Why ancient Greece and Rome still matter to the European far right",
 "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+"weight": 1
+},
+"2a486851e350957c74b5deca1812bc32796f62714379e2c4d3ae9f95cbedada3": {
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "2a486851e350957c74b5deca1812bc32796f62714379e2c4d3ae9f95cbedada3",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T03:58:01Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
 "weight": 1
 },
 "2a4f3ee28f16e1ea82649753adc62e369a1d1fbb27efe2d9941ce2adccbdaf0a": {
@@ -16740,6 +16899,30 @@
 ],
 "weight": 1
 },
+"2f78992a2eaf29cfa25485d49d63b77244f0ab437980d349e76304d73645b2a2": {
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "2f78992a2eaf29cfa25485d49d63b77244f0ab437980d349e76304d73645b2a2",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T05:34:38Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Opus had silently removed full protein sequences from our mutation SFT data",
+"url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+"weight": 3
+},
 "2f9533ba979d725719d6f10ff1d38a640c0ca9d89e836522ca3533846fda6edd": {
 "category": "world",
 "coverage_count": 1,
@@ -17464,10 +17647,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "31fd001e1df015a1f225153bffeffba32a66a27fbc547098208a80db4b8aa422",
 "last_seen": "2026-12-22",
-"published": "2026-12-21T23:34:20Z",
-"reasons": [
-"source weight +3"
-],
 "route": "digest",
 "score": 3,
 "source": "Hacker News",
@@ -17478,8 +17657,6 @@
 "tags": [
 "hn"
 ],
-"title": "\"I can't give you that tokenizer\"",
-"url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
 "weight": 3
 },
 "321a35cae3e0ef30ca6b176a66345e1b6875d60018d25d8da17e0c41df4009eb": {
@@ -18944,6 +19121,27 @@
 "sources": [
 "BBC World"
 ],
+"weight": 1
+},
+"3750ca8a5d9d25880efbc7b5b29af07013cee23b99aa4172e7a4fcbf2dbf00b9": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "3750ca8a5d9d25880efbc7b5b29af07013cee23b99aa4172e7a4fcbf2dbf00b9",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T05:47:58Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "A Ukrainian soldier prays for peace on Christmas",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
 "weight": 1
 },
 "3762ed96eac02c2fe24b0eb60f82a580329fb24660402981e1a58ab73988a3db": {
@@ -20485,10 +20683,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "3c35a3968830a9a726bf939ea28c7e52cd8f591043bf9e279de1b26307ae8f6b",
 "last_seen": "2026-12-22",
-"published": "2026-12-21T19:52:37Z",
-"reasons": [
-"source weight +3"
-],
 "route": "digest",
 "score": 3,
 "source": "Hacker News",
@@ -20499,8 +20693,6 @@
 "tags": [
 "hn"
 ],
-"title": "Upload your agent logs to accelerate open-source LLM research",
-"url": "https://commontraces.org/",
 "weight": 3
 },
 "3c44ca84353a7c27e06c1db30b56a81def78df7748e5f30acbfe558788d9c989": {
@@ -20746,6 +20938,27 @@
 "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
 "weight": 3
 },
+"3cf58dc29aa9b8442d7f42562bbc9c98ecfdc351fe6dfd8f508521ccdc4b2dba": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "3cf58dc29aa9b8442d7f42562bbc9c98ecfdc351fe6dfd8f508521ccdc4b2dba",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T07:47:58Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Japan boosts five-year spending on US troops to record $10.25bn",
+"url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+"weight": 1
+},
 "3cf9e8fd920f8a985cd6a30f0c0e657db3081a64e749ce5a76255aa849939ba6": {
 "category": "tech",
 "coverage_count": 1,
@@ -20777,6 +20990,27 @@
 ],
 "title": "US AI regulations, from principles to (a lack of) actions",
 "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
+},
+"3d01b03dcc280e6f3bf8def7ca18c71e361283754f7f32db992238c8ca1a2d8d": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "3d01b03dcc280e6f3bf8def7ca18c71e361283754f7f32db992238c8ca1a2d8d",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T07:11:28Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
+"url": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
+"weight": 1
 },
 "3d0e7d866bfa6ca5d07dfa94faf31557196cd61dffdfb944b9a5247a715790b5": {
 "category": "world",
@@ -21230,6 +21464,27 @@
 ],
 "title": "Are the US and Israel shifting strategy in the war on Iran?",
 "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+"weight": 1
+},
+"3e617fdb01d6b700f7fae2ab5470e1d61d3439d885533bdff80445e743c1b48b": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "3e617fdb01d6b700f7fae2ab5470e1d61d3439d885533bdff80445e743c1b48b",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T06:17:18Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Moment building collapses in Egypt’s Assiut governorate",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
 "weight": 1
 },
 "3e6699087888dca979e2c5e979aca1628aed9c173ed3b7c0daf9f2f502edc6b1": {
@@ -22268,6 +22523,27 @@
 "sources": [
 "allAfrica Rwanda"
 ],
+"weight": 1
+},
+"4171789dd14dd0817757bce26e4e2ebf3abfd8965509e4fbb6f5e2314c3922eb": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "4171789dd14dd0817757bce26e4e2ebf3abfd8965509e4fbb6f5e2314c3922eb",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T05:56:40Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+"url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
 "weight": 1
 },
 "418283b2fe98c87236cd4385889e8fd37559639eb93dc5c73d000101a39ae600": {
@@ -25816,6 +26092,34 @@
 "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
 "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/"
 },
+"4c14ddbb35a51b755849d5bb6d2d6c4807a7ceba2be24a582cfc453df9be423d": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "4c14ddbb35a51b755849d5bb6d2d6c4807a7ceba2be24a582cfc453df9be423d",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T05:46:28Z",
+"reasons": [
+"matches Google (Tier 2)"
+],
+"route": "drop",
+"score": 2,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+"url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
 "4c1d36aea44087c20d61ff57f8614c6a00bcf323c044613d7181dd1a7949be0a": {
 "category": "security",
 "coverage_count": 1,
@@ -26881,6 +27185,27 @@
 ],
 "weight": 1
 },
+"4f814957acedb277098b49a379ad70d6687976e4c6690b466a856bd306163138": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "4f814957acedb277098b49a379ad70d6687976e4c6690b466a856bd306163138",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T06:47:54Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+"url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+"weight": 1
+},
 "4f84d218a08b60c2b500e275fb53aa2a95c93ad7ca94e63ebed235bddc3204fb": {
 "category": "world",
 "coverage_count": 1,
@@ -27296,7 +27621,7 @@
 },
 "50c597cca7f20ce78c0661aa4c115c1737d13b4e2f9f857b514ec72aac792d04": {
 "category": "world",
-"coverage_count": 1,
+"coverage_count": 2,
 "first_seen": "2026-12-24T09:29:02Z",
 "id": "50c597cca7f20ce78c0661aa4c115c1737d13b4e2f9f857b514ec72aac792d04",
 "last_seen": "2026-12-25",
@@ -27309,6 +27634,7 @@
 "source": "BBC World",
 "source_type": "rss",
 "sources": [
+"Al Jazeera",
 "BBC World"
 ],
 "title": "Peru landslide death toll jumps as rescue efforts continue",
@@ -29222,6 +29548,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"56f367c1068784459b06291323966701dd81b90c9fb35576d900f4f276af4335": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "56f367c1068784459b06291323966701dd81b90c9fb35576d900f4f276af4335",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T02:37:00Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
 "weight": 1
 },
 "56fc31548ef50a8c43ca008c8c9ebdc42abf4386d2d0b66ae302946b80874ea8": {
@@ -33376,10 +33723,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "652abc078b942cb25b20947ecd48308667fffeaf084e8876022cbdf9bd4b6cee",
 "last_seen": "2026-12-22",
-"published": "2026-12-22T02:33:04Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -33387,8 +33730,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "SpaceX catches Starship booster, part one of double catch",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
 "weight": 1
 },
 "652c0aad25bdb971314f4285b3e71fb932e89f7248e03e7494a5b2fc2af5fd24": {
@@ -36677,10 +37018,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "703bdfc0c58bf0f4f8bead6d1babf82e7fca670c0005215e8bc96066c7decf9f",
 "last_seen": "2026-12-25",
-"published": "2026-12-22T02:28:11Z",
-"reasons": [
-"matches Ivanti (Tier 1)"
-],
 "route": "digest",
 "score": 3,
 "source": "The Hacker News",
@@ -36688,8 +37025,6 @@
 "sources": [
 "The Hacker News"
 ],
-"title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-"url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
 "vendor_matches": [
 {
 "points": 3,
@@ -37960,6 +38295,27 @@
 ],
 "title": "Chilean police clash with protestors over copper mine spill",
 "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
+"weight": 1
+},
+"7453cb15acbaf7cccf59da5cedf1f232ac2f0e8b9b578bd599ac6b1f92785ed0": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "7453cb15acbaf7cccf59da5cedf1f232ac2f0e8b9b578bd599ac6b1f92785ed0",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T08:06:18Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Christmas is becoming a luxury for too many Africans",
+"url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
 "weight": 1
 },
 "7465d6c55a2813085bb5a22b861f3de7469837524b8277018903e0a0dcbac80d": {
@@ -40266,10 +40622,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "7acaf839f70f952fd2aacf1fa2582d477eab454d0c511a033967ca525dffca70",
 "last_seen": "2026-12-22",
-"published": "2026-12-22T02:17:27Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -40277,8 +40629,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
-"url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
 "weight": 1
 },
 "7ad11103d15ecf3d1c0f9c7296d59eee7b4a5a7ef2aa3e0f430216f7a88b19bb": {
@@ -40307,7 +40657,7 @@
 "coverage_count": 1,
 "first_seen": "2026-12-23T10:46:09Z",
 "id": "7ad1dbe0e38f993c12c29e31ce08280a119c39015c720c17bca0b2583c37cf5e",
-"last_seen": "2026-12-24",
+"last_seen": "2026-12-25",
 "published": "2026-12-23T10:19:00Z",
 "reasons": [
 "topic: Kigali",
@@ -40671,6 +41021,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"7bf859f59f48f1073d2e7abf28242a77a7d653f30e2704f7a72c863fb3abf1ff": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "7bf859f59f48f1073d2e7abf28242a77a7d653f30e2704f7a72c863fb3abf1ff",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T04:52:42Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+"url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
 "weight": 1
 },
 "7bff7d106f2d2393229a99bb6a987959565e03a24759f8c82d477d3efaf5627a": {
@@ -41191,11 +41562,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "7ddd386256cc80a02c734e0eee705cc99d2f52dff88b635260539861b97004a2",
 "last_seen": "2026-12-22",
-"published": "2026-12-21T23:43:42Z",
-"reasons": [
-"big story: nuclear",
-"source weight +1"
-],
 "route": "digest",
 "score": 3,
 "source": "Al Jazeera",
@@ -41203,8 +41569,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "North Korea adopts new measures to strengthen nuclear arsenal",
-"url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
 "weight": 1
 },
 "7dee4cf092efdbb69817750b54028640acf9733f5ccfc4d868b4cb619207d2a4": {
@@ -44088,6 +44452,27 @@
 ],
 "weight": 1
 },
+"87c260526d74fd36c7aeea5c83813b71ebcc0c1e2b2b24b15324641227430050": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "87c260526d74fd36c7aeea5c83813b71ebcc0c1e2b2b24b15324641227430050",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T04:16:29Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+"url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+"weight": 1
+},
 "87c4367f62fdd8e5c448a9289939314042cf362493baa6e63e270254971dc14c": {
 "category": "tech",
 "coverage_count": 1,
@@ -44203,6 +44588,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"884ba8fb1d56ebebeafc2e28a33fb56c4ec024e5db625b562cbf6f3d0c07bdc4": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "884ba8fb1d56ebebeafc2e28a33fb56c4ec024e5db625b562cbf6f3d0c07bdc4",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T08:15:01Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+"url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
 "weight": 1
 },
 "88502e7e4e6af556d6903b82b1844d1c834be8db1aaf82474c9582b8bffa6fd5": {
@@ -45402,10 +45808,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "8c08aaabaf1fbe0e41e5702ecd0be6171aa70cfbc0d72ebbc3b920ae140cb56a",
 "last_seen": "2026-12-22",
-"published": "2026-12-22T03:03:14Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -45413,8 +45815,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "UN Security Council recommends Catherine Pollard as interim chief",
-"url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
 "weight": 1
 },
 "8c1275fd8e3b8410456301ca9cada72b5fecee5ee1c93ceba0b60f0c99429496": {
@@ -45614,6 +46014,27 @@
 "sources": [
 "Al Jazeera"
 ],
+"weight": 1
+},
+"8c82bf04837e0ee0d91e106827e572fb64cba9a455ff356fc30cdaa380c335a0": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "8c82bf04837e0ee0d91e106827e572fb64cba9a455ff356fc30cdaa380c335a0",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T03:45:37Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
 "weight": 1
 },
 "8c91ae91808d7825eb00285f049abdf034cdb7630a63eb64606a6b3ad5bee200": {
@@ -49150,6 +49571,27 @@
 ],
 "weight": 1
 },
+"974af92dd4a4569e236ae8570b3c1b9cad7196b9f6a5729507243d716a62be4f": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "974af92dd4a4569e236ae8570b3c1b9cad7196b9f6a5729507243d716a62be4f",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T03:31:33Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+"url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+"weight": 1
+},
 "975712a5913181c041158a66057939a90c1094299b33940e1a4a9e38c3b413a5": {
 "category": "world",
 "coverage_count": 1,
@@ -50204,10 +50646,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "9a79554842217655651ec7fb43a8b95ef15d96f704d353bc5a2ae67ea8ed612a",
 "last_seen": "2026-12-22",
-"published": "2026-12-21T23:35:31Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -50215,8 +50653,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians",
-"url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
 "weight": 1
 },
 "9ab0154e42f1c8aeaf3a61a96f119c66bae6d05fdaf6f4d8dd2c524db7867aa6": {
@@ -50255,7 +50691,7 @@
 "coverage_count": 1,
 "first_seen": "2026-12-22T11:48:55Z",
 "id": "9ad4a2077ce2b3f33e58562b66dd6923f8060df7dbf353752ef180d80b7e4bb4",
-"last_seen": "2026-12-24",
+"last_seen": "2026-12-25",
 "published": "2026-12-22T11:12:04Z",
 "reasons": [
 "topic: Rwanda",
@@ -50564,7 +51000,7 @@
 "coverage_count": 1,
 "first_seen": "2026-12-22T11:48:55Z",
 "id": "9c07810b2f2a5371557319c9e589f207ab821960e53a022dd18a39be86fd7b38",
-"last_seen": "2026-12-24",
+"last_seen": "2026-12-25",
 "published": "2026-12-22T10:15:52Z",
 "reasons": [
 "topic: Rwanda",
@@ -53646,7 +54082,7 @@
 "remote code execution",
 "unauthenticated"
 ],
-"last_seen": "2026-12-23",
+"last_seen": "2026-12-25",
 "route": "digest",
 "score": 6,
 "source": "VulnCheck KEV",
@@ -139259,6 +139695,39 @@
 }
 ]
 },
+"CVE-2026-143802": {
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-143802"
+],
+"cvss": 9.3,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "CVE-2026-143802",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T07:18:27Z",
+"reasons": [
+"CVSS 9.3",
+"matches AWS (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"title": "CVE-2026-143802: Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted Vestel Smart Life…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143802",
+"vendor_matches": [
+{
+"points": 2,
+"term": "AWS",
+"tier": 3,
+"vendor": "AWS"
+}
+]
+},
 "CVE-2026-143863": {
 "category": "vulnerabilities",
 "coverage_count": 1,
@@ -169774,11 +170243,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "CVE-2026-157029",
 "last_seen": "2026-12-22",
-"published": "2026-12-22T03:18:02Z",
-"reasons": [
-"CVSS 7.1",
-"matches Google (Tier 2)"
-],
 "route": "digest",
 "score": 4,
 "source": "NVD",
@@ -169786,8 +170250,6 @@
 "sources": [
 "NVD"
 ],
-"title": "CVE-2026-157029: Part-DB before 2.22.2 contains an incorrect authorization vulnerability in UserSettingsController that lets READ_ONLY API token holders…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157029",
 "vendor_matches": [
 {
 "points": 2,
@@ -186023,10 +186485,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "a8662bcc15e751c26f9f002501ad666fd9f232e3c65d278cc4242367e8146db1",
 "last_seen": "2026-12-22",
-"published": "2026-12-22T01:31:01Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -186034,8 +186492,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Six-storey building collapses in Konya, Turkiye",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
 "weight": 1
 },
 "a87a178d3a10a5f16f1b64b05a58d114e03f8975fec3e4e5f9ad431193859af1": {
@@ -189385,10 +189841,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "b3153041ab6240cae77f003bbeb000aa5b50ec9ffd8f0fb4936bd893006a3d1e",
 "last_seen": "2026-12-22",
-"published": "2026-12-21T23:42:12Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -189396,8 +189848,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
-"url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
 "weight": 1
 },
 "b31d7b9344404bb956c16bf15ce5342c75c1057d301ba8f158b59bc3575fd3df": {
@@ -190655,10 +191105,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "b6a09daded45386d3cb5f3e4849b807244ed6984b63c75af49de3ec57dcd7f7b",
 "last_seen": "2026-12-22",
-"published": "2026-12-22T03:40:06Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -190666,8 +191112,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "New York mass shooter convicted of hate crimes, may face death penalty",
-"url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
 "weight": 1
 },
 "b6aae81fa21e8dabe48d07f57fbde6b5e285bc4413523ad46b688a69997b9006": {
@@ -191956,10 +192400,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "ba36f7070309e3b02783ae5451b40a8be765ef8da172f5bf1a6a0c5c5697dc1a",
 "last_seen": "2026-12-22",
-"published": "2026-12-22T03:58:42Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -191967,8 +192407,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Palestinian man saves puppy after Israeli demolition",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
 "weight": 1
 },
 "ba47fca651e901a4633b761d280ad2015c4f4f7638b5d2f41af08080abd002f9": {
@@ -195688,10 +196126,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "c5bd4b7269abc23c456edef2c98393b757d5be397e8772abebc9434f0a3a5c69",
 "last_seen": "2026-12-22",
-"published": "2026-12-22T01:12:23Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -195699,8 +196133,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Poland detains four suspected of Russia-linked arson plots",
-"url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
 "weight": 1
 },
 "c5f03a69f8f4480a7ee299f69e814e006386777e9c0ee1c97c2d1e508ebae686": {
@@ -196796,10 +197228,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "c9ff02b45ea92bee8c0c61497a1f329073d163e9fce294a793f818f5a44f0d08",
 "last_seen": "2026-12-22",
-"published": "2026-12-22T00:00:00Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -196807,8 +197235,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-"url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
 "weight": 1
 },
 "ca16824dd69e42fbc4dfd4b7217c311a80cef74741ca21d8a870176831ded345": {
@@ -197264,6 +197690,27 @@
 "sources": [
 "Ars Technica"
 ]
+},
+"cba21850cf98cc5106e1700527f51e2b16a791c08d513e2bfcaee65234909af5": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "cba21850cf98cc5106e1700527f51e2b16a791c08d513e2bfcaee65234909af5",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T03:07:41Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+"url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+"weight": 1
 },
 "cbaa071ee1acd0adb12408b07d9b614d5091827822459c751b9687aa6934c93e": {
 "category": "world",
@@ -198544,6 +198991,31 @@
 ],
 "weight": 1
 },
+"cf7d67237a64d4f2458c2103dd1f1d52436fe75a01a5f104f9664f168b9467ea": {
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "cf7d67237a64d4f2458c2103dd1f1d52436fe75a01a5f104f9664f168b9467ea",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T07:26:31Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+"url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+"weight": 1
+},
 "cf7dcbcbbcca9b90cd6f022138c6834b13406d542fa26826fb45fdcd01b4d539": {
 "category": "tech",
 "coverage_count": 1,
@@ -199727,6 +200199,27 @@
 ],
 "weight": 1
 },
+"d2aa542a1eb51176f56befc9733fc874d6f8b11d682a88245c3e996068be3444": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "d2aa542a1eb51176f56befc9733fc874d6f8b11d682a88245c3e996068be3444",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T02:30:16Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Can Libya overcome its divisions and build a unified army?",
+"url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+"weight": 1
+},
 "d2b0bb2b7123f30443f5463909d8cb0fd1ce1026d91d21be41064fb3f1dde611": {
 "category": "world",
 "coverage_count": 1,
@@ -200310,6 +200803,22 @@
 "BBC World"
 ],
 "weight": 1
+},
+"d43249a878265e729df8670ccccc03c5a76c753a0b5b2df16918bedf267244f7": {
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "d43249a878265e729df8670ccccc03c5a76c753a0b5b2df16918bedf267244f7",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T06:09:38Z",
+"route": "drop",
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+"url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
 },
 "d4395208cc5ab20bd7c11c77ba2aff9ac25945ab349413b1d3f96ee8f528ad54": {
 "category": "security",
@@ -203343,6 +203852,27 @@
 ],
 "weight": 1
 },
+"dd96f6ef6bdba9795d803dab9684d85cf06c0e00f9caa5b734631124da6745bf": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "dd96f6ef6bdba9795d803dab9684d85cf06c0e00f9caa5b734631124da6745bf",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T04:23:51Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "Christmas Eve flooding hits California’s Bay Area",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+"weight": 1
+},
 "ddaa88c29fb8f565b910ae8db5612930300defd407f822a9b71661d58aefb30e": {
 "category": "world",
 "coverage_count": 1,
@@ -204285,6 +204815,27 @@
 "sources": [
 "The Verge"
 ]
+},
+"e0a9a727c04142e37cfa559b2bb376ed05fe34967735f6974419add0475a9e4a": {
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-25T08:52:30Z",
+"id": "e0a9a727c04142e37cfa559b2bb376ed05fe34967735f6974419add0475a9e4a",
+"last_seen": "2026-12-25",
+"published": "2026-12-25T02:30:55Z",
+"reasons": [
+"source weight +1"
+],
+"route": "drop",
+"score": 1,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+"weight": 1
 },
 "e0af49accd3a5526ba0293b72f78e4a4115dcb573fbb5803e2e56a2021d381c8": {
 "category": "tech",
@@ -212026,15 +212577,12 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "f8277c8a90ff11073a78ae880aff3640388fe313e0254cd6d8585e5e1f00472b",
 "last_seen": "2026-12-25",
-"published": "2026-12-22T02:26:28Z",
 "route": "drop",
 "source": "The Hacker News",
 "source_type": "rss",
 "sources": [
 "The Hacker News"
-],
-"title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-"url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+]
 },
 "f83e3b5451fdea9b3eca5f1cf9d8d141e9b142bfc6ee200067fbc26d09032c23": {
 "category": "tech",
@@ -213136,10 +213684,6 @@
 "first_seen": "2026-12-22T04:20:48Z",
 "id": "fc389df62c9374ce4384cdd70ad91242d6180b68af4576c1f305a5599fdbdaed",
 "last_seen": "2026-12-22",
-"published": "2026-12-22T02:26:20Z",
-"reasons": [
-"source weight +1"
-],
 "route": "drop",
 "score": 1,
 "source": "Al Jazeera",
@@ -213147,8 +213691,6 @@
 "sources": [
 "Al Jazeera"
 ],
-"title": "Eisenkot leaves for first meeting with President Trump",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
 "weight": 1
 },
 "fc4d8a47f9cc81e32639a329ef998c319ef6e0c2f97939054601969b3eb3a02a": {
