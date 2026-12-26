@@ -1,1 +1,111 @@
-[]
+[
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2009-0932"
+],
+"epss": 0.47871,
+"first_seen": "2026-12-26T14:28:26Z",
+"id": "CVE-2009-0932",
+"last_seen": "2026-12-26",
+"published": "2026-12-26T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "debian horde. Directory traversal vulnerability in framework/Image/Image.php in Horde before 3.2.4 and 3.3.3 and Horde Groupware before 1.1.5 allows remote attackers to include and execute arbitrary local files via directory traversal sequences in the Horde_Image driver name.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2009-0932: debian horde Improper Limitation of a Pathname to a Restricted Directory",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2009-0932"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-136549"
+],
+"cvss": 10.0,
+"epss": 0.02206,
+"first_seen": "2026-12-26T14:28:26Z",
+"id": "CVE-2026-136549",
+"last_seen": "2026-12-26",
+"published": "2026-12-26T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 10.0",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Tenda rx3_firmware. A security flaw has been discovered in Tenda RX3 16.03.13.11_multi. The impacted element is the function formSetSafeWanWebMan of the file /goform/SetRemoteWebCfg. The manipulation of the argument remoteIp results in command injection. The attack can be executed remotely. The…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-136549: Tenda rx3_firmware Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136549"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-26T14:28:26Z",
+"id": "3a1c08e329ec2fbd4cfd7d40a128e1299b4d53143ba85a24312205b245f5f3c5",
+"last_seen": "2026-12-26",
+"published": "2026-12-25T21:29:57Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "End of an Era",
+"url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-26T14:28:26Z",
+"id": "f8cdc41a7061f50ba71d9cf6df20db4723fcee2b8e53d29c8cbd77fb2a657c9b",
+"last_seen": "2026-12-26",
+"published": "2026-12-26T00:02:20Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+"title": "Love Is Blind South Africa fuels debate over paying bride prices",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo",
+"weight": 1
+}
+]
