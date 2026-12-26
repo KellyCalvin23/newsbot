@@ -107,5 +107,178 @@
 ],
 "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-154961"
+],
+"cvss": 9.3,
+"epss": 0.01221,
+"first_seen": "2026-12-26T19:02:42Z",
+"id": "CVE-2026-154961",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-26",
+"published": "2026-12-26T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.3",
+"remote code execution",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "XWiki XWiki Platform. XWiki Platform is a generic wiki platform. The Attachment Application is bundled with XWiki Standard, so every XWiki Standard instance is affected. A remote code execution vulnerability in the page AttachmentSelector can be exploited by users including guests who have view…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-154961: XWiki xwiki Improper Neutralization of Directives in Dynamically Evaluated Code",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154961"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-115511"
+],
+"cvss": 7.5,
+"epss": 0.0141,
+"first_seen": "2026-12-26T19:02:42Z",
+"id": "CVE-2026-115511",
+"last_seen": "2026-12-26",
+"published": "2026-12-26T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.5",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "sc0ttkclark Pods – Custom Content Types and Fields. The Pods – Custom Content Types and Fields plugin for WordPress is vulnerable to generic SQL Injection via the '_pods_id[sql]' parameter in all versions up to, and including, 3.3.9.2 due to insufficient escaping on the user supplied parameter and…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-115511: podsfoundation pods Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115511"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-139968"
+],
+"cvss": 9.8,
+"epss": 0.02231,
+"first_seen": "2026-12-26T19:02:42Z",
+"id": "CVE-2026-139968",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-26",
+"published": "2026-12-24T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Six Apart Ltd. Movable Type. Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-139968: sixapart movable_type Improper Control of Generation of Code",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-26T19:02:42Z",
+"id": "c91c090a9af245252f9f62edee71b7263d392d2437c635a9c0787f02269463ea",
+"last_seen": "2026-12-26",
+"published": "2026-12-26T16:19:19Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+"url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-26T19:02:42Z",
+"id": "2bdb436b3216a7ba598ee6d57f47c6c9e99389b7c2ab68a2137d4b1800363e06",
+"last_seen": "2026-12-26",
+"published": "2026-12-26T15:10:46Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Everyone is building something and no one is using anything",
+"url": "https://news.ycombinator.com/item?id=51061881",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-26T19:02:42Z",
+"id": "145bef460283d4641793db7bee2592e07c7efb238d8c27a7c11316307702af20",
+"last_seen": "2026-12-26",
+"published": "2026-12-26T15:33:02Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "If using Opus 5.6, check your projects and skills with a different provider",
+"url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+"weight": 3
 }
 ]
