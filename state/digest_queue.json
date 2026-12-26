@@ -443,5 +443,229 @@
 "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
 "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-160103"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-26T07:47:16Z",
+"id": "CVE-2026-160103",
+"last_seen": "2026-12-26",
+"published": "2026-12-26T02:18:57Z",
+"reasons": [
+"CVSS 7.1",
+"matches Ubiquiti UniFi (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Homelable before 4.0.0 contains an information disclosure vulnerability in _resolve_credentials() that falls back to configured UNIFI_USERNAME and UNIFI_PASSWORD for any requested host. Authenticated attackers can name a controlled host in /api/v1/unifi/test-connection or…",
+"title": "CVE-2026-160103: Homelable before 4.0.0 contains an information disclosure vulnerability in _resolve_credentials() that falls back to configured…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160103",
+"vendor_matches": [
+{
+"points": 3,
+"term": "UniFi",
+"tier": 1,
+"vendor": "Ubiquiti"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-81735"
+],
+"cvss": 10.0,
+"epss": 0.00534,
+"first_seen": "2026-12-26T07:47:16Z",
+"id": "CVE-2026-81735",
+"last_seen": "2026-12-26",
+"published": "2026-12-26T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 10.0",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": ". startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-81735: Missing Authentication for Critical Functionality",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81735"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-80428"
+],
+"cvss": 9.8,
+"epss": 0.04637,
+"first_seen": "2026-12-26T07:47:16Z",
+"id": "CVE-2026-80428",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-26",
+"published": "2026-12-26T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "ilias ilias. ILIAS before versions 9.22, 10.10, and 11.3 contains an unauthenticated PHP object injection vulnerability that allows unauthenticated attackers to execute arbitrary code by injecting serialized objects through the LTI authentication endpoint and triggering deserialization via the…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-80428: ilias ilias Deserialization of Untrusted Data",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80428"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-26T07:47:16Z",
+"id": "e9ac3cae989f9bcdfa133bfdb9587db303579b8cb7629c95516344abe3dd9f9c",
+"last_seen": "2026-12-26",
+"published": "2026-12-25T19:53:20Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Ask HN: What fiction books have you been reading in 2026?",
+"url": "https://news.ycombinator.com/item?id=51053147",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-26T07:47:16Z",
+"id": "6a82966c513b5c80b1b2bedeab26652fc49be59e3e4dbd93081bff01e523ae56",
+"last_seen": "2026-12-26",
+"published": "2026-12-25T15:49:54Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Inference Cooperative",
+"url": "https://docs.inference.coop/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-26T07:47:16Z",
+"id": "caba3f5246f790b658ebab466fcad6727b2a0b7681972d8b0237951c75d27be6",
+"last_seen": "2026-12-26",
+"published": "2026-12-25T19:58:31Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+"url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-26T07:47:16Z",
+"id": "7ccc3408659ba5ca33f71c7ea23c0b60fc9ba4b2a54a889600fed91a36f019d9",
+"last_seen": "2026-12-26",
+"published": "2026-12-26T05:47:52Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.",
+"title": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
+"weight": 1
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-26T07:47:16Z",
+"id": "173d655f13e91f08413aba2ad025dffc18a244d2c76980f5d1fb5bf84f1b7dc8",
+"last_seen": "2026-12-26",
+"published": "2026-12-26T03:26:31Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.",
+"title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+"weight": 1
 }
 ]
