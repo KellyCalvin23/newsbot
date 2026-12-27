@@ -1,1 +1,88 @@
-[]
+[
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-160584"
+],
+"cvss": 7.7,
+"first_seen": "2026-12-27T15:42:38Z",
+"id": "CVE-2026-160584",
+"last_seen": "2026-12-27",
+"published": "2026-12-27T14:19:52Z",
+"reasons": [
+"CVSS 7.7",
+"matches MCP server (Tier 3)",
+"topic: prompt injection"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "ECC (ecc-universal) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in scripts/hooks/mcp-health-check.js that allows attackers to run shell commands via unsanitized MCP server names. Attackers using prompt injection can trigger a failing MCP call whose server name contains shell…",
+"title": "CVE-2026-160584: ECC (ecc-universal) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in scripts/hooks/mcp-health-check.js that allows…",
+"topic_hits": [
+"prompt injection"
+],
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160584",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-27T15:42:38Z",
+"id": "7fb222cd12fe50462727e481f00210375c4678dd6f4a3314a2941c072b812896",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-27",
+"published": "2026-12-27T15:37:46Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+"title": "Rogers warns of data breach impacting internet and TV customers",
+"url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-27T15:42:38Z",
+"id": "83891fe63873a45bd1f14cec568350ef3e1909ecdd2d662f4e1b438d4226b66c",
+"last_seen": "2026-12-27",
+"published": "2026-12-26T20:01:22Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+"url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+"weight": 3
+}
+]
