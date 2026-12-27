@@ -235,5 +235,308 @@
 "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
 "url": "https://www.nippon.com/en/articles/-/58275",
 "weight": 3
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-113878"
+],
+"cvss": 8.1,
+"first_seen": "2026-12-27T23:59:31Z",
+"id": "CVE-2026-113878",
+"last_seen": "2026-12-27",
+"published": "2026-12-27T20:19:35Z",
+"reasons": [
+"CVSS 8.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Missing critical step in gssapi-with-mic SSH authentication in sshd-core in Apache MINA SSHD, versions 0.6.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7. Apache MINA SSHD is a Java library for client- and server-side SSH. In the server-side implementation of gssapi-with-mic authentication, checking the MIC…",
+"title": "CVE-2026-113878: Missing critical step in gssapi-with-mic SSH authentication in sshd-core in Apache MINA SSHD, versions 0.6.0 to 2.20.1 and 3.0.0-M1 to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113878",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-133125"
+],
+"cvss": 7.5,
+"first_seen": "2026-12-27T23:59:31Z",
+"id": "CVE-2026-133125",
+"last_seen": "2026-12-27",
+"published": "2026-12-27T20:19:36Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An out-of-memory condition in component sshd-core of Apache MINA SSHD, versions < 2.21.0 and 3.0.0-M1 to 3.0.0-M7, may lead to pre-auth DoS in SSH servers implemented using the library. Apache MINA SSHD is a library for client- and server-side SSH. A bug in component sshd-core can be triggered by a…",
+"title": "CVE-2026-133125: An out-of-memory condition in component sshd-core of Apache MINA SSHD, versions < 2.21.0 and 3.0.0-M1 to 3.0.0-M7, may lead to pre-auth DoS…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133125",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-145781"
+],
+"cvss": 8.1,
+"first_seen": "2026-12-27T23:59:31Z",
+"id": "CVE-2026-145781",
+"last_seen": "2026-12-27",
+"published": "2026-12-27T20:19:36Z",
+"reasons": [
+"CVSS 8.1",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper workflow enforcement in component sshd-core in Apache MINA SSHD, versions <= 2.20.1 and 3.0.0-M1 to 3.0.0-M7 can lead to an SSH server accepting multiple SSH_MSG_SERVICE_REQUESTs for the same SSH service. Apache MINA SSHD is a Java library for client- and server-side SSH. The server may…",
+"title": "CVE-2026-145781: Improper workflow enforcement in component sshd-core in Apache MINA SSHD, versions <= 2.20.1 and 3.0.0-M1 to 3.0.0-M7 can lead to an SSH…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145781",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-149112"
+],
+"first_seen": "2026-12-27T23:59:31Z",
+"id": "CVE-2026-149112",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-27",
+"published": "2026-12-27T20:19:37Z",
+"reasons": [
+"unauthenticated",
+"matches Apache ActiveMQ (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Apache ActiveMQ may accept unauthenticated clients when a broker uses LDAPLoginModule or EncryptableLDAPLoginModule with a missing or empty userSearchMatching setting. The login module ignores a failed authentication result and accepts the client-supplied username without verifying the client’s…",
+"title": "CVE-2026-149112: Apache ActiveMQ may accept unauthenticated clients when a broker uses LDAPLoginModule or EncryptableLDAPLoginModule with a missing or…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149112",
+"vendor_matches": [
+{
+"points": 2,
+"term": "ActiveMQ",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-149118"
+],
+"first_seen": "2026-12-27T23:59:31Z",
+"id": "CVE-2026-149118",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-27",
+"published": "2026-12-27T20:19:38Z",
+"reasons": [
+"unauthenticated",
+"matches Apache ActiveMQ (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Apache ActiveMQ does not sufficiently restrict transport-factory selection during WebSocket subprotocol negotiation. A remote, unauthenticated attacker with access to an enabled WebSocket (WS or WSS) connector can submit a crafted HTTP upgrade request that causes the broker to invoke unintended…",
+"title": "CVE-2026-149118: Apache ActiveMQ does not sufficiently restrict transport-factory selection during WebSocket subprotocol negotiation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149118",
+"vendor_matches": [
+{
+"points": 2,
+"term": "ActiveMQ",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-27T23:59:31Z",
+"id": "6bdc0f5d522e8087117d86125facae763200484b5c4290e095df919294e88696",
+"last_seen": "2026-12-27",
+"published": "2026-12-27T16:51:00Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+"url": "http://chunkofcoal.com/posts/gpu-json/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-27T23:59:31Z",
+"id": "531ed9bdd420afce1b8be082305b96f721c21733a67fbf8e73d2e9b1dc79ee05",
+"last_seen": "2026-12-27",
+"published": "2026-12-27T13:29:24Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+"url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-27T23:59:31Z",
+"id": "f2f2dead1dd725350ae31c911d337e3e0610c8864aaf23afe868f4fc82b7c191",
+"last_seen": "2026-12-27",
+"published": "2026-12-27T13:45:12Z",
+"reasons": [
+"matches Microsoft Windows (Tier 2)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+"url": "https://tinyapps.org/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+],
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-27T23:59:31Z",
+"id": "8a2a329a473e278af64a790c0aa2dea485bf5c376b7bf060ed48de9ad48b60fe",
+"last_seen": "2026-12-27",
+"published": "2026-12-24T10:27:21Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "I spent 4 days trying to fake a human mouse",
+"url": "https://sylvestre.dev/blog/human-mouse-movement",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-27T23:59:31Z",
+"id": "62a814be93138f29f14a32a408ca500aae9198c748a944c89a3f4e67ae1c094b",
+"last_seen": "2026-12-27",
+"published": "2026-12-27T12:48:39Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+"url": "https://news.ycombinator.com/item?id=51073273",
+"weight": 3
 }
 ]
