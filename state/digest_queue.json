@@ -538,5 +538,193 @@
 "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
 "url": "https://news.ycombinator.com/item?id=51073273",
 "weight": 3
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-160662"
+],
+"cvss": 8.6,
+"first_seen": "2026-12-28T05:57:41Z",
+"id": "CVE-2026-160662",
+"last_seen": "2026-12-28",
+"published": "2026-12-28T02:19:22Z",
+"reasons": [
+"CVSS 8.6",
+"matches Azure (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Atlantis 0.30.0 before 0.50.0 contains an OS command injection vulnerability in buildCommandString() that allows attackers to execute commands by embedding shell metacharacters in repository names. Attackers who can name a Bitbucket Server project or Azure DevOps repository can run commands via sh…",
+"title": "CVE-2026-160662: Atlantis 0.30.0 before 0.50.0 contains an OS command injection vulnerability in buildCommandString() that allows attackers to execute…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160662",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Azure",
+"tier": 3,
+"vendor": "Azure"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-28T05:57:41Z",
+"id": "2d751821f20d100efdf1b241b4b78b7884bff212afd50ab119bbc0435c7e7534",
+"keyword_hits": [
+"RCE",
+"unauthenticated"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T04:16:20Z",
+"reasons": [
+"RCE",
+"matches Apache ActiveMQ (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend…",
+"title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+"url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+"vendor_matches": [
+{
+"points": 2,
+"term": "ActiveMQ",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-28T05:57:41Z",
+"id": "248ed5c928f656dde9bf4731d8edc2e58903b15db2bb5f6ea0d3c61eb797cb59",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T05:41:08Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+"title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+"url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-28T05:57:41Z",
+"id": "2e514bcdbbbe0e933440567ad739adf7dca71056b30a096698da06fa52ed1307",
+"last_seen": "2026-12-28",
+"published": "2026-12-28T00:56:44Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "M4 Max on Linux: up to 2.8× the battery life",
+"url": "https://axxzywastaken.github.io/aurora-feed/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-28T05:57:41Z",
+"id": "f59d3e81c327911458f5dd7853ae0faba91ec1f3b80b68127f0b2f299aa2a391",
+"last_seen": "2026-12-28",
+"published": "2026-12-28T02:32:15Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+"url": "https://twitter.com/addyosmani/status/2137276318526148657",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-28T05:57:41Z",
+"id": "a10b718a42f2757ad2188c53b2ff41c1f5596c09a8ca0c82ea102a1a33161fe7",
+"last_seen": "2026-12-28",
+"published": "2026-12-27T18:46:34Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "New stool test detects 90% of colorectal cancer cases",
+"url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-28T05:57:41Z",
+"id": "bb6529f4f6346ad110906888b9d66fa9fe6a677119ea5f6817ddb5e59b92f966",
+"last_seen": "2026-12-28",
+"published": "2026-12-27T10:48:46Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "He was one of the world’s most wanted men, so he bought a west African country",
+"url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+"weight": 3
 }
 ]
