@@ -1,1 +1,1155 @@
-[]
+[
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-88906"
+],
+"epss": 0.00263,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-88906",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T06:18:24Z",
+"reasons": [
+"unauthenticated",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The File Manager for Google Drive WordPress plugin before 1.6.8 does not have proper authorisation on one of its file-removal handlers, allowing unauthenticated attackers to delete arbitrary files and folders from the Google Drive account the site is connected to.",
+"title": "CVE-2026-88906: The File Manager for Google Drive WordPress plugin before 1.6.8 does not have proper authorisation on one of its file-removal handlers…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88906",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-108040"
+],
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-108040",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T11:18:04Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: through 2.0.3. An unauthenticated attacker can query a user's top-answer profile endpoint to disclose the titles of hidden and deleted questions that the user has answered. Users are…",
+"title": "CVE-2026-108040: Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: through…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108040",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120402"
+],
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-120402",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T11:18:06Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: through 2.0.3. An unauthenticated user can obtain titles and excerpts of hidden questions through search-plugin results that are not revalidated against the current visibility state…",
+"title": "CVE-2026-120402: Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: through…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120402",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-123643"
+],
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-123643",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T11:18:06Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: through 2.0.3. An unauthenticated user can obtain metadata for pending questions through public answer-profile listings that do not enforce the parent question's visibility state…",
+"title": "CVE-2026-123643: Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: through…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123643",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-134938"
+],
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-134938",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T11:18:07Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Authorization bypass through User-Controlled key vulnerability in Apache Answer. This issue affects Apache Answer: through 2.0.3. An unauthenticated request for a user's reputation history could expose details of content that was hidden, pending moderation, or deleted. Users are recommended to…",
+"title": "CVE-2026-134938: Authorization bypass through User-Controlled key vulnerability in Apache Answer. This issue affects Apache Answer: through 2.0.3. An…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134938",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-136737"
+],
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-136737",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T11:18:07Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: through 2.0.3. An unauthenticated user could obtain the titles and associated metadata of restricted questions through badge award history due to insufficient content visibility…",
+"title": "CVE-2026-136737: Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: through…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136737",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137904"
+],
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-137904",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T13:18:07Z",
+"reasons": [
+"unauthenticated",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Insufficient rate-limiting of server-initiated HTTP/2 stream resets in the HTTP/2 server transport (httpcore5-h2 module) in Apache HttpComponents Core 5.5.0 allows a remote, unauthenticated attacker to bypass the rapid-reset (CVE-2023-44487 class) protection introduced in 5.5 and drive excessive…",
+"title": "CVE-2026-137904: Insufficient rate-limiting of server-initiated HTTP/2 stream resets in the HTTP/2 server transport (httpcore5-h2 module) in Apache…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137904",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-39473"
+],
+"cvss": 8.1,
+"epss": 0.0069,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2025-39473",
+"last_seen": "2026-12-28",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "WebGeniusLab Seofy Core. Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WebGeniusLab Seofy Core seofy-core allows PHP Local File Inclusion.This issue affects Seofy Core: from n/a through 1.6.8.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-39473: webgeniuslab seofy_core Improper Limitation of a Pathname to a Restricted Directory",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-39473"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120119"
+],
+"cvss": 6.5,
+"epss": 0.00371,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-120119",
+"last_seen": "2026-12-28",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "realmag777 HUSKY – Products Filter for WooCommerce Professional. MCP is onboard. The HUSKY – Products Filter for WooCommerce Professional plugin for WordPress is vulnerable to time-based SQL Injection via the 'link (inner 'woof_text' query parameter)' parameter in all versions up to, and including…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-120119: pluginus husky_-_products_filter_professional_for_woocommerce Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120119"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2024-13645"
+],
+"cvss": 9.8,
+"epss": 0.00729,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2024-13645",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "tagDiv tagDiv Composer. The tagDiv Composer plugin for WordPress is vulnerable to PHP Object Instantiation in all versions up to, and including, 5.3 via module parameter. This makes it possible for unauthenticated attackers to Instantiate a PHP Object. No known POP chain is present in the…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2024-13645: tagdiv composer Improper Control of Generation of Code",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-13645"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2024-9636"
+],
+"epss": 0.00825,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2024-9636",
+"last_seen": "2026-12-28",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "pickplugins Post Grid and Gutenberg Blocks – ComboBlocks. The Post Grid and Gutenberg Blocks plugin for WordPress is vulnerable to privilege escalation in versions 2.2.85 to 2.3.3. This is due to the plugin not properly restricting what user meta can be updated during profile registration. This…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2024-9636: pickplugins comboblocks Improper Privilege Management",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-9636"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-39470"
+],
+"epss": 0.00704,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2025-39470",
+"last_seen": "2026-12-28",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "ThimPress Ivy School. Path Traversal: '.../...//' vulnerability in ThimPress Ivy School ivy-school allows PHP Local File Inclusion.This issue affects Ivy School: from n/a through <= 1.6.0.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-39470: ThimPress ivy_school Path Traversal: '.../...//'",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-39470"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-60247"
+],
+"epss": 0.00308,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2025-60247",
+"last_seen": "2026-12-28",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Bux Bux Woocommerce. Missing Authorization vulnerability in Bux Bux Woocommerce bux-woocommerce allows Accessing Functionality Not Properly Constrained by ACLs.This issue affects Bux Woocommerce: from n/a through <= 1.2.3.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-60247: bux bux_woocommerce Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-60247"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-6072"
+],
+"epss": 0.00493,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-6072",
+"last_seen": "2026-12-28",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "oliverpos Oliver POS – A WooCommerce Point of Sale (POS). The Oliver POS – A WooCommerce Point of Sale (POS) plugin for WordPress is vulnerable to Authorization Bypass Through User-Controlled Key in all versions up to and including 2.4.2.6. The plugin protects its entire /wp-json/pos-bridge/* REST…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-6072: oliverpos oliver_pos Authorization Bypass Through User-Controlled Key",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6072"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-129713"
+],
+"epss": 0.02323,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-129713",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Danfoss AK-SM8xxA. A stack-based buffer overflow in an unauthenticated CGI handler of the Danfoss AK-SM 8xxA Series controller allows remote attackers to send specially crafted HTTP/S POST requests, leading to memory corruption, webserver restart and hypothetically potential arbitrary code…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-129713: Stack-based Buffer Overflow",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129713"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-136177"
+],
+"epss": 0.00684,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-136177",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-27T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "RayLabsHQ gitea-mirror. RayLabsHQ gitea-mirror before 3.38.1 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server send HTTP requests by supplying a url to /api/gitea/test-connection or /api/github/test-connection. Attackers can target…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-136177: Server-Side Request Forgery",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136177"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-70127"
+],
+"epss": 0.00818,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-70127",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T16:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC"
+],
+"summary": "Updated an acknowledgement. This is an informational change only.",
+"title": "CVE-2026-70127 Windows Domain Name Service Remote Code Execution Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-85809"
+],
+"epss": 0.0105,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-85809",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T16:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC"
+],
+"summary": "Updated an acknowledgement. This is an informational change only.",
+"title": "CVE-2026-85809 Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85809",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-85814"
+],
+"epss": 0.0105,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-85814",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T16:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC"
+],
+"summary": "Updated an acknowledgement. This is an informational change only.",
+"title": "CVE-2026-85814 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85814",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-70167"
+],
+"epss": 0.00984,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-70167",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T16:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC"
+],
+"summary": "Updated an acknowledgement. This is an informational change only.",
+"title": "CVE-2026-70167 Windows Domain Name Service Remote Code Execution Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70167",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-88115"
+],
+"epss": 0.00703,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-88115",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T16:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft Windows Server (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC"
+],
+"summary": "Updated an acknowledgement. This is an informational change only.",
+"title": "CVE-2026-88115 Windows Server for NFS Remote Code Execution Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88115",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows Server",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-111294"
+],
+"epss": 0.00948,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-111294",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T16:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft Office (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC"
+],
+"summary": "Updated an acknowledgement. This is an informational change only.",
+"title": "CVE-2026-111294 Microsoft Office Word Remote Code Execution Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111294",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Office",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-71336"
+],
+"epss": 0.00852,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-71336",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T16:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC"
+],
+"summary": "Updated an acknowledgement. This is an informational change only.",
+"title": "CVE-2026-71336 Windows Work Folder Service Remote Code Execution Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71336",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-72982"
+],
+"epss": 0.01285,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-72982",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T16:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC"
+],
+"summary": "Updated an acknowledgement. This is an informational change only.",
+"title": "CVE-2026-72982 Windows Netlogon Remote Code Execution Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72982",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-72940"
+],
+"epss": 0.00765,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-72940",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T16:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC"
+],
+"summary": "Updated an acknowledgement. This is an informational change only.",
+"title": "CVE-2026-72940 Windows Schannel Remote Code Execution Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72940",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-69266"
+],
+"epss": 0.00776,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-69266",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T16:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC"
+],
+"summary": "Updated an acknowledgement. This is an informational change only.",
+"title": "CVE-2026-69266 Windows DHCP Server Remote Code Execution Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69266",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-69620"
+],
+"epss": 0.00802,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-69620",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T16:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC"
+],
+"summary": "Updated an acknowledgement. This is an informational change only.",
+"title": "CVE-2026-69620 Windows DHCP Server Remote Code Execution Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69620",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-71352"
+],
+"epss": 0.00688,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-71352",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T16:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC"
+],
+"summary": "Updated an acknowledgement. This is an informational change only.",
+"title": "CVE-2026-71352 Windows Remote Access Connection Manager Remote Code Execution Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71352",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-69510"
+],
+"epss": 0.00942,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "CVE-2026-69510",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T16:00:00Z",
+"reasons": [
+"remote code execution",
+"matches Microsoft Windows (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "Microsoft MSRC",
+"source_type": "rss",
+"sources": [
+"Microsoft MSRC"
+],
+"summary": "Updated an acknowledgement. This is an informational change only.",
+"title": "CVE-2026-69510 Windows DHCP Server Remote Code Execution Vulnerability",
+"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69510",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "051ce16977895fee3e54fb0cd63b155aa4d8951d6c090d7aaf72488d95daee7e",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-28",
+"published": "2026-12-28T14:45:00Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "The Record",
+"source_type": "rss",
+"sources": [
+"The Record"
+],
+"summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
+"title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+"url": "https://therecord.media/france-cyberattack-ransomware-anubis"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "25dc11a2a8b13b73645eb7c7197cb4e6df2a22d2b7a2649bf3a611406ba6cc64",
+"last_seen": "2026-12-28",
+"published": "2026-12-28T07:38:47Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "I'm Exhausted",
+"url": "https://news.ycombinator.com/item?id=51083345",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "63399639913056cb5e0efafa3cff4531032214cc2e2b6ecb7853ed37c0541b6f",
+"last_seen": "2026-12-28",
+"published": "2026-12-28T12:36:17Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+"url": "https://twitter.com/centendwiz/status/2137249654743941211",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "248863c676ddb74c355d01b6c715c105dbe91cd113a21dd91592ff6d6f9dc777",
+"last_seen": "2026-12-28",
+"published": "2026-12-28T02:59:06Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Writing Leads to Thinking",
+"url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "6b9745b48d4fb66eab82f15bc525abbe3048afd0efaa3de41f8ce216209a155b",
+"last_seen": "2026-12-28",
+"published": "2026-12-28T10:49:57Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "I Give Up on Games",
+"url": "https://ivysly.com/blog/i-give-up-on-games",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-28T16:16:04Z",
+"id": "3ac6b90ba6659ee713989e3f98bee2419b0468df74d4026ef3d1903efb4715e2",
+"last_seen": "2026-12-28",
+"published": "2026-12-28T13:33:10Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "The ​24-team Africa Cup of Nations is scheduled ⁠⁠to kick off in June, with fixtures in Kenya, Tanzania and Uganda.",
+"title": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
+"weight": 1
+}
+]
