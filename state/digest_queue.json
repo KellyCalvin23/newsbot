@@ -3,43 +3,6 @@
 "category": "vulnerabilities",
 "coverage_count": 1,
 "cve_ids": [
-"CVE-2026-88906"
-],
-"epss": 0.00263,
-"first_seen": "2026-12-28T16:16:04Z",
-"id": "CVE-2026-88906",
-"keyword_hits": [
-"unauthenticated"
-],
-"last_seen": "2026-12-28",
-"published": "2026-12-28T06:18:24Z",
-"reasons": [
-"unauthenticated",
-"matches Google (Tier 2)"
-],
-"route": "digest",
-"score": 5,
-"source": "NVD",
-"source_type": "nvd",
-"sources": [
-"NVD"
-],
-"summary": "The File Manager for Google Drive WordPress plugin before 1.6.8 does not have proper authorisation on one of its file-removal handlers, allowing unauthenticated attackers to delete arbitrary files and folders from the Google Drive account the site is connected to.",
-"title": "CVE-2026-88906: The File Manager for Google Drive WordPress plugin before 1.6.8 does not have proper authorisation on one of its file-removal handlers…",
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88906",
-"vendor_matches": [
-{
-"points": 2,
-"term": "Google",
-"tier": 2,
-"vendor": "Google"
-}
-]
-},
-{
-"category": "vulnerabilities",
-"coverage_count": 1,
-"cve_ids": [
 "CVE-2026-108040"
 ],
 "first_seen": "2026-12-28T16:16:04Z",
@@ -1151,5 +1114,916 @@
 ],
 "url": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-155234"
+],
+"cvss": 8.1,
+"epss": 0.00305,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-155234",
+"last_seen": "2026-12-29",
+"published": "2026-12-27T06:18:06Z",
+"reasons": [
+"CVSS 8.1",
+"matches Microsoft Entra ID (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The SSO for Entra ID WordPress plugin before 4.0.0 does not verify that the email address returned by Microsoft Graph for the signed-in Entra ID user belongs to a domain verified in that user's tenant before matching it to a WordPress account and logging the visitor in. On sites configured with a…",
+"title": "CVE-2026-155234: The SSO for Entra ID WordPress plugin before 4.0.0 does not verify that the email address returned by Microsoft Graph for the signed-in…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155234",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Entra ID",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-154396"
+],
+"cvss": 8.4,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-154396",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T13:18:08Z",
+"reasons": [
+"CVSS 8.4",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Arbitrary Perl code execution vulnerability in Apache Perl. This issue affects Apache Perl: from 1.99_09 through 2.0.14. Users are recommended to upgrade to version 2.0.15, which fixes the issue.",
+"title": "CVE-2026-154396: Arbitrary Perl code execution vulnerability in Apache Perl. This issue affects Apache Perl: from 1.99_09 through 2.0.14. Users are…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154396",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-161184"
+],
+"cvss": 8.2,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-161184",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T18:19:54Z",
+"reasons": [
+"CVSS 8.2",
+"matches Linux kernel OpenSSH (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "sshd in OpenSSH before 10.7 sometimes allows ticket substitution attacks by man-in-the-middle attackers between the server and its KDC. This occurs because of a missing krb5_kuserok and use of the wrong principal for cache initialization.",
+"title": "CVE-2026-161184: sshd in OpenSSH before 10.7 sometimes allows ticket substitution attacks by man-in-the-middle attackers between the server and its KDC",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161184",
+"vendor_matches": [
+{
+"points": 2,
+"term": "OpenSSH",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-161200"
+],
+"cvss": 4.2,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-161200",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T19:18:44Z",
+"reasons": [
+"matches Linux kernel OpenSSH (Tier 2)",
+"topic: Kerberos"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "sshd in OpenSSH before 10.7 does not drop privileges after a krb5_cc_destroy that destroys a forwarded Kerberos ticket cache.",
+"title": "CVE-2026-161200: sshd in OpenSSH before 10.7 does not drop privileges after a krb5_cc_destroy that destroys a forwarded Kerberos ticket cache.",
+"topic_hits": [
+"Kerberos"
+],
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161200",
+"vendor_matches": [
+{
+"points": 2,
+"term": "OpenSSH",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-160357"
+],
+"cvss": 9.3,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-160357",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T20:19:29Z",
+"reasons": [
+"CVSS 9.3",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The issue involves the HCP metadata query (MQE Search) interface. The vulnerability results from the combined exploitation of an authentication bypass and the Apache Solr CoreAdmin functionality, which may allow an unauthorized party to place and execute malicious files on the affected system…",
+"title": "CVE-2026-160357: The issue involves the HCP metadata query (MQE Search) interface",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160357",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-160616"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-160616",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T00:18:45Z",
+"reasons": [
+"CVSS 7.1",
+"matches PaperCut (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An external API in PaperCut MF/NG doesn’t enforce all permission checks. This can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
+"title": "CVE-2026-160616: An external API in PaperCut MF/NG doesn’t enforce all permission checks. This can allow an authenticated, non-privileged attacker with…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+"vendor_matches": [
+{
+"points": 2,
+"term": "PaperCut",
+"tier": 3,
+"vendor": "PaperCut"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-160617"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-160617",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T00:18:45Z",
+"reasons": [
+"CVSS 7.1",
+"matches PaperCut (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An external API in PaperCut MF uses an incomplete deny list to restrict which configuration values can be read, and applies it before the requested name is normalized. This allows an authenticated attacker with network access to the API from an allowed address to retrieve sensitive values.",
+"title": "CVE-2026-160617: An external API in PaperCut MF uses an incomplete deny list to restrict which configuration values can be read, and applies it before the…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160617",
+"vendor_matches": [
+{
+"points": 2,
+"term": "PaperCut",
+"tier": 3,
+"vendor": "PaperCut"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-160620"
+],
+"cvss": 9.2,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-160620",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T00:18:45Z",
+"reasons": [
+"CVSS 9.2",
+"matches PaperCut (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.",
+"title": "CVE-2026-160620: PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160620",
+"vendor_matches": [
+{
+"points": 2,
+"term": "PaperCut",
+"tier": 3,
+"vendor": "PaperCut"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-14800"
+],
+"cvss": 8.1,
+"epss": 0.00426,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2025-14800",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-29",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.1",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "themeisle Redirection for Contact Form 7. The Redirection for Contact Form 7 plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the 'move_file_to_upload' function in all versions up to, and including, 3.2.7. This makes it possible for unauthenticated…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-14800: redirection-for-contact-form7 redirection_for_contact_form_7 Unrestricted Upload of File with Dangerous Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14800"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-149358"
+],
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-149358",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": ".",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-149358:",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-161211"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-161211",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"topic: Docker",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "validator validator. The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-161211: External Control of File Name or Path",
+"topic_hits": [
+"Docker"
+],
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-110355"
+],
+"cvss": 9.2,
+"epss": 0.04833,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-110355",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-29",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.2",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "pirobase-imperia imperia CMS. In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request parameters directly into Imperia::SiteActive->process, where the TEMPLATE parameter can be used as an Imperia view template name. A crafted {SITE_ACTIVE} template value…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-110355: Improper Neutralization of Special Elements Used in a Template Engine",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110355"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-158844"
+],
+"epss": 0.00294,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-158844",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "GROWI, Inc. GROWI. A missing authorization vulnerability exists in GROWI. If this vulnerability is exploited, a user with a valid login session on the affected product may be able to remove the restrictions set by an administrator on the user's own account. As a result, the user may view or edit…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-158844: weseek growi Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158844"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-147790"
+],
+"epss": 0.00983,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-147790",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "wpdevteam Essential Addons for Elementor. The Essential Addons for Elementor – Popular Elementor Templates & Widgets plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'cart_item_data[i][name]' parameter in all versions up to, and including, 6.8.12 due to insufficient input…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-147790: WPDeveloper essential_addons_for_elementor Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147790"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-145723"
+],
+"cvss": 8.5,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-145723",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.5",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Systancia CyberElements Gate, CyberElements Cleanroom. Incorrect permission assignment vulnerability in Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A script owned by the zope user is executed with root privileges by a systemd service. An…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-145723: systancia cyberelements_cleanroom Execution with Unnecessary Privileges",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145723"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-160790"
+],
+"cvss": 8.7,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-160790",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-29",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.7",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "MIKO MikoPBX. MikoPBX through 2026.11.1 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes every occurrence of the document root from it with string.gsub, allowing the removal…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-160790: Improper Limitation of a Pathname to a Restricted Directory",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160790"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-145722"
+],
+"cvss": 10.0,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-145722",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 10.0",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Systancia CyberElements Gate, CyberElements Cleanroom. Local file inclusion in Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A remote attacker could exploit it in order to execute arbitrary commands on the server. When chained with…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-145722: systancia cyberelements_cleanroom Inclusion of Functionality from Untrusted Control Sphere",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145722"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-160777"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-160777",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-29",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Halo Service Solutions HaloPSA. HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-160777: Authentication Bypass Using an Alternate Path or Channel",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156050"
+],
+"epss": 0.00298,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "CVE-2026-156050",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-29",
+"published": "2026-12-27T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "wwbn avideo. WWBN AVideo before 29.11.0 contains a missing authorization vulnerability that allows unauthenticated attackers to read private playlist contents by passing a serie container ID to the program API. Attackers can request plugin/API/get.json.php with APIName=program and an enumerated…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-156050: wwbn avideo Authorization Bypass Through User-Controlled Key",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156050"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "e7917c8d8b0e7576cb92b5a5e304909bd4731c1aaabfa5b1f059d351be4e3036",
+"keyword_hits": [
+"zero-day"
+],
+"last_seen": "2026-12-29",
+"published": "2026-12-28T19:59:35Z",
+"reasons": [
+"zero-day"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+"title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+"url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "6c02ca1ec8ada9127389c1626e71b9ca5d1a14e071bc3a6c300e4efed60e84c5",
+"keyword_hits": [
+"0-day"
+],
+"last_seen": "2026-12-29",
+"published": "2026-12-28T17:00:39Z",
+"reasons": [
+"0-day"
+],
+"route": "digest",
+"score": 3,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started…",
+"title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+"url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "41ebf3bb2099bac97ba13fc3b8d82b813e6f53e2604875ed7d3810f154559286",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T16:04:50Z",
+"reasons": [
+"matches Microsoft Windows (Tier 2)",
+"topic: npm"
+],
+"route": "digest",
+"score": 4,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single…",
+"title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+"topic_hits": [
+"npm"
+],
+"url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Windows",
+"tier": 2,
+"vendor": "Microsoft"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "a17f3c4e2f458e0c18b8b96a92f85aef0a49e4b8d688d4624ed6a9d86374e24a",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T20:36:07Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Time to DeClaude",
+"url": "https://de-claude.net/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "02d6c344ab4461ab36dea3e22bd85679448cfe501084555ac41497ed289bf859",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T20:16:25Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Linux man-pages are no longer maintained due to lack of funding",
+"url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "49163ac1425bedcf0a7833c3ad24ab1e8b69703b759aa0650c8ebb3146f1becb",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T20:36:56Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Check if Claude's trojan ran on your device",
+"url": "https://github.com/LayoutXML/Umber-Finch-check",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "7e72f3a375f10067a2639faeaf90a011cf5d6530281921b9889d27ba520a72af",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T20:39:57Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Fraude – Anthropic Wall of Shame",
+"url": "https://edison-land.github.io/fraude/?lang=en",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "f98df95909936b885762d5f70ab3f17f99581f8ef14c82f615d53b314af992f1",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T16:52:49Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Claymation with Three.js",
+"url": "https://github.com/fournarin/claymation",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "96210fe416a0a6c9db4081d58c26858888b6d878c07a4ee57a0039c39a55928b",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T17:00:54Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Major breach of Ansible's official registry",
+"url": "https://lava.security/blog/ansible-galaxy-compromise",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "339e2a1b2e65e31b57add98d1c678b9b6d267799b099371d2404764420a66788",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T13:41:43Z",
+"reasons": [
+"matches Linux kernel OpenSSH (Tier 2)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "OpenSSH 10.7",
+"url": "https://www.openssh.org/releasenotes.html",
+"vendor_matches": [
+{
+"points": 2,
+"term": "OpenSSH",
+"tier": 2,
+"vendor": "Linux kernel"
+}
+],
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-29T00:38:56Z",
+"id": "174aae3fd9beac9fef09a8b711ec7c0dcc6e53aa6c696fe24d20abaaf0fa52d0",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T07:39:31Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "US launches airstrikes on Cuba",
+"url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+"weight": 3
 }
 ]
