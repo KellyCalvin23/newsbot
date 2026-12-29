@@ -1,1 +1,823 @@
-[]
+[
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-151692"
+],
+"cvss": 7.5,
+"epss": 0.00261,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "CVE-2026-151692",
+"last_seen": "2026-12-29",
+"published": "2026-12-22T12:19:20Z",
+"reasons": [
+"CVSS 7.5",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Improper Input Validation vulnerability in Apache NimBLE controller in the central role. The controller answered an LL_PAUSE_ENC_RSP PDU that it did not request and, during key refresh, accepted other PDUs after LL_PAUSE_ENC_RSP was received, which could schedule an encryption restart while no…",
+"title": "CVE-2026-151692: Improper Input Validation vulnerability in Apache NimBLE controller in the central role. The controller answered an LL_PAUSE_ENC_RSP PDU…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151692",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-139910"
+],
+"cvss": 7.8,
+"epss": 0.00218,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "CVE-2026-139910",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T11:18:07Z",
+"reasons": [
+"CVSS 7.8",
+"matches Apache (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Apache Karaf registers a number of Gogo shell \"POSIX\" and built-in commands (cat, grep, sort, head, tail, wc, less, ls, tac, source and history) in the shell command scope. These commands have no entry in the shipped command ACL (etc/org.apache.karaf.command.acl.shell.cfg), and Karaf's command RBAC…",
+"title": "CVE-2026-139910: Apache Karaf registers a number of Gogo shell \"POSIX\" and built-in commands…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139910",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Apache",
+"tier": 2,
+"vendor": "Apache"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-82515"
+],
+"cvss": 9.8,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "CVE-2026-82515",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T14:19:58Z",
+"reasons": [
+"CVSS 9.8",
+"matches MCP server (Tier 3)"
+],
+"route": "digest",
+"score": 6,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing authentication vulnerability in its HTTP transport, which binds to all interfaces by default and mints MCP sessions without any credential, combined with registry tools that pass a caller-supplied provider value…",
+"title": "CVE-2026-82515: Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing authentication vulnerability in its HTTP transport…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82515",
+"vendor_matches": [
+{
+"points": 2,
+"term": "MCP server",
+"tier": 3,
+"vendor": "MCP server"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-6460"
+],
+"cvss": 8.8,
+"epss": 0.00635,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "CVE-2026-6460",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "postgresql postgresql. Type confusion in PostgreSQL allows an object creator to execute arbitrary code as the operating system user running the database, via ALTER ... SET DATA TYPE primarily. Other DDL attack routes exist, such as \"ALTER TABLE ... ADD COLUMN; ROLLBACK; ALTER TABLE ... ADD COLUMN\"…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-6460: postgresql postgresql Access of Resource Using Incompatible Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6460"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-137121"
+],
+"epss": 0.00668,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "CVE-2026-137121",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "techlabpro1 Testimonial – Testimonial Slider and Showcase Plugin. The Testimonial – Testimonial Slider and Showcase Plugin plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'tss_testimonial' parameter in all versions up to, and including, 3.0.4 due to insufficient input…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-137121: radiustheme testimonial_slider_and_showcase Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137121"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 2,
+"cve_ids": [
+"CVE-2026-139821"
+],
+"cvss": 8.7,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "CVE-2026-139821",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.7",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"NVD",
+"VulnCheck KEV"
+],
+"summary": "Public Knowledge Project Open Preprint Systems. Public Knowledge ProjectOpen Journal Systems (OJS), Open Monograph Press (OMP) and Open Preprint Systems (OPS) are vulnerable to incorrect privilege assignment in the \"Create New Reviewer\" functionality. The user group identifier (userGroupId)…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-139821: public_knowledge_project open_journal_systems Incorrect Privilege Assignment",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139821"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-144079"
+],
+"epss": 0.00387,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "CVE-2026-144079",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Mamunur Rashid Testimonial Slider. Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Testimonial Slider testimonial-slider-and-showcase allows Stored XSS.This issue affects Testimonial Slider: from n/a before 3.0.5.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-144079: radiustheme testimonial_slider_and_showcase Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144079"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156569"
+],
+"epss": 0.09284,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "CVE-2026-156569",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-29",
+"published": "2026-12-29T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Webmin Webmin. Webmin through 2.680 contains an authentication bypass vulnerability in miniserv's full PAM conversation login that allows unauthenticated attackers to forge successful logins via whitespace field injection. Attackers can insert spaces and extra fields into the Host header or…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-156569: Webmin Webmin Improper Authentication",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156569"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-113491"
+],
+"epss": 0.00242,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "CVE-2026-113491",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "AyeCode GeoDirectory. The GeoDirectory WordPress plugin before 2.8.194 does not validate a user-supplied image URL before using it as a local file path when saving a front-end listing, allowing users with Subscriber-level access and above to read files from outside the web root and to delete files…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-113491: ayecode geodirectory Improper Limitation of a Pathname to a Restricted Directory",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113491"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-118058"
+],
+"epss": 0.00707,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "CVE-2026-118058",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "techlabpro1 Testimonial – Testimonial Slider and Showcase Plugin. The Testimonial – Testimonial Slider and Showcase Plugin plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'tss_testimonial' parameter in all versions up to, and including, 3.0.4 due to insufficient…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-118058: radiustheme testimonial_slider_and_showcase Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118058"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-111058"
+],
+"epss": 0.00523,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "CVE-2026-111058",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "mljar Mercury. Mercury is a Python framework for sharing Jupyter notebooks as web applications and dashboards. Prior to 3.2.6, default tokenless deployments allow anonymous clients to create Jupyter kernels and send execute_request messages containing arbitrary Python. The endpoint blocklist does…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-111058: Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111058"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "aaf4616a10f2f42d7d21abd512cb770512e32b9b76e73678d7b679b774e1ce75",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T09:16:32Z",
+"reasons": [
+"matches SonicWall (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+"title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+"url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+"vendor_matches": [
+{
+"points": 3,
+"term": "SonicWall",
+"tier": 1,
+"vendor": "SonicWall"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "084bb4a59f51ff1ba2f69c020b7be9b6ea776bc9b676108fd6816e4b0f21150f",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T08:14:58Z",
+"reasons": [
+"matches Citrix (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "BleepingComputer",
+"source_type": "rss",
+"sources": [
+"BleepingComputer"
+],
+"summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+"title": "Citrix discloses breach, urges customers to rotate credentials",
+"url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Citrix",
+"tier": 1,
+"vendor": "Citrix"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "136a94f2c0f3948e52268b741fa463d98acd750fb8d0d3bc8a09b85eb33fc6ba",
+"keyword_hits": [
+"remote code execution",
+"unauthenticated"
+],
+"last_seen": "2026-12-29",
+"published": "2026-12-29T12:31:15Z",
+"reasons": [
+"remote code execution"
+],
+"route": "digest",
+"score": 3,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier…",
+"title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+"url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "7cf0a402f8c78be8d4257cab4e5c4a92a963be8ad46c9cb28aa26bbb999f3ba3",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T12:03:05Z",
+"reasons": [
+"matches SonicWall (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "The Hacker News",
+"source_type": "rss",
+"sources": [
+"The Hacker News"
+],
+"summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV)…",
+"title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+"url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+"vendor_matches": [
+{
+"points": 3,
+"term": "SonicWall",
+"tier": 1,
+"vendor": "SonicWall"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "961c6b40cdd0cb543bde581d5a264d14920095afe0984fd051f1aede9753d37d",
+"keyword_hits": [
+"zero-day"
+],
+"last_seen": "2026-12-29",
+"published": "2026-12-29T13:00:19Z",
+"reasons": [
+"zero-day"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
+"title": "Red Hat Investigating Ansible Galaxy Hack",
+"url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "3e756c2d18727938df7157e00a451becfdadd9efe229d2c8fff6615dd5a6a0e5",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T10:50:00Z",
+"reasons": [
+"matches Citrix (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
+"title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+"url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Citrix",
+"tier": 1,
+"vendor": "Citrix"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "3cf66e4404afc2b9c12c841b105feb15c23b7ce3fa7261f69c4cf01fb9ee394c",
+"keyword_hits": [
+"zero-day"
+],
+"last_seen": "2026-12-29",
+"published": "2026-12-29T10:25:43Z",
+"reasons": [
+"zero-day"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
+"title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+"url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "87aa19219c36d97f478ba7999369a14e5b3af3f41c27b832d9f9982d823da7b0",
+"keyword_hits": [
+"remote code execution"
+],
+"last_seen": "2026-12-29",
+"published": "2026-12-29T08:42:00Z",
+"reasons": [
+"remote code execution",
+"matches PaperCut (Tier 3)"
+],
+"route": "digest",
+"score": 5,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+"title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+"url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "PaperCut",
+"tier": 3,
+"vendor": "PaperCut"
+}
+]
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "bd2f794ae0a58c80eac2e541cab22fdcae71b958ccef69c8e12398b68ab0025c",
+"keyword_hits": [
+"ransomware"
+],
+"last_seen": "2026-12-29",
+"published": "2026-12-29T08:22:46Z",
+"reasons": [
+"ransomware"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+"title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+"url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "ad2b590550e691e7a2dba653759177d8b96a4e4bfcf25743921199042b9048b0",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T13:30:00Z",
+"reasons": [
+"matches Citrix (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "The Record",
+"source_type": "rss",
+"sources": [
+"The Record"
+],
+"summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
+"title": "Citrix says breach exposed customers’ device management credentials",
+"url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+"vendor_matches": [
+{
+"points": 3,
+"term": "Citrix",
+"tier": 1,
+"vendor": "Citrix"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "93e052fd8704d8c3353ad3d370087e983a82386b1c3a357204f8ac49f3d3ca04",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T14:16:35Z",
+"reasons": [
+"matches Google (Tier 2)",
+"source weight +3"
+],
+"route": "digest",
+"score": 5,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+"url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+],
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "be0744af7837e0972835b06d7385cb2cb5c14345224bd371bb2bfa98c02b03f8",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T11:37:46Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+"url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "c0f3229f639a2fb29ba60f68f0141a65e179a9bb3c9caf25f7af291cbcd08277",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T01:30:04Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "OpenRouter for Uncensored Models",
+"url": "https://openuncensored.com",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 2,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "b7b0080ce1f3c5e7054dcf0b36aee8e38d812c995266bdb2258ab688d71b103d",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T11:12:53Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News",
+"The Verge"
+],
+"summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable…",
+"tags": [
+"hn"
+],
+"title": "Anthropic removes Claude feature that silently scanned your devices",
+"url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "ecb031323e13d9fb510b858c51b96940d397b25508617dc848f20cf9eb646c3a",
+"last_seen": "2026-12-29",
+"published": "2026-12-28T22:13:22Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "The recovery of the Morris Worm's original source code, after 38 years",
+"url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "8f6442948aaa73452fcff047c90c3a2441287af1b35fbe779fc95ab762f3b380",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T01:13:50Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Humane",
+"url": "https://www.yanirnulman.com/humane",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "e0a5846931fd26190feff51669a373015d9f8770533bafe6e54e389faf703f72",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T14:39:27Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "South Africa's fast-bowling duo of Anrich Nortje and Kagiso Rabada led South Africa to victory in Centurion.",
+"title": "South Africa beat England by 191 runs in second Test to level the series",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-29T15:58:55Z",
+"id": "2eb4d6f9dbaa6a6f325bde23328894c3b341005e67f127b920c5613e0e5135a5",
+"last_seen": "2026-12-29",
+"published": "2026-12-29T10:03:12Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "New EU rules demand proof of where cocoa was grown but do not require farmers to be paid for providing it.",
+"title": "Africa’s cocoa farmers should not foot Europe’s green bill",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
+"weight": 1
+}
+]
