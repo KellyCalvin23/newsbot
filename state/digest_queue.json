@@ -2572,5 +2572,472 @@
 ],
 "url": "https://allafrica.com/stories/202612290504.html",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-159620"
+],
+"first_seen": "2026-12-30T09:56:29Z",
+"id": "CVE-2026-159620",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-30",
+"published": "2026-12-30T06:18:12Z",
+"reasons": [
+"unauthenticated",
+"matches WordPress Core (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The MotoPress Appointment Booking WordPress plugin before 2.4.13 does not restrict a WordPress core post status to its own records when registering it, making it public for the whole site and allowing unauthenticated users to read posts and pages that are pending review.",
+"title": "CVE-2026-159620: The MotoPress Appointment Booking WordPress plugin before 2.4.13 does not restrict a WordPress core post status to its own records when…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159620",
+"vendor_matches": [
+{
+"points": 2,
+"term": "WordPress Core",
+"tier": 2,
+"vendor": "WordPress Core"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-159692"
+],
+"first_seen": "2026-12-30T09:56:29Z",
+"id": "CVE-2026-159692",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-30",
+"published": "2026-12-30T06:18:12Z",
+"reasons": [
+"unauthenticated",
+"matches WordPress Core (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "The MotoPress Hotel Booking WordPress plugin before 6.6.0 does not use a unique name for one of its booking statuses and overrides a WordPress core post status with a public one, allowing unauthenticated users to read posts and pages that are still pending review.",
+"title": "CVE-2026-159692: The MotoPress Hotel Booking WordPress plugin before 6.6.0 does not use a unique name for one of its booking statuses and overrides a…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159692",
+"vendor_matches": [
+{
+"points": 2,
+"term": "WordPress Core",
+"tier": 2,
+"vendor": "WordPress Core"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-162358"
+],
+"cvss": 7.8,
+"first_seen": "2026-12-30T09:56:29Z",
+"id": "CVE-2026-162358",
+"last_seen": "2026-12-30",
+"published": "2026-12-30T09:18:22Z",
+"reasons": [
+"CVSS 7.8",
+"matches Ubiquiti UniFi (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A malicious actor with local access and low privileges could exploit an Incorrect Ownership Assignment vulnerability found in UniFi OS to escalate privileges on the host device.",
+"title": "CVE-2026-162358: A malicious actor with local access and low privileges could exploit an Incorrect Ownership Assignment vulnerability found in UniFi OS to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162358",
+"vendor_matches": [
+{
+"points": 3,
+"term": "UniFi",
+"tier": 1,
+"vendor": "Ubiquiti"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-162359"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-30T09:56:29Z",
+"id": "CVE-2026-162359",
+"last_seen": "2026-12-30",
+"published": "2026-12-30T09:18:22Z",
+"reasons": [
+"CVSS 7.1",
+"matches Ubiquiti UniFi (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to make unauthorized changes to user accounts.",
+"title": "CVE-2026-162359: A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162359",
+"vendor_matches": [
+{
+"points": 3,
+"term": "UniFi",
+"tier": 1,
+"vendor": "Ubiquiti"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-162360"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-30T09:56:29Z",
+"id": "CVE-2026-162360",
+"last_seen": "2026-12-30",
+"published": "2026-12-30T09:18:22Z",
+"reasons": [
+"CVSS 7.1",
+"matches Ubiquiti UniFi (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to make unauthorized changes to the Directory configuration and disrupt Directory services.",
+"title": "CVE-2026-162360: A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162360",
+"vendor_matches": [
+{
+"points": 3,
+"term": "UniFi",
+"tier": 1,
+"vendor": "Ubiquiti"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-162361"
+],
+"cvss": 7.1,
+"first_seen": "2026-12-30T09:56:29Z",
+"id": "CVE-2026-162361",
+"last_seen": "2026-12-30",
+"published": "2026-12-30T09:18:22Z",
+"reasons": [
+"CVSS 7.1",
+"matches Ubiquiti UniFi (Tier 1)"
+],
+"route": "digest",
+"score": 5,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to perform unauthorized restore operations and disrupt Directory services.",
+"title": "CVE-2026-162361: A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162361",
+"vendor_matches": [
+{
+"points": 3,
+"term": "UniFi",
+"tier": 1,
+"vendor": "Ubiquiti"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-162362"
+],
+"cvss": 6.7,
+"first_seen": "2026-12-30T09:56:29Z",
+"id": "CVE-2026-162362",
+"last_seen": "2026-12-30",
+"published": "2026-12-30T09:18:22Z",
+"reasons": [
+"matches Ubiquiti UniFi (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A malicious actor with local access and high privileges could exploit an Incomplete Cleanup vulnerability found in certain devices running UniFi OS to retain privileged access to the device after a factory reset or firmware recovery.",
+"title": "CVE-2026-162362: A malicious actor with local access and high privileges could exploit an Incomplete Cleanup vulnerability found in certain devices running…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162362",
+"vendor_matches": [
+{
+"points": 3,
+"term": "UniFi",
+"tier": 1,
+"vendor": "Ubiquiti"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-162363"
+],
+"cvss": 6.5,
+"first_seen": "2026-12-30T09:56:29Z",
+"id": "CVE-2026-162363",
+"last_seen": "2026-12-30",
+"published": "2026-12-30T09:18:22Z",
+"reasons": [
+"matches Ubiquiti UniFi (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A malicious actor with access to the network and low privileges could exploit an authenticated SQL Injection vulnerability found in UniFi OS to obtain sensitive information.",
+"title": "CVE-2026-162363: A malicious actor with access to the network and low privileges could exploit an authenticated SQL Injection vulnerability found in UniFi…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162363",
+"vendor_matches": [
+{
+"points": 3,
+"term": "UniFi",
+"tier": 1,
+"vendor": "Ubiquiti"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-162364"
+],
+"cvss": 5.4,
+"first_seen": "2026-12-30T09:56:29Z",
+"id": "CVE-2026-162364",
+"last_seen": "2026-12-30",
+"published": "2026-12-30T09:18:23Z",
+"reasons": [
+"matches Ubiquiti UniFi (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to retain privileges after access should have been revoked.",
+"title": "CVE-2026-162364: A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to…",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162364",
+"vendor_matches": [
+{
+"points": 3,
+"term": "UniFi",
+"tier": 1,
+"vendor": "Ubiquiti"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2025-60787"
+],
+"cvss": 7.2,
+"epss": 0.29574,
+"first_seen": "2026-12-30T09:56:29Z",
+"id": "CVE-2025-60787",
+"last_seen": "2026-12-30",
+"published": "2026-12-29T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.2",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "motioneye_project motioneye. MotionEye v0.43.1b4 and before is vulnerable to OS Command Injection in configuration parameters such as image_file_name. Unsanitized user input is written to Motion configuration files, allowing remote authenticated attackers with admin access to achieve code execution…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2025-60787: motioneye_project motioneye Improper Input Validation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-60787"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2022-4375"
+],
+"cvss": 9.8,
+"epss": 0.04391,
+"first_seen": "2026-12-30T09:56:29Z",
+"id": "CVE-2022-4375",
+"last_seen": "2026-12-30",
+"published": "2026-12-29T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "mingsoft mcms. A vulnerability was found in Mingsoft MCMS up to 5.2.9. It has been classified as critical. Affected is an unknown function of the file /cms/category/list. The manipulation of the argument sqlWhere leads to sql injection. It is possible to launch the attack remotely. The exploit has…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2022-4375: mingsoft mcms Improper Neutralization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2022-4375"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-30T09:56:29Z",
+"id": "cf57e19e195af881e53bb501352f702f2ae0bb96d117c66a44f7125e61b07177",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2026-12-30",
+"published": "2026-12-30T07:23:20Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+"title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+"url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-30T09:56:29Z",
+"id": "b3e3237746485154cb96d3b3aeb2cc85e47941daec5f57b8e560a97290073ea7",
+"last_seen": "2026-12-30",
+"published": "2026-12-30T04:39:27Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+"url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-30T09:56:29Z",
+"id": "97381daa9fec328a57fce7fd8c68ef225a4de300aa7913a9af26e58f1216b4e2",
+"last_seen": "2026-12-30",
+"published": "2026-12-29T17:06:32Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+"url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+"weight": 3
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-30T09:56:29Z",
+"id": "0a49d011fe4bf000387f27a27f2cf56187ce2526f0b041b871cb0ed9817da4db",
+"last_seen": "2026-12-30",
+"published": "2026-12-30T07:24:08Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that",
+"title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
+"url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
+"weight": 1
 }
 ]
