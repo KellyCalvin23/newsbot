@@ -2537,5 +2537,293 @@
 ],
 "url": "https://allafrica.com/stories/202612300396.html",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-162908"
+],
+"cvss": 8.5,
+"first_seen": "2026-12-31T03:35:15Z",
+"id": "CVE-2026-162908",
+"last_seen": "2026-12-31",
+"published": "2026-12-31T03:18:14Z",
+"reasons": [
+"CVSS 8.5",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Weaviate before 1.39.3 does not validate the apiEndpoint setting of the text2vec-google, multi2vec-google, and generative-google modules. The value is used directly as the host of outbound Vertex AI / Gemini requests, and the operator's Google credential is attached unconditionally as a bearer…",
+"title": "CVE-2026-162908: Weaviate before 1.39.3 does not validate the apiEndpoint setting of the text2vec-google, multi2vec-google, and generative-google modules",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162908",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-126805"
+],
+"cvss": 8.6,
+"epss": 0.00587,
+"first_seen": "2026-12-31T03:35:15Z",
+"id": "CVE-2026-126805",
+"last_seen": "2026-12-31",
+"published": "2026-12-31T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.6",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "wwbn avideo. WWBN AVideo before 29.8.0 contains an incorrect authorization vulnerability that allows delegated Videos Admin users to obtain video_id_hash values bound to any video owner via encoder endpoints like aVideoEncoderStatus.json.php. Attackers can request the hash for an…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-126805: wwbn avideo Incorrect Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126805"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-145028"
+],
+"cvss": 8.7,
+"epss": 0.00828,
+"first_seen": "2026-12-31T03:35:15Z",
+"id": "CVE-2026-145028",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-31",
+"published": "2026-12-31T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.7",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "wwbn avideo. WWBN AVideo before 29.9.0 contains a missing authorization vulnerability in the public Roku feed (feed/index.php?roku=1) that allows unauthenticated attackers to bypass video password protection. Attackers can read the feed, where rowToRoku() emits direct source URLs for…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-145028: wwbn avideo Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145028"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-149411"
+],
+"cvss": 9.2,
+"epss": 0.00558,
+"first_seen": "2026-12-31T03:35:15Z",
+"id": "CVE-2026-149411",
+"last_seen": "2026-12-31",
+"published": "2026-12-31T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.2",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "wwbn avideo. WWBN AVideo from 29.1.0 before 29.10.0 contains an incomplete fix in the Meet plugin's uploadRecordedVideo.json.php endpoint, which starts an HTTP session and assigns the user selected by the uploaded filename to $_SESSION['user']. Attackers holding the Meet shared secret can upload a…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-149411: wwbn avideo Improper Authentication",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149411"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-63189"
+],
+"epss": 0.01883,
+"first_seen": "2026-12-31T03:35:15Z",
+"id": "CVE-2026-63189",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-31",
+"published": "2026-12-30T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "n4ze3m Dialoqbase. Dialoqbase is an application for creating chatbots. Prior to 1.11.5, the unauthenticated GET /api/v1/view/* route in server/src/routes/api/v1/view/root.ts resolves its attacker-controlled wildcard path without normalization or containment, allowing traversal outside the intended…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-63189: Improper Limitation of a Pathname to a Restricted Directory",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63189"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-31T03:35:15Z",
+"id": "1c82633517ee86e318589c07713e17cc1f08d995de82d0be8e0b66937e614610",
+"last_seen": "2026-12-31",
+"published": "2026-12-30T22:47:32Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "NIST – Cryptographic Algorithm Transitions",
+"url": "https://csrc.nist.gov/projects/crypto-transitions",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-31T03:35:15Z",
+"id": "4f8d70dc8e326a1ff63025917c5992d8ca6c8d3d7781eb2b76815b787c14ff93",
+"last_seen": "2026-12-31",
+"published": "2026-12-30T17:21:28Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Down the USB-C rabbit hole",
+"url": "https://chuck.is/usb-c/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-31T03:35:15Z",
+"id": "c7c75d0ad02d8e2b1520f48ccdd0bbc658618f260669c02da6d315f14f1650bb",
+"last_seen": "2026-12-31",
+"published": "2026-12-30T20:12:23Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "RSS is the modern web at a more sensible pace",
+"url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+"weight": 3
+},
+{
+"big_story_hits": [
+"ceasefire"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-31T03:35:15Z",
+"id": "f175fe36bea70c5a1bf7ddcb692effd0fbb8a905fb992054bc7b8c5eb7e16f25",
+"last_seen": "2026-12-31",
+"published": "2026-12-31T02:25:41Z",
+"reasons": [
+"big story: ceasefire",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "Al Jazeera",
+"source_type": "rss",
+"sources": [
+"Al Jazeera"
+],
+"summary": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+"title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-31T03:35:15Z",
+"id": "a85647b36c26c4ab2189f16721f36838e4ed11f2fcd826274fcee969d3ec80b5",
+"last_seen": "2026-12-31",
+"published": "2026-12-31T00:59:41Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda Battle Group VIII (RWABG VIII) and Rwanda Level 2+ Hospital XI, serving under the United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic (MINUSCA), were awarded United Nations medals in recognition of their dedication and contribution to…",
+"title": "Rwandan Peacekeepers in CAR Awarded UN Medals",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612310001.html",
+"weight": 1
 }
 ]
