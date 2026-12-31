@@ -2825,5 +2825,318 @@
 ],
 "url": "https://allafrica.com/stories/202612310001.html",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-69264"
+],
+"cvss": 9.8,
+"epss": 0.01161,
+"first_seen": "2026-12-31T11:30:02Z",
+"id": "CVE-2026-69264",
+"last_seen": "2026-12-31",
+"published": "2026-12-31T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "FlowiseAI Flowise. Prior to 3.1.3, Flowise CSVAgent interpolates an attacker-controlled segment of the csvFile data URI directly into a Python source-code template that is then executed by Pyodide. Because Pyodide is loaded with the default js bridge to globalThis, which on Node.js exposes eval and…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-69264: FlowiseAI Flowise Improper Control of Generation of Code",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-69264"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-145051"
+],
+"cvss": 9.8,
+"epss": 0.01154,
+"first_seen": "2026-12-31T11:30:02Z",
+"id": "CVE-2026-145051",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-31",
+"published": "2026-12-31T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "wwbn avideo. WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that allows unauthenticated attackers to log in as any account by matching usernames on the configured WordPress site. Attackers holding a WordPress account with the victim's username…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-145051: wwbn avideo Improper Authentication",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145051"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150654"
+],
+"cvss": 8.2,
+"epss": 0.00508,
+"first_seen": "2026-12-31T11:30:02Z",
+"id": "CVE-2026-150654",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2026-12-31",
+"published": "2026-12-31T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 8.2",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "wwbn avideo. WWBN AVideo through 29.20.1 contains a missing authorization vulnerability in its shipped NGINX configuration that allows unauthenticated attackers to access password-protected live streams by requesting /live HLS resources directly. Attackers who know a stream path can download the…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-150654: wwbn avideo Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150654"
+},
+{
+"category": "security",
+"coverage_count": 1,
+"first_seen": "2026-12-31T11:30:02Z",
+"id": "ae7decbc15694d2b0eafa014aa4bf726d17f31828f30cd8f9908a832671b10d9",
+"keyword_hits": [
+"zero-day"
+],
+"last_seen": "2026-12-31",
+"published": "2026-12-31T10:47:21Z",
+"reasons": [
+"zero-day",
+"matches Google (Tier 2)"
+],
+"route": "digest",
+"score": 5,
+"source": "SecurityWeek",
+"source_type": "rss",
+"sources": [
+"SecurityWeek"
+],
+"summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on…",
+"title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+"url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Google",
+"tier": 2,
+"vendor": "Google"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-31T11:30:02Z",
+"id": "4bbe45586c8b0de9d69dea8042d676465541793f80f7b513caa099778c9c73d3",
+"last_seen": "2026-12-31",
+"published": "2026-12-31T08:50:46Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Claude Sift Beacon Evidence",
+"url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2026-12-31T11:30:02Z",
+"id": "f940be347cffad15743b73338f70ff05f327014f92279e05043f9e2be838ae45",
+"last_seen": "2026-12-31",
+"published": "2026-12-30T16:38:42Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Vegetables are now half as nutritious than 60 years ago?",
+"url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-31T11:30:02Z",
+"id": "11b73075cd8d50b931919dfb8f4f687617d8e35cb203c34bca6cb739839e87ab",
+"last_seen": "2026-12-31",
+"published": "2026-12-31T07:10:11Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[allAfrica] U.S. President Donald Trump has signed an order removing South Africa and Rwanda from the African Growth and Opportunity Act (AGOA), ending their duty-free access to the US market from 1 January 2027.",
+"title": "Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact",
+"topic_hits": [
+"Rwanda",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202612310203.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-31T11:30:02Z",
+"id": "8b9e2fe5c67dd39bd869521a234d5155cbe5018ef9ba238314d55436b604c11e",
+"last_seen": "2026-12-31",
+"published": "2026-12-31T05:20:50Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] President Paul Kagame has thanked members of the Rwanda Defence Force (RDF) and other security organs for their dedication to protecting the country's security and sovereignty throughout 2026.",
+"title": "Kagame Commends Security Forces for Safeguarding National Sovereignty in 2026",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612310124.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-31T11:30:02Z",
+"id": "ae5b8182549c59446aed96b7f36bd2423116e2a4b1d47cd7c1f471cf3884efb0",
+"last_seen": "2026-12-31",
+"published": "2026-12-31T05:20:47Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] After 1994, Rwanda needed constitutional reforms to replace a broken legal and political order with a framework that would promote national unity, power-sharing, transitional justice and the rebuilding of institutions. This process eventually led to the adoption of the 2003…",
+"title": "How Rwanda Brought Citizens Into the Constitution-Making Process After 1994",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612310121.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-31T11:30:02Z",
+"id": "017fd5abe4468a22178c5ce9b889115a54a143fc14955b5d4d803b2b5d4e6e1f",
+"last_seen": "2026-12-31",
+"published": "2026-12-31T05:20:41Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] 2026 has been a year of renewed efforts to bring Genocide fugitives to justice, faster court proceedings and the growing use of alternative dispute resolution in Rwanda's justice sector.",
+"title": "2026 in Justice - a Year of Genocide Prosecutions, Prison Decongestion, Reforms",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612310115.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2026-12-31T11:30:02Z",
+"id": "521d8e81fef1b4ed2e90000b09492016505cb8777e4e910253aefc0b174a7a22",
+"last_seen": "2026-12-31",
+"published": "2026-12-31T05:20:40Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Former Bugesera District Mayor Richard Mutabazi and former Etincelles FC vice-president Kizito Safari have emerged as potential contenders for the Rwanda Football Federation (FERWAFA) presidency, sources have told Times Sport.",
+"title": "Former Bugesera Mayor Mutabazi, Safari Eye FERWAFA Top Job - Reports",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202612310114.html",
+"weight": 1
 }
 ]
