@@ -1,1 +1,282 @@
-[]
+[
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2027-1980"
+],
+"cvss": 8.1,
+"first_seen": "2027-01-01T15:52:48Z",
+"id": "CVE-2027-1980",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T10:17:26Z",
+"reasons": [
+"CVSS 8.1",
+"matches Cloudflare (Tier 3)"
+],
+"route": "digest",
+"score": 4,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "Postiz uploads large media files to Cloudflare R2 in parts. The browser asks the backend to start an upload, to sign each part and to complete or cancel the upload. The backend took the file name, the upload identifier and the part number of these requests as sent and did not check that they were…",
+"title": "CVE-2027-1980: Postiz uploads large media files to Cloudflare R2 in parts",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2027-1980",
+"vendor_matches": [
+{
+"points": 2,
+"term": "Cloudflare",
+"tier": 3,
+"vendor": "Cloudflare"
+}
+]
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2023-2780"
+],
+"cvss": 9.8,
+"epss": 0.06311,
+"first_seen": "2027-01-01T15:52:48Z",
+"id": "CVE-2023-2780",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "lfprojects MLflow. Path Traversal: '\\..\\filename' in GitHub repository mlflow/mlflow prior to 2.3.1.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2023-2780: lfprojects MLflow Path Traversal: '\\..\\filename'",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2023-2780"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-45829"
+],
+"cvss": 10.0,
+"epss": 0.21939,
+"first_seen": "2027-01-01T15:52:48Z",
+"id": "CVE-2026-45829",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 10.0",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "trychroma chromadb. A pre-authentication, code injection vulnerability in version 1.0.0 or later of the ChromaDB Python project allows an unauthenticated attacker to run arbitrary code on the server by sending a malicious model repository and trust_remote_code set to true in the…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-45829: trychroma chromadb Improper Control of Generation of Code",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45829"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-42697"
+],
+"cvss": 7.1,
+"epss": 0.00175,
+"first_seen": "2027-01-01T15:52:48Z",
+"id": "CVE-2026-42697",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.1",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Inisev Social Share Icons & Social Share Buttons. Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Inisev Social Share Icons & Social Share Buttons ultimate-social-media-plus allows Reflected XSS.This issue affects Social Share Icons & Social…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-42697: socialsharepro social_share_icons_social_share_buttons Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42697"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-01T15:52:48Z",
+"id": "909f5227281f323b5039846a4252ff2e65be8ec4a93540d9baf007c2b998fa4a",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T12:46:10Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "localhost has automatic subdomains",
+"url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-01T15:52:48Z",
+"id": "0973b29fd24a16a687248a41c72ec3898976c53c1aff7c189aa60265e86a7f12",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T07:21:10Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+"url": "https://github.com/openai/codex/issues/71902",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-01T15:52:48Z",
+"id": "b091b03af6fae652af68f8d09273a8dd6c7936fbe57aed6c67d813a191906830",
+"last_seen": "2027-01-01",
+"published": "2026-12-31T19:19:02Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+"url": "https://thelastshelf.org/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-01T15:52:48Z",
+"id": "ac1541914fcca2dc14433be1bedf42c36123559aaddd4deb96776e9333c6687d",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T05:54:22Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+"url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2027-01-01T15:52:48Z",
+"id": "fb49e03a7125dc27b53477791c84adbf20e2dc707155b8db91eb792bd4bb1345",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T07:10:47Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] Rwanda introduced several short-term and long-term measures in 2026 to cushion consumers and businesses against rising international fuel prices caused by the US-Israel Vs Iran war and maintain adequate petroleum supplies.",
+"title": "How Rwanda Navigated 2026's Fuel Crisis",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202701010006.html",
+"weight": 1
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2027-01-01T15:52:48Z",
+"id": "7c0cd8f58faaeecce7490421a3dfe654c90653b7bd46015c3771621ad57db937",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T07:01:16Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[RFI] South Africa and Rwanda will lose preferential access to the US market from Friday under a decision signed by US President Donald Trump. Pretoria says it is confident it can weather the loss and has already begun expanding exports to other markets.",
+"title": "U.S. Ends Preferential Trade Access for South Africa and Rwanda From January",
+"topic_hits": [
+"Rwanda",
+"Africa"
+],
+"url": "https://allafrica.com/stories/202701010002.html",
+"weight": 1
+}
+]
