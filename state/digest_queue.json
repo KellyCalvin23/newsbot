@@ -525,5 +525,192 @@
 ],
 "url": "https://allafrica.com/stories/202612310383.html",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2024-10801"
+],
+"cvss": 9.8,
+"epss": 0.00853,
+"first_seen": "2027-01-01T00:15:22Z",
+"id": "CVE-2024-10801",
+"last_seen": "2027-01-01",
+"published": "2026-12-31T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "vanquish WordPress User Extra Fields. The WordPress User Extra Fields plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the ajax_manage_file_chunk_upload() function in all versions up to, and including, 16.5. This makes it possible for…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2024-10801: vanquish user_extra_fields Unrestricted Upload of File with Dangerous Type",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-10801"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-156573"
+],
+"cvss": 6.9,
+"epss": 0.00367,
+"first_seen": "2027-01-01T00:15:22Z",
+"id": "CVE-2026-156573",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2027-01-01",
+"published": "2026-12-31T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "FlowiseAI Flowise. Flowise through 3.1.4 contains a missing authorization vulnerability in the GET /api/v1/public-chatbotConfig/:id endpoint that returns chatflow data without checking isPublic. Unauthenticated attackers who know a non-public chatflow ID can retrieve its flowData node graph and…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-156573: FlowiseAI Flowise Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156573"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-01T00:15:22Z",
+"id": "32b53eb20ca53561ef8c07d8806f11a58f4e2b598c5d2ab88df590d60df1f378",
+"last_seen": "2027-01-01",
+"published": "2026-12-31T18:35:42Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "River-1-Base: 2.66T-parameter open-weight model",
+"url": "https://river.ai/river-1-base",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-01T00:15:22Z",
+"id": "5ba45fde35c7a79f20c31e92f8fe0cf7eb5beaedc038251d97108ae1361e23d0",
+"last_seen": "2027-01-01",
+"published": "2026-12-31T20:43:39Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Grok 5",
+"url": "https://spacexsi.com/news/grok-5",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-01T00:15:22Z",
+"id": "9dd3350a22f22053ab5814a2b2a729f45f1bbadeb7f49dc29fb82f67362b678f",
+"last_seen": "2027-01-01",
+"published": "2026-12-31T12:15:39Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Performance Prompts",
+"url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-01T00:15:22Z",
+"id": "f1b6bda2dc7429a4413d4a90e48f7dfdd58f86a124aca553a5cc795c4c0ec43b",
+"last_seen": "2027-01-01",
+"published": "2026-12-31T14:48:13Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+"url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+"weight": 3
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2027-01-01T00:15:22Z",
+"id": "5aaab976b427144a102b9589dc8e68d4abb9aa58ede5b20eda1d284289c7fda2",
+"last_seen": "2027-01-01",
+"published": "2026-12-31T22:01:34Z",
+"reasons": [
+"topic: Africa",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+"title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+"topic_hits": [
+"Africa"
+],
+"url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
+"weight": 1
 }
 ]
