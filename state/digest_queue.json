@@ -278,5 +278,635 @@
 ],
 "url": "https://allafrica.com/stories/202701010002.html",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2024-11150"
+],
+"cvss": 9.8,
+"epss": 0.01378,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "CVE-2024-11150",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "vanquish user_extra_fields. The WordPress User Extra Fields plugin for WordPress is vulnerable to arbitrary file deletion due to insufficient file path validation in the delete_tmp_uploaded_file() function in all versions up to, and including, 16.6. This makes it possible for unauthenticated…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2024-11150: vanquish user_extra_fields Improper Limitation of a Pathname to a Restricted Directory",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2024-11150"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-15090"
+],
+"cvss": 7.5,
+"epss": 0.0137,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "CVE-2026-15090",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 7.5",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "jackdewey Link Library. The Link Library plugin for WordPress is vulnerable to time-based SQL Injection via the 'link_url' parameter in all versions up to, and including, 7.9.2 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-15090: ylefebvre link_library Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15090"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-159730"
+],
+"cvss": 9.8,
+"epss": 0.00718,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "CVE-2026-159730",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"CVSS 9.8",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Ruben Garcia AutomatorWP. Deserialization of Untrusted Data vulnerability in Ruben Garcia AutomatorWP automatorwp allows Object Injection.This issue affects AutomatorWP: from n/a through 6.1.7.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-159730: automatorwp automatorwp Deserialization of Untrusted Data",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159730"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-16532"
+],
+"epss": 0.00262,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "CVE-2026-16532",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "jackdewey Link Library. The Link Library WordPress plugin before 7.9.3 does not properly sanitise and escape a user-supplied value before using it in a SQL query, allowing unauthenticated users to perform SQL injection attacks.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-16532: ylefebvre link_library Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16532"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-12741"
+],
+"epss": 0.01392,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "CVE-2026-12741",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Epsiloncool WP Fast Total Search – The Power of Indexed Search. The WP Fast Total Search – The Power of Indexed Search plugin for WordPress is vulnerable to generic SQL Injection via the 'form_data[s]' parameter in all versions up to, and including, 1.80.280 due to insufficient escaping on the user…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-12741: Epsiloncool wp_fast_total_search Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12741"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-150417"
+],
+"epss": 0.00308,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "CVE-2026-150417",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "MinIO MinIO. A security vulnerability has been detected in MinIO up to RELEASE.2025-10-15T17-29-55Z. Impacted is the function ServerUpdateHandler of the file cmd/admin-handlers.go of the component Admin API Serverupdate Endpoint. Such manipulation of the argument updateURL leads to insufficient…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-150417: MinIO MinIO Insufficient Verification of Data Authenticity",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150417"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-136240"
+],
+"epss": 0.01278,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "CVE-2026-136240",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "addonsorg PDF Invoice for WooCommerce + Drag and Drop Template Builder. The PDF Invoice for WooCommerce + Drag and Drop Template Builder plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 7.2.0 via deserialization of untrusted input . This makes it…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-136240: add-ons.org pdf_invoice_builder_for_woocommerce Deserialization of Untrusted Data",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136240"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-148132"
+],
+"epss": 0.00416,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "CVE-2026-148132",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "JS Morisset WPSSO Core. Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in JS Morisset WPSSO Core wpsso allows Reflected XSS.This issue affects WPSSO Core: from n/a before 22.8.3.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-148132: jsmorisset wpsso_core Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148132"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-160019"
+],
+"epss": 0.00718,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "CVE-2026-160019",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Bas Elbers Invoices for WooCommerce. Deserialization of Untrusted Data vulnerability in Bas Elbers Invoices for WooCommerce woocommerce-pdf-invoices allows Object Injection.This issue affects Invoices for WooCommerce: from n/a through 3.2.1.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-160019: baselbers invoices_for_woocommerce Deserialization of Untrusted Data",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160019"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-109220"
+],
+"epss": 0.00651,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "CVE-2026-109220",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "addonsorg PDF Invoice for WooCommerce + Drag and Drop Template Builder. The PDF Invoice for WooCommerce + Drag and Drop Template Builder plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 7.1.1 via the 'customer_note' parameter parameter. This is due to…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-109220: add-ons.org pdf_invoice_builder_for_woocommerce Deserialization of Untrusted Data",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109220"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-131701"
+],
+"epss": 0.00442,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "CVE-2026-131701",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV"
+],
+"route": "digest",
+"score": 5,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "JoomUnited WP Media Folder. Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in JoomUnited WP Media Folder wp-media-folder allows Blind SQL Injection.This issue affects WP Media Folder: from n/a through 6.2.8.",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-131701: JoomUnited wp_media_folder Improper Neutralization of Special Elements used in an SQL Command",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131701"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-147722"
+],
+"epss": 0.00309,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "CVE-2026-147722",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "tivnet WPGlobus. The WPGlobus plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'language' parameter in all versions up to, and including, 3.0.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-147722: tivnet wpglobus Improper Neutralization of Input During Web Page Generation",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147722"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-120201"
+],
+"epss": 0.02999,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "CVE-2026-120201",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "dromara jpom. Jpom 2.10.0 through 2.11.12 contains an authentication bypass vulnerability that allows unauthenticated attackers to gain super-administrator access by injecting query conditions into the JPOM-USER-TOKEN header. Attackers can send a value like 'is not null', which Hutool's Condition…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-120201: dromara jpom Improper Neutralization of Special Elements in Data Query Logic",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120201"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-2329"
+],
+"epss": 0.41721,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "CVE-2026-2329",
+"keyword_hits": [
+"RCE",
+"remote code execution",
+"unauthenticated"
+],
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"RCE",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Grandstream gxp1610_firmware. An unauthenticated stack-based buffer overflow vulnerability exists in the HTTP API endpoint /cgi-bin/api.values.get. A remote attacker can leverage this vulnerability to achieve unauthenticated remote code execution (RCE) with root privileges on a target device. The…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-2329: Grandstream gxp1610_firmware Stack-based Buffer Overflow",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-2329"
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-61550"
+],
+"epss": 0.0037,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "CVE-2026-61550",
+"keyword_hits": [
+"unauthenticated"
+],
+"last_seen": "2027-01-01",
+"published": "2027-01-01T00:00:00Z",
+"reasons": [
+"new VulnCheck KEV",
+"unauthenticated",
+"capped: not on watchlist"
+],
+"route": "digest",
+"score": 6,
+"source": "VulnCheck KEV",
+"source_type": "vulncheck_kev",
+"sources": [
+"VulnCheck KEV"
+],
+"summary": "Icinga Icinga 2. Icinga 2 is an open source monitoring system. From 2.8 until 2.14.9, 2.15.4, and 2.16.2, certificate update JSON-RPC message handling does not validate that the sender is a trusted endpoint. An unauthenticated network attacker able to connect to TCP port 5665 can replace the node…",
+"tags": [
+"vulncheck_kev"
+],
+"title": "CVE-2026-61550: icinga icinga Missing Authorization",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61550"
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "38a8522070351af86c0661c68c6c74cebcce361881589335d5b1ad9c187528aa",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T17:06:58Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "TRELLIS.3",
+"url": "https://microsoft.github.io/TRELLIS.3/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "82278e72ecbe37b98b42739bfe2c6f1740638092836fa4fc207fc4f90696882b",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T15:43:02Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "What if the bottleneck is software demand, not supply?",
+"url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "4ca710193d72208b183c8ae0596703f52a3064a221406b50f23adb5bbdf1dc5f",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T13:04:49Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Ask HN: What career will you switch to when AI replaces developers?",
+"url": "https://news.ycombinator.com/item?id=51146328",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "358b1d2e3e05030681cf07dc4638834c5c96ab09b807447f79419d3401f143fd",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T08:13:18Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+"url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "dce163bccba60f49fc5b0c1ccd8f8c15eef5097029a455dabfcc42467f4ada63",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T15:04:49Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+"url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "e004b87e81828e97468aac03f25c68e4a4a52015f8cc32cabc9c8034122346b2",
+"keyword_hits": [
+"data breach"
+],
+"last_seen": "2027-01-01",
+"published": "2027-01-01T21:08:31Z",
+"reasons": [
+"data breach"
+],
+"route": "digest",
+"score": 3,
+"source": "The Verge",
+"source_type": "rss",
+"sources": [
+"The Verge"
+],
+"summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands…",
+"title": "Plaud says a hacker may have accessed your private recordings and conversations",
+"url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+},
+{
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2027-01-01T22:05:38Z",
+"id": "2a11737299f6ae6614feb5ae80445575e8657e80b6d7186854d12de6cd8a1b03",
+"last_seen": "2027-01-01",
+"published": "2027-01-01T21:51:23Z",
+"reasons": [
+"topic: Rwanda",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "allAfrica Rwanda",
+"source_type": "rss",
+"sources": [
+"allAfrica Rwanda"
+],
+"summary": "[New Times] President Paul Kagame has said Rwanda will not abandon its security concerns despite what he described as pressure and intimidation tactics, insisting that no amount of pressure will weaken the country's resolve.",
+"title": "Kagame - No Amount of Pressure Will Weaken Rwanda's Resolve",
+"topic_hits": [
+"Rwanda"
+],
+"url": "https://allafrica.com/stories/202701010234.html",
+"weight": 1
 }
 ]
