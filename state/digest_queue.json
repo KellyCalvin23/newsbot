@@ -982,5 +982,136 @@
 "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
 "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
 "weight": 1
+},
+{
+"category": "vulnerabilities",
+"coverage_count": 1,
+"cve_ids": [
+"CVE-2026-52346"
+],
+"cvss": 4.8,
+"first_seen": "2027-01-02T09:38:24Z",
+"id": "CVE-2026-52346",
+"last_seen": "2027-01-02",
+"published": "2027-01-02T03:18:33Z",
+"reasons": [
+"matches MikroTik RouterOS (Tier 1)"
+],
+"route": "digest",
+"score": 3,
+"source": "NVD",
+"source_type": "nvd",
+"sources": [
+"NVD"
+],
+"summary": "An out-of-bounds read vulnerability exists in MikroTik RouterOS before 7.21.4 and 7.22.x before 7.22.2. It occurs in the implementation of firewall rules for TLS. A crafted packet can cause a crash the router or disclosure of potentially sensitive information.",
+"title": "CVE-2026-52346: An out-of-bounds read vulnerability exists in MikroTik RouterOS before 7.21.4 and 7.22.x before 7.22.2",
+"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52346",
+"vendor_matches": [
+{
+"points": 3,
+"term": "RouterOS",
+"tier": 1,
+"vendor": "MikroTik"
+}
+]
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-02T09:38:24Z",
+"id": "f3ff632c49aa6fdafc5f9c1a4ed3098c24b3139c920fb967f3637c2a76780978",
+"last_seen": "2027-01-02",
+"published": "2027-01-02T02:42:33Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Stewart Brand has died",
+"url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-02T09:38:24Z",
+"id": "18743e6333260b5351418abe26b4098feedfaa0d5461373d300c7000ae8b49de",
+"last_seen": "2027-01-02",
+"published": "2027-01-01T14:12:19Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Ask HN: What tools are you using to avoid AI lock in?",
+"url": "https://news.ycombinator.com/item?id=51147014",
+"weight": 3
+},
+{
+"category": "tech",
+"coverage_count": 1,
+"first_seen": "2027-01-02T09:38:24Z",
+"id": "c5d0fe405d583764f84d0ca9493ea85ad19d12f78f0351ac7bdfbe76ec97ced1",
+"last_seen": "2027-01-02",
+"published": "2027-01-01T16:38:30Z",
+"reasons": [
+"source weight +3"
+],
+"route": "digest",
+"score": 3,
+"source": "Hacker News",
+"source_type": "hn",
+"sources": [
+"Hacker News"
+],
+"tags": [
+"hn"
+],
+"title": "Newer Claude seems more willing to implement user tracking",
+"url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+"weight": 3
+},
+{
+"big_story_hits": [
+"coup"
+],
+"category": "world",
+"coverage_count": 1,
+"first_seen": "2027-01-02T09:38:24Z",
+"id": "31ba48e6a836679c697f56a64098ebc109f6b01e80698ddd5ee240a666115e96",
+"last_seen": "2027-01-02",
+"published": "2027-01-02T02:33:52Z",
+"reasons": [
+"big story: coup",
+"source weight +1"
+],
+"route": "digest",
+"score": 3,
+"source": "BBC World",
+"source_type": "rss",
+"sources": [
+"BBC World"
+],
+"summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+"title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+"url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo",
+"weight": 1
 }
 ]
